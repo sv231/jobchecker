@@ -1,27 +1,27 @@
 Company | System | Board | Jobs read last time
-2K | greenhouse | 2k | 81
+2K | greenhouse | 2k | 82
 AMD | not found | - | -
 AQR | greenhouse | aqr | 46
 Accenture | not found | - | -
 Activision | not found | - | -
-Amazon | amazon | us | 341
+Amazon | amazon | us | 342
 Apple | not found | - | -
 Blackstone | not found | - | -
 Booz Allen | not found | - | -
-Brex | greenhouse | brex | 263
+Brex | greenhouse | brex | 264
 Bridgewater | not found | - | -
 Carnival | not found | - | -
 Citadel | not found | - | -
 Citi | not found | - | -
-Coinbase | greenhouse | coinbase | 253
+Coinbase | greenhouse | coinbase | 256
 D. E. Shaw | not found | - | -
 Deloitte | not found | - | -
 Discord | greenhouse | discord | 31
 EY-Parthenon | not found | - | -
 FT Partners | not found | - | -
-FanDuel | greenhouse | fanduel | 109
+FanDuel | greenhouse | fanduel | 110
 Fidelity | not found | - | -
-Figma | greenhouse | figma | 137
+Figma | greenhouse | figma | 141
 GE Vernova | not found | - | -
 Goldman Sachs | not found | - | -
 Google | not found | - | -
@@ -32,25 +32,25 @@ Intuit | not found | - | -
 JPMorgan | not found | - | -
 Liberty Mutual | not found | - | -
 Lowe's | not found | - | -
-Man Group | greenhouse | mangroup | 60
+Man Group | greenhouse | mangroup | 59
 Mastercard | not found | - | -
 Meta | not found | - | -
 Microsoft | not found | - | -
-Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | 0
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 110
-Nintendo of America | greenhouse | nintendo | 63
+Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 270
+Nintendo of America | greenhouse | nintendo | 62
 Northrop Grumman | not found | - | -
-PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | 40
-Palantir | lever | palantir | 303
+PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
+Palantir | lever | palantir | 307
 Paramount | not found | - | -
-Pinterest | greenhouse | pinterest | 142
-Point72 | greenhouse | point72 | 203
+Pinterest | greenhouse | pinterest | 139
+Point72 | greenhouse | point72 | 200
 Rippling | not found | - | -
-Schonfeld | greenhouse | schonfeld | 65
+Schonfeld | greenhouse | schonfeld | 64
 Southwest | not found | - | -
 Starbucks | not found | - | -
 State Street | not found | - | -
-Stripe | greenhouse | stripe | 738
+Stripe | greenhouse | stripe | 741
 Susquehanna | not found | - | -
 T. Rowe Price | not found | - | -
 Target | not found | - | -
@@ -58,7 +58,7 @@ Two Sigma | not found | - | -
 Uber | not found | - | -
 United Airlines | not found | - | -
 UnitedHealth Group | not found | - | -
-Virtu | greenhouse | virtu | 45
+Virtu | greenhouse | virtu | 43
 Visa | not found | - | -
-Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 150
+Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 153
 Wolverine | not found | - | -

@@ -47,21 +47,9 @@
   "us": true,
   "years": null
  },
- "agg-14e80d85-4ad4-4325-8b16-b03eeeb9834d": {
-  "company": "__aggregators__",
-  "loc": "Boston, MA; Seattle, WA; SF; Austin, TX; Detroit, MI; LA; Morristown, NJ; Dallas, TX; Philadelphia, PA; Chicago, IL; Charlotte, NC; Arlington County, Arlington, VA; St. Louis, MO; NYC; Atlanta, GA; San Diego, CA",
-  "us": true,
-  "years": null
- },
  "agg-1560332f-3e4c-4d15-819d-df9bf4889deb": {
   "company": "__aggregators__",
   "loc": "West Palm Beach, FL",
-  "us": true,
-  "years": null
- },
- "agg-1e295cb0-851c-4444-95da-daa70198fa7d": {
-  "company": "__aggregators__",
-  "loc": "NYC",
   "us": true,
   "years": null
  },
@@ -113,12 +101,6 @@
   "us": true,
   "years": null
  },
- "agg-30dc3855-0151-4bc1-bc73-852befcb0a29": {
-  "company": "__aggregators__",
-  "loc": "Wichita, KS",
-  "us": true,
-  "years": null
- },
  "agg-3197c0fa-efa1-4efc-9c3a-37fd84829e4a": {
   "company": "__aggregators__",
   "loc": "Dallas, TX",
@@ -134,12 +116,6 @@
  "agg-3c660071-514f-4ae0-933a-05082c35f633": {
   "company": "__aggregators__",
   "loc": "SF; Chicago, IL; NYC; Mountain View, CA; Atlanta, GA",
-  "us": true,
-  "years": null
- },
- "agg-3f17b1a4-77d1-4546-a76d-4448dc49d163": {
-  "company": "__aggregators__",
-  "loc": "Atlanta, GA",
   "us": true,
   "years": null
  },
@@ -395,12 +371,6 @@
   "us": true,
   "years": null
  },
- "agg-ce15dae3-7399-4de2-93b2-1047bc6aedc8": {
-  "company": "__aggregators__",
-  "loc": "NYC",
-  "us": true,
-  "years": null
- },
  "agg-d1bd4c62-1898-4f9d-be41-c433dacb61f5": {
   "company": "__aggregators__",
   "loc": "Ardmore, PA",
@@ -575,12 +545,6 @@
   "us": true,
   "years": 1
  },
- "amz-10609193": {
-  "company": "Amazon",
-  "loc": "US, WA, Seattle",
-  "us": true,
-  "years": null
- },
  "amz-10609827": {
   "company": "Amazon",
   "loc": "US, MA, Westboro",
@@ -653,6 +617,12 @@
   "us": true,
   "years": null
  },
+ "amz-10623539": {
+  "company": "Amazon",
+  "loc": "US, WA, Bellevue",
+  "us": true,
+  "years": 2
+ },
  "ef-netflix.com-790319188137": {
   "company": "Netflix",
   "loc": "Los Gatos,California,United States of America",
@@ -682,6 +652,12 @@
   "loc": "New York,New York,United States of America",
   "us": true,
   "years": 3
+ },
+ "ef-netflix.com-790319918842": {
+  "company": "Netflix",
+  "loc": "London,United Kingdom",
+  "us": false,
+  "years": null
  },
  "gh-aqr-7558085": {
   "us": true,
@@ -1403,6 +1379,12 @@
   "us": true,
   "years": 2
  },
+ "gh-stripe-8461052": {
+  "company": "Stripe",
+  "loc": "United States",
+  "us": true,
+  "years": 5
+ },
  "gh-virtu-4929955002": {
   "us": false,
   "years": 2
@@ -1687,12 +1669,6 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-588285": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-588288": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
@@ -1700,6 +1676,18 @@
   "years": null
  },
  "wd-wf-/job/CHARLOTTE-NC/Corporate-Banking-Analyst---Fund-Finance-Portfolio-Management_R-585144": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Fraud---Claims-Operations-Associate_R-590569-1": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Market-Risk-Specialist---Corporate-and-Investment-Banking_R-583111": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
   "us": true,
@@ -1729,23 +1717,11 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/HEWLETT-NY/Associate-Personal-Banker---Hewlett-Branch_R-586069": {
-  "company": "Wells Fargo",
-  "loc": "HEWLETT, NY",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/HONOLULU-HI/Registered-Client-Associate_R-587342": {
   "company": "Wells Fargo",
   "loc": "HONOLULU, HI",
   "us": true,
   "years": 1
- },
- "wd-wf-/job/Hyderabad-India/Business-Execution-Associate_R-586671": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/Hyderabad-India/Commercial-Loan-Closing-Associate_R-586968": {
   "company": "Wells Fargo",
@@ -1760,12 +1736,6 @@
   "years": 3
  },
  "wd-wf-/job/Hyderabad-India/Data-Management-Analyst_R-586129": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": 2
- },
- "wd-wf-/job/Hyderabad-India/Securities-Research-Associate---Corporate-Banking---Shift-timings-4-PM-to-2-AM_R-589724": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
@@ -1786,6 +1756,12 @@
  "wd-wf-/job/LAS-VEGAS-NV/Client-Associate_R-589275": {
   "company": "Wells Fargo",
   "loc": "LAS VEGAS, NV",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/MELVILLE-NY/Registered-Client-Associate_R-590565": {
+  "company": "Wells Fargo",
+  "loc": "MELVILLE, NY",
   "us": true,
   "years": 1
  },
@@ -1818,6 +1794,12 @@
   "loc": "NEW YORK, NY; CHARLOTTE, NC",
   "us": true,
   "years": null
+ },
+ "wd-wf-/job/NORWELL-MA/Client-Associate_R-585603": {
+  "company": "Wells Fargo",
+  "loc": "NORWELL, MA",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/OAKLAND-CA/Associate-Personal-Banker-Oakland-Chinatown_R-584198": {
   "company": "Wells Fargo",
@@ -1878,12 +1860,6 @@
   "loc": "TAGUIG CITY, 00",
   "us": false,
   "years": null
- },
- "wd-wf-/job/TAGUIG-CITY-00/Due-Diligence-Associate---ACH-Operations_R-586851": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": 5
  },
  "wd-wf-/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Spanish_R-581156-4": {
   "company": "Wells Fargo",
