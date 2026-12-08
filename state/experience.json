@@ -653,6 +653,18 @@
   "us": true,
   "years": null
  },
+ "ef-netflix.com-790319188137": {
+  "company": "Netflix",
+  "loc": "Los Gatos,California,United States of America",
+  "us": true,
+  "years": 5
+ },
+ "ef-netflix.com-790319298965": {
+  "company": "Netflix",
+  "loc": "Los Gatos,California,United States of America",
+  "us": true,
+  "years": 3
+ },
  "ef-netflix.com-790319418775": {
   "company": "Netflix",
   "loc": "Los Gatos,California,United States of America",
@@ -1591,6 +1603,84 @@
   "us": true,
   "years": null
  },
+ "wd-pru-/job/Atlanta-GA-USA/PGIM-Real-Estate--Investment-Associate--Atlanta--Georgia-_R-124934-2": {
+  "company": "PGIM",
+  "loc": "Atlanta, GA, USA",
+  "us": true,
+  "years": null
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Analyst--Investment-Operations--iRisk-Data-Integrity----PGIM-Ireland_R-125280-1": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Application-Management-Analyst---PGIM-Ireland_R-125219-2": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Asset-Management-Analyst-Graduate---PGIM-Ireland_R-125474-1": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Associate--Business-Systems-Analyst--11am---7pm----PGIM-Ireland_R-125277-1": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Business-Systems-Analyst--11am---7pm----PGIM-Ireland_R-125235-1": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Investment-Analyst---PGIM-Ireland_R-125276-1": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Investment-Operations-Analyst---PGIM-Ireland_R-125256": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Stock-Plan-Administration-Analyst---PGIM-Ireland_R-125223": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Newark-NJ-USA/Associate--Credit-Documentation---PGIM-Investment-Operations--Remote--Newark--NJ-_R-125464-2": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": null
+ },
+ "wd-pru-/job/Newark-NJ-USA/PGIM---Investment-Analyst--Portfolio-Analysis-Group_R-125264": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": null
+ },
+ "wd-pru-/job/Newark-NJ-USA/PGIM-Credit--Investment-Research-Analyst_R-125523-1": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": null
+ },
+ "wd-pru-/job/Newark-NJ-USA/PGIM-Real-Estate---Analyst-Associate--Data-Analytics---Governance_R-125266-2": {
+  "company": "PGIM",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
  "wd-wf-/job/Bengaluru-India/Commercial-Banking-Portfolio-Associate_R-589647": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
@@ -1608,12 +1698,6 @@
   "loc": "CHARLOTTE, NC",
   "us": true,
   "years": null
- },
- "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-588290": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/CHARLOTTE-NC/Corporate-Banking-Analyst---Fund-Finance-Portfolio-Management_R-585144": {
   "company": "Wells Fargo",
@@ -1645,18 +1729,6 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/FLORENCE-SC/Associate-Roving-Personal-Banker_R-584096": {
-  "company": "Wells Fargo",
-  "loc": "FLORENCE, SC; DILLON, SC",
-  "us": true,
-  "years": null
- },
- "wd-wf-/job/HAVRE-MT/Associate-Personal-Banker--SAFE----Havre_R-585994": {
-  "company": "Wells Fargo",
-  "loc": "HAVRE, MT",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/HEWLETT-NY/Associate-Personal-Banker---Hewlett-Branch_R-586069": {
   "company": "Wells Fargo",
   "loc": "HEWLETT, NY",
@@ -1669,17 +1741,41 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/Hyderabad-India/Business-Execution-Associate_R-586671": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Hyderabad-India/Commercial-Loan-Closing-Associate_R-586968": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": 2
+ },
  "wd-wf-/job/Hyderabad-India/Commercial-Real-Estate-Portfolio-Associate_R-568077-1": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
   "years": 3
  },
+ "wd-wf-/job/Hyderabad-India/Data-Management-Analyst_R-586129": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": 2
+ },
  "wd-wf-/job/Hyderabad-India/Securities-Research-Associate---Corporate-Banking---Shift-timings-4-PM-to-2-AM_R-589724": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
   "years": 2
+ },
+ "wd-wf-/job/Hyderabad-India/Trade-Services-Associate_R-562397": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": null
  },
  "wd-wf-/job/LAKE-OSWEGO-OR/Registered-Client-Associate_R-587248": {
   "company": "Wells Fargo",
@@ -1699,12 +1795,6 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/MINNEAPOLIS-MN/Customer-Service-Associate-Licensed_R-590644": {
-  "company": "Wells Fargo",
-  "loc": "MINNEAPOLIS, MN",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/MINNEAPOLIS-MN/Fraud---Claims-Operations-Associate_R-588257": {
   "company": "Wells Fargo",
   "loc": "MINNEAPOLIS, MN",
@@ -1716,12 +1806,6 @@
   "loc": "NEW YORK, NY",
   "us": true,
   "years": null
- },
- "wd-wf-/job/NEW-YORK-NY/Equity-Research---Securities-Research-Associate---Chemicals_R-588136": {
-  "company": "Wells Fargo",
-  "loc": "NEW YORK, NY",
-  "us": true,
-  "years": 2
  },
  "wd-wf-/job/NEW-YORK-NY/Equity-Research-Associate--Software---Small---Mid-Cap_R-572381": {
   "company": "Wells Fargo",

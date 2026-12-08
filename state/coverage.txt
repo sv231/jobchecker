@@ -1,10 +1,10 @@
 Company | System | Board | Jobs read last time
-2K | greenhouse | 2k | 82
+2K | greenhouse | 2k | 81
 AMD | not found | - | -
 AQR | greenhouse | aqr | 46
 Accenture | not found | - | -
 Activision | not found | - | -
-Amazon | amazon | us | 340
+Amazon | amazon | us | 341
 Apple | not found | - | -
 Blackstone | not found | - | -
 Booz Allen | not found | - | -
@@ -19,7 +19,7 @@ Deloitte | not found | - | -
 Discord | greenhouse | discord | 31
 EY-Parthenon | not found | - | -
 FT Partners | not found | - | -
-FanDuel | greenhouse | fanduel | 108
+FanDuel | greenhouse | fanduel | 109
 Fidelity | not found | - | -
 Figma | greenhouse | figma | 137
 GE Vernova | not found | - | -
@@ -36,12 +36,12 @@ Man Group | greenhouse | mangroup | 60
 Mastercard | not found | - | -
 Meta | not found | - | -
 Microsoft | not found | - | -
-Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 70
-Nintendo of America | greenhouse | nintendo | 64
+Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | 0
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 110
+Nintendo of America | greenhouse | nintendo | 63
 Northrop Grumman | not found | - | -
-PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
-Palantir | lever | palantir | 302
+PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | 40
+Palantir | lever | palantir | 303
 Paramount | not found | - | -
 Pinterest | greenhouse | pinterest | 142
 Point72 | greenhouse | point72 | 203
@@ -50,7 +50,7 @@ Schonfeld | greenhouse | schonfeld | 65
 Southwest | not found | - | -
 Starbucks | not found | - | -
 State Street | not found | - | -
-Stripe | greenhouse | stripe | 742
+Stripe | greenhouse | stripe | 738
 Susquehanna | not found | - | -
 T. Rowe Price | not found | - | -
 Target | not found | - | -
@@ -60,5 +60,5 @@ United Airlines | not found | - | -
 UnitedHealth Group | not found | - | -
 Virtu | greenhouse | virtu | 45
 Visa | not found | - | -
-Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 152
+Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 150
 Wolverine | not found | - | -
