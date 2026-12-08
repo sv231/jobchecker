@@ -1,0 +1,26 @@
+# Roles you've applied to. The checker never emails these.
+# One per line: Company | Role title   (capitals, spaces and punctuation don't matter)
+# Company must match the name in companies.json.
+Point72 | Macro Analyst, Market Intelligence, US
+Point72 | Fundamental Researcher - Canvas
+Point72 | Fundamental Research Fellow, Canvas
+Point72 | Credit Analyst
+Point72 | Macro And Alternatives Trade Support Analyst
+Point72 | 2027 Summer Internship - Sector Analyst, Proprietary Research
+Point72 | 2027 Summer Internship - Investment Services
+Point72 | Data Research Fellowship
+Point72 | Cubist Data Scientist
+Point72 | Sector Analyst, MI-Data
+Point72 | 2028 Point72 Academy Investment Analyst Summer Internship Program - US
+Schonfeld | 2027 Business Analytics Intern
+Schonfeld | Systematic Portfolio Strategy and Risk Analyst (NYC or Miami)
+Schonfeld | Market Data Analyst
+Schonfeld | AI Data Scientist
+AQR | Junior Trading Analyst
+Virtu | Trading Operations Analyst
+Virtu | Weekend Trader
+Palantir | Deployment Strategist
+Palantir | Operations Analyst - US Government
+FanDuel | Data Scientist, Risk
+Stripe | Data Analyst, Intern
+Pinterest | Sales Analytics Intern 2027 (USA)
