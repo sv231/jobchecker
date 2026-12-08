@@ -4,24 +4,38 @@
   "group": "Trading and research",
   "try": [
    "twosigma"
+  ],
+  "workday": [
+   "twosigma"
   ]
  },
  {
   "name": "Bridgewater",
   "group": "Trading and research",
-  "try": []
+  "try": [],
+  "workday": [
+   "bridgewater"
+  ]
  },
  {
   "name": "Interactive Brokers",
   "group": "Trading and research",
   "try": [
    "ibkr"
+  ],
+  "workday": [
+   "ibkr",
+   "interactivebrokers"
   ]
  },
  {
   "name": "T. Rowe Price",
   "group": "Trading and research",
   "try": [
+   "troweprice"
+  ],
+  "workday": [
+   "https://troweprice.wd5.myworkdayjobs.com/TRowePrice",
    "troweprice"
   ]
  },
@@ -50,17 +64,30 @@
  {
   "name": "PGIM",
   "group": "Trading and research",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://pru.wd5.myworkdayjobs.com/Careers",
+   "pru",
+   "prudential"
+  ]
  },
  {
   "name": "Blackstone",
   "group": "Trading and research",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers",
+   "blackstone"
+  ]
  },
  {
   "name": "State Street",
   "group": "Trading and research",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://statestreet.wd1.myworkdayjobs.com/en-US/Global",
+   "statestreet"
+  ]
  },
  {
   "name": "JPMorgan",
@@ -70,12 +97,21 @@
  {
   "name": "Wells Fargo",
   "group": "Trading and research",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs",
+   "wf",
+   "wellsfargo"
+  ]
  },
  {
   "name": "Citi",
   "group": "Trading and research",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://citi.wd5.myworkdayjobs.com/2",
+   "citi"
+  ]
  },
  {
   "name": "D. E. Shaw",
@@ -94,12 +130,20 @@
  {
   "name": "Fidelity",
   "group": "Trading and research",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://fmr.wd1.myworkdayjobs.com/FidelityCareers",
+   "fmr"
+  ]
  },
  {
   "name": "Millennium",
   "group": "Trading and research",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://mlp.wd5.myworkdayjobs.com/mlpcareers",
+   "mlp"
+  ]
  },
  {
   "name": "Point72",
@@ -140,7 +184,8 @@
  {
   "name": "Amazon",
   "group": "Tech and data",
-  "try": []
+  "try": [],
+  "amazon": true
  },
  {
   "name": "Palantir",
@@ -165,12 +210,18 @@
  {
   "name": "Netflix",
   "group": "Tech and data",
-  "try": []
+  "try": [],
+  "eightfold": [
+   "explore.jobs.netflix.net|netflix.com"
+  ]
  },
  {
   "name": "Uber",
   "group": "Tech and data",
-  "try": []
+  "try": [],
+  "workday": [
+   "uber"
+  ]
  },
  {
   "name": "Coinbase",
@@ -190,7 +241,10 @@
  {
   "name": "Intuit",
   "group": "Tech and data",
-  "try": []
+  "try": [],
+  "workday": [
+   "intuit"
+  ]
  },
  {
   "name": "Pinterest",
@@ -210,22 +264,40 @@
  {
   "name": "Visa",
   "group": "Tech and data",
-  "try": []
+  "try": [],
+  "workday": [
+   "visa"
+  ],
+  "smartrecruiters": [
+   "Visa"
+  ]
  },
  {
   "name": "Mastercard",
   "group": "Tech and data",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+   "mastercard"
+  ]
  },
  {
   "name": "AMD",
   "group": "Tech and data",
-  "try": []
+  "try": [],
+  "workday": [
+   "amd"
+  ]
  },
  {
   "name": "Booz Allen",
   "group": "Tech and data",
   "try": [
+   "boozallen"
+  ],
+  "workday": [
+   "https://bah.wd1.myworkdayjobs.com/BAH_Jobs",
+   "bah",
    "boozallen"
   ]
  },
@@ -237,7 +309,11 @@
  {
   "name": "Paramount",
   "group": "Media, gaming and consumer",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://paramount.wd5.myworkdayjobs.com/ParamountCareers",
+   "paramount"
+  ]
  },
  {
   "name": "Discord",
@@ -255,7 +331,12 @@
  {
   "name": "Activision",
   "group": "Media, gaming and consumer",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://activision.wd1.myworkdayjobs.com/External",
+   "activision",
+   "activisionblizzard"
+  ]
  },
  {
   "name": "Nintendo of America",
@@ -272,38 +353,63 @@
  {
   "name": "Starbucks",
   "group": "Media, gaming and consumer",
-  "try": []
+  "try": [],
+  "workday": [
+   "starbucks"
+  ]
  },
  {
   "name": "Target",
   "group": "Media, gaming and consumer",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://target.wd5.myworkdayjobs.com/targetcareers",
+   "target"
+  ]
  },
  {
   "name": "Home Depot",
   "group": "Media, gaming and consumer",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://homedepot.wd5.myworkdayjobs.com/CareerDepot",
+   "homedepot"
+  ]
  },
  {
   "name": "Lowe's",
   "group": "Media, gaming and consumer",
-  "try": []
+  "try": [],
+  "workday": [
+   "lowes"
+  ]
  },
  {
   "name": "Carnival",
   "group": "Media, gaming and consumer",
-  "try": []
+  "try": [],
+  "workday": [
+   "carnival"
+  ]
  },
  {
   "name": "Southwest",
   "group": "Media, gaming and consumer",
-  "try": []
+  "try": [],
+  "workday": [
+   "swa",
+   "southwest"
+  ]
  },
  {
   "name": "United Airlines",
   "group": "Media, gaming and consumer",
   "try": [
    "united"
+  ],
+  "workday": [
+   "united",
+   "unitedairlines"
   ]
  },
  {
@@ -311,12 +417,20 @@
   "group": "Other",
   "try": [
    "unitedhealthgroup"
+  ],
+  "workday": [
+   "uhg",
+   "unitedhealthgroup"
   ]
  },
  {
   "name": "GE Vernova",
   "group": "Other",
   "try": [
+   "gevernova"
+  ],
+  "workday": [
+   "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite",
    "gevernova"
   ]
  },
@@ -328,22 +442,37 @@
  {
   "name": "Deloitte",
   "group": "Other",
-  "try": []
+  "try": [],
+  "workday": [
+   "deloitte"
+  ]
  },
  {
   "name": "Accenture",
   "group": "Other",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://accenture.wd103.myworkdayjobs.com/AccentureCareers",
+   "accenture"
+  ]
  },
  {
   "name": "Northrop Grumman",
   "group": "Other",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site",
+   "ngc"
+  ]
  },
  {
   "name": "Liberty Mutual",
   "group": "Other",
-  "try": []
+  "try": [],
+  "workday": [
+   "https://libertymutual.wd5.myworkdayjobs.com/LMI",
+   "libertymutual"
+  ]
  },
  {
   "name": "FT Partners",
