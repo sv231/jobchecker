@@ -1,0 +1,922 @@
+{
+ "gh-aqr-7558085": {
+  "us": true,
+  "years": 1
+ },
+ "gh-aqr-8013990": {
+  "us": false,
+  "years": 3
+ },
+ "gh-aqr-8144359": {
+  "us": true,
+  "years": null
+ },
+ "gh-aqr-8161734": {
+  "us": true,
+  "years": null
+ },
+ "gh-aqr-8165096": {
+  "us": true,
+  "years": 1
+ },
+ "gh-aqr-8249152": {
+  "us": true,
+  "years": 4
+ },
+ "gh-aqr-8274077": {
+  "us": true,
+  "years": 1
+ },
+ "gh-aqr-8288686": {
+  "us": true,
+  "years": 1
+ },
+ "gh-aqr-8289123": {
+  "us": false,
+  "years": 2
+ },
+ "gh-aqr-8330516": {
+  "us": false,
+  "years": 2
+ },
+ "gh-aqr-8352391": {
+  "us": true,
+  "years": 0
+ },
+ "gh-aqr-8358665": {
+  "us": true,
+  "years": 1
+ },
+ "gh-aqr-8381242": {
+  "us": false,
+  "years": 2
+ },
+ "gh-aqr-8396568": {
+  "us": false,
+  "years": 1
+ },
+ "gh-aqr-8413743": {
+  "us": true,
+  "years": 0
+ },
+ "gh-brex-8606210002": {
+  "us": true,
+  "years": 2
+ },
+ "gh-brex-8606825002": {
+  "us": true,
+  "years": 2
+ },
+ "gh-brex-8606833002": {
+  "us": false,
+  "years": 2
+ },
+ "gh-brex-8750674002": {
+  "us": false,
+  "years": 1
+ },
+ "gh-brex-8864170002": {
+  "us": false,
+  "years": null
+ },
+ "gh-brex-8864174002": {
+  "us": false,
+  "years": null
+ },
+ "gh-brex-8864643002": {
+  "us": true,
+  "years": 2
+ },
+ "gh-brex-8864648002": {
+  "us": true,
+  "years": 2
+ },
+ "gh-brex-8903752002": {
+  "us": false,
+  "years": 3
+ },
+ "gh-brex-8907499002": {
+  "us": false,
+  "years": 3
+ },
+ "gh-brex-8907563002": {
+  "us": true,
+  "years": 3
+ },
+ "gh-brex-8907584002": {
+  "us": true,
+  "years": 3
+ },
+ "gh-brex-8907623002": {
+  "us": true,
+  "years": 3
+ },
+ "gh-brex-8924533002": {
+  "us": true,
+  "years": 1
+ },
+ "gh-brex-8950656002": {
+  "us": true,
+  "years": 4
+ },
+ "gh-brex-8950667002": {
+  "us": true,
+  "years": 4
+ },
+ "gh-brex-8950668002": {
+  "us": true,
+  "years": 4
+ },
+ "gh-brex-8952012002": {
+  "us": false,
+  "years": 4
+ },
+ "gh-brex-8957623002": {
+  "us": true,
+  "years": 2
+ },
+ "gh-brex-8957625002": {
+  "us": true,
+  "years": 2
+ },
+ "gh-brex-8957626002": {
+  "us": true,
+  "years": 2
+ },
+ "gh-brex-8957627002": {
+  "us": false,
+  "years": 2
+ },
+ "gh-brex-8957629002": {
+  "us": false,
+  "years": 2
+ },
+ "gh-brex-8971502002": {
+  "us": true,
+  "years": 1
+ },
+ "gh-brex-8971503002": {
+  "us": true,
+  "years": 1
+ },
+ "gh-coinbase-8131356": {
+  "us": true,
+  "years": 1
+ },
+ "gh-coinbase-8175517": {
+  "us": true,
+  "years": null
+ },
+ "gh-coinbase-8233945": {
+  "us": false,
+  "years": 1
+ },
+ "gh-coinbase-8250032": {
+  "us": true,
+  "years": 2
+ },
+ "gh-coinbase-8351568": {
+  "us": true,
+  "years": 2
+ },
+ "gh-coinbase-8402367": {
+  "us": false,
+  "years": 3
+ },
+ "gh-discord-8865033002": {
+  "us": true,
+  "years": null
+ },
+ "gh-fanduel-8258623": {
+  "us": true,
+  "years": 2
+ },
+ "gh-fanduel-8325673": {
+  "us": true,
+  "years": 2
+ },
+ "gh-fanduel-8337243": {
+  "us": true,
+  "years": 2
+ },
+ "gh-fanduel-8349867": {
+  "us": true,
+  "years": 1
+ },
+ "gh-figma-6215865004": {
+  "us": true,
+  "years": 3
+ },
+ "gh-figma-6249978004": {
+  "us": true,
+  "years": null
+ },
+ "gh-figma-6251998004": {
+  "us": true,
+  "years": 5
+ },
+ "gh-mangroup-4925974101": {
+  "us": false,
+  "years": 3
+ },
+ "gh-mangroup-4957895101": {
+  "us": false,
+  "years": 1
+ },
+ "gh-mangroup-4977356101": {
+  "us": false,
+  "years": 3
+ },
+ "gh-mangroup-5003542101": {
+  "us": false,
+  "years": null
+ },
+ "gh-mangroup-5007984101": {
+  "us": true,
+  "years": 2
+ },
+ "gh-mangroup-5011857101": {
+  "us": false,
+  "years": 2
+ },
+ "gh-mangroup-5012824101": {
+  "us": false,
+  "years": 1
+ },
+ "gh-mangroup-5019539101": {
+  "us": false,
+  "years": null
+ },
+ "gh-mangroup-5028267101": {
+  "us": false,
+  "years": 0
+ },
+ "gh-mangroup-5034464101": {
+  "us": true,
+  "years": null
+ },
+ "gh-mangroup-5057395101": {
+  "us": false,
+  "years": 2
+ },
+ "gh-pinterest-8138097": {
+  "us": true,
+  "years": null
+ },
+ "gh-pinterest-8334878": {
+  "us": true,
+  "years": null
+ },
+ "gh-point72-7046014002": {
+  "us": false,
+  "years": null
+ },
+ "gh-point72-7297616002": {
+  "us": true,
+  "years": 30
+ },
+ "gh-point72-7605647002": {
+  "us": true,
+  "years": 3
+ },
+ "gh-point72-7695570002": {
+  "us": true,
+  "years": 1
+ },
+ "gh-point72-8056172002": {
+  "us": false,
+  "years": 5
+ },
+ "gh-point72-8135956002": {
+  "us": false,
+  "years": null
+ },
+ "gh-point72-8374726002": {
+  "us": false,
+  "years": 10
+ },
+ "gh-point72-8375066002": {
+  "us": true,
+  "years": 3
+ },
+ "gh-point72-8470606002": {
+  "us": false,
+  "years": 2
+ },
+ "gh-point72-8530258002": {
+  "us": false,
+  "years": 5
+ },
+ "gh-point72-8539271002": {
+  "us": false,
+  "years": 30
+ },
+ "gh-point72-8545515002": {
+  "us": false,
+  "years": 30
+ },
+ "gh-point72-8557639002": {
+  "us": false,
+  "years": 4
+ },
+ "gh-point72-8602058002": {
+  "us": false,
+  "years": 2
+ },
+ "gh-point72-8745810002": {
+  "us": true,
+  "years": 30
+ },
+ "gh-point72-8755418002": {
+  "us": false,
+  "years": 3
+ },
+ "gh-point72-8780025002": {
+  "us": false,
+  "years": 0
+ },
+ "gh-point72-8780028002": {
+  "us": false,
+  "years": 30
+ },
+ "gh-point72-8780031002": {
+  "us": false,
+  "years": 2
+ },
+ "gh-point72-8782933002": {
+  "us": false,
+  "years": 5
+ },
+ "gh-point72-8790657002": {
+  "us": true,
+  "years": 3
+ },
+ "gh-point72-8875470002": {
+  "us": false,
+  "years": 20
+ },
+ "gh-point72-8877421002": {
+  "us": true,
+  "years": 30
+ },
+ "gh-point72-8885693002": {
+  "us": true,
+  "years": 30
+ },
+ "gh-point72-8888064002": {
+  "us": true,
+  "years": 2
+ },
+ "gh-point72-8905015002": {
+  "us": false,
+  "years": 3
+ },
+ "gh-point72-8908560002": {
+  "us": false,
+  "years": 3
+ },
+ "gh-point72-8917054002": {
+  "us": true,
+  "years": 1
+ },
+ "gh-point72-8921982002": {
+  "us": false,
+  "years": 2
+ },
+ "gh-point72-8923145002": {
+  "us": false,
+  "years": null
+ },
+ "gh-point72-8931689002": {
+  "us": false,
+  "years": 30
+ },
+ "gh-point72-8932943002": {
+  "us": false,
+  "years": 30
+ },
+ "gh-point72-8946758002": {
+  "us": false,
+  "years": 30
+ },
+ "gh-point72-8958137002": {
+  "us": false,
+  "years": 30
+ },
+ "gh-point72-8959743002": {
+  "us": true,
+  "years": 4
+ },
+ "gh-point72-8960110002": {
+  "us": false,
+  "years": 1
+ },
+ "gh-schonfeld-7517021": {
+  "us": false,
+  "years": 3
+ },
+ "gh-schonfeld-7535613": {
+  "us": true,
+  "years": 5
+ },
+ "gh-schonfeld-7541293": {
+  "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8020496": {
+  "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8020671": {
+  "us": false,
+  "years": 5
+ },
+ "gh-schonfeld-8020673": {
+  "us": false,
+  "years": 5
+ },
+ "gh-schonfeld-8031499": {
+  "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8091369": {
+  "us": false,
+  "years": 10
+ },
+ "gh-schonfeld-8119484": {
+  "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8171692": {
+  "us": true,
+  "years": null
+ },
+ "gh-schonfeld-8185689": {
+  "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8185691": {
+  "us": false,
+  "years": 5
+ },
+ "gh-schonfeld-8226258": {
+  "us": true,
+  "years": 3
+ },
+ "gh-schonfeld-8239432": {
+  "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8242761": {
+  "us": false,
+  "years": 5
+ },
+ "gh-schonfeld-8281961": {
+  "us": true,
+  "years": null
+ },
+ "gh-schonfeld-8285215": {
+  "us": true,
+  "years": 2
+ },
+ "gh-schonfeld-8346895": {
+  "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8430186": {
+  "us": true,
+  "years": 3
+ },
+ "gh-stripe-5416444": {
+  "us": false,
+  "years": 3
+ },
+ "gh-stripe-5601881": {
+  "us": true,
+  "years": 6
+ },
+ "gh-stripe-5895430": {
+  "us": false,
+  "years": 6
+ },
+ "gh-stripe-7230921": {
+  "us": true,
+  "years": 5
+ },
+ "gh-stripe-7456167": {
+  "us": false,
+  "years": 1
+ },
+ "gh-stripe-7473983": {
+  "us": true,
+  "years": 7
+ },
+ "gh-stripe-7544547": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-7718947": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-7955051": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-7958150": {
+  "us": true,
+  "years": 6
+ },
+ "gh-stripe-7960875": {
+  "us": false,
+  "years": 3
+ },
+ "gh-stripe-7967890": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-7974211": {
+  "us": false,
+  "years": 8
+ },
+ "gh-stripe-7975721": {
+  "us": false,
+  "years": 3
+ },
+ "gh-stripe-7981587": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-7998031": {
+  "us": false,
+  "years": 3
+ },
+ "gh-stripe-8014995": {
+  "us": false,
+  "years": 2
+ },
+ "gh-stripe-8017084": {
+  "us": false,
+  "years": 2
+ },
+ "gh-stripe-8053933": {
+  "us": true,
+  "years": 7
+ },
+ "gh-stripe-8076652": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-8093103": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-8104748": {
+  "us": false,
+  "years": 2
+ },
+ "gh-stripe-8112448": {
+  "us": true,
+  "years": 6
+ },
+ "gh-stripe-8113100": {
+  "us": false,
+  "years": 2
+ },
+ "gh-stripe-8155386": {
+  "us": false,
+  "years": 5
+ },
+ "gh-stripe-8155580": {
+  "us": true,
+  "years": 12
+ },
+ "gh-stripe-8164674": {
+  "us": true,
+  "years": 5
+ },
+ "gh-stripe-8168550": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-8171095": {
+  "us": true,
+  "years": 12
+ },
+ "gh-stripe-8175824": {
+  "us": true,
+  "years": 3
+ },
+ "gh-stripe-8186442": {
+  "us": false,
+  "years": 2
+ },
+ "gh-stripe-8195058": {
+  "us": false,
+  "years": 4
+ },
+ "gh-stripe-8206733": {
+  "us": true,
+  "years": null
+ },
+ "gh-stripe-8212667": {
+  "us": true,
+  "years": 10
+ },
+ "gh-stripe-8230306": {
+  "us": true,
+  "years": 3
+ },
+ "gh-stripe-8234710": {
+  "us": true,
+  "years": 5
+ },
+ "gh-stripe-8247120": {
+  "us": false,
+  "years": 5
+ },
+ "gh-stripe-8247127": {
+  "us": false,
+  "years": 3
+ },
+ "gh-stripe-8248415": {
+  "us": true,
+  "years": 5
+ },
+ "gh-stripe-8315962": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-8318680": {
+  "us": true,
+  "years": 10
+ },
+ "gh-stripe-8324207": {
+  "us": false,
+  "years": 2
+ },
+ "gh-stripe-8336062": {
+  "us": false,
+  "years": 8
+ },
+ "gh-stripe-8352485": {
+  "us": false,
+  "years": 5
+ },
+ "gh-stripe-8354560": {
+  "us": true,
+  "years": 3
+ },
+ "gh-stripe-8354566": {
+  "us": true,
+  "years": 3
+ },
+ "gh-stripe-8364868": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-8366828": {
+  "us": false,
+  "years": 3
+ },
+ "gh-stripe-8374754": {
+  "us": true,
+  "years": 7
+ },
+ "gh-stripe-8387820": {
+  "us": true,
+  "years": 5
+ },
+ "gh-stripe-8396168": {
+  "us": false,
+  "years": 4
+ },
+ "gh-stripe-8397987": {
+  "us": true,
+  "years": 5
+ },
+ "gh-stripe-8405746": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-8405752": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-8411217": {
+  "us": false,
+  "years": 6
+ },
+ "gh-stripe-8420283": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-8421263": {
+  "us": true,
+  "years": 3
+ },
+ "gh-stripe-8421413": {
+  "us": true,
+  "years": 2
+ },
+ "gh-virtu-4929955002": {
+  "us": false,
+  "years": 2
+ },
+ "gh-virtu-5208637002": {
+  "us": false,
+  "years": null
+ },
+ "gh-virtu-5212847002": {
+  "us": false,
+  "years": 1
+ },
+ "gh-virtu-5360031002": {
+  "us": false,
+  "years": 3
+ },
+ "gh-virtu-5399242002": {
+  "us": false,
+  "years": 2
+ },
+ "gh-virtu-5559379002": {
+  "us": false,
+  "years": null
+ },
+ "gh-virtu-5827302002": {
+  "us": true,
+  "years": null
+ },
+ "gh-virtu-7098757002": {
+  "us": false,
+  "years": 3
+ },
+ "gh-virtu-7596640002": {
+  "us": true,
+  "years": 2
+ },
+ "gh-virtu-8522534002": {
+  "us": false,
+  "years": 3
+ },
+ "gh-virtu-8782130002": {
+  "us": false,
+  "years": 3
+ },
+ "gh-wehrtyou-7407294": {
+  "us": true,
+  "years": null
+ },
+ "gh-wehrtyou-8051820": {
+  "us": true,
+  "years": 3
+ },
+ "gh-wehrtyou-8082962": {
+  "us": false,
+  "years": 2
+ },
+ "gh-wehrtyou-8214274": {
+  "us": true,
+  "years": 2
+ },
+ "gh-wehrtyou-8214790": {
+  "us": true,
+  "years": 3
+ },
+ "gh-wehrtyou-8257369": {
+  "us": true,
+  "years": null
+ },
+ "gh-wehrtyou-8267204": {
+  "us": false,
+  "years": null
+ },
+ "gh-wehrtyou-8395576": {
+  "us": false,
+  "years": 2
+ },
+ "lv-palantir-0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0": {
+  "us": false,
+  "years": 2
+ },
+ "lv-palantir-16a1b500-13fe-4c22-ad89-372093b462da": {
+  "us": true,
+  "years": 5
+ },
+ "lv-palantir-1a53939d-8ffa-4570-b31a-6d0bc53fdb59": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-2add8e90-c65a-4684-8c0d-6dfa7a541871": {
+  "us": true,
+  "years": 5
+ },
+ "lv-palantir-2bfdcb53-7abd-42a4-9eaf-ebe07450f798": {
+  "us": false,
+  "years": null
+ },
+ "lv-palantir-2f3a0a57-8f77-44d2-99c3-18aef115374f": {
+  "us": false,
+  "years": null
+ },
+ "lv-palantir-30c2563d-9a16-4dd7-81e8-b6f646384199": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-44d3394e-003e-4609-b864-ff141e233635": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-4775e970-ade8-4a0d-8145-9255dc4cbac9": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-4c13fdb2-308e-4185-bb6b-105d7bf38d92": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-5d8286d6-992a-404b-94af-99c173d40299": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-5f39f83b-ef08-4ee8-afda-a2c77440598f": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-61eaa54c-e1b7-4064-afad-f7df3d48d652": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-6940fc9a-b79c-4935-a90f-1c6a02e54fb1": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-6f5cf287-1d3e-4c10-abf6-18cf4c955ded": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0": {
+  "us": false,
+  "years": null
+ },
+ "lv-palantir-7fa0ceca-c30e-48de-9b27-f98469c374f3": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-802add74-04cf-479c-9479-ff3043940e29": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-8c95f750-9d42-456e-91fd-464ad87e4b83": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-a49d4181-a289-435a-b581-7f5af0497c8e": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-a7a77fc5-9f68-4ded-aad7-4814d96cb316": {
+  "us": true,
+  "years": 5
+ },
+ "lv-palantir-ba8fdce3-7f60-45f6-8323-d74cc18c4320": {
+  "us": false,
+  "years": null
+ },
+ "lv-palantir-bd7766c4-6aea-4b37-8d47-a8864bb9bd69": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-d505f854-d339-448b-bf7e-46e2f32cff78": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-d5f11334-3a73-4094-b7e0-d05b54e475b8": {
+  "us": false,
+  "years": null
+ },
+ "lv-palantir-e2a3c133-7964-4e64-ba17-84a8b0b19506": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-e5b8c2f0-aa26-4615-ba92-f4b5c175c112": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-e6be4159-c8d1-481d-ad15-13274861b795": {
+  "us": false,
+  "years": null
+ },
+ "lv-palantir-ead4e034-e6e1-4993-86d1-ad9b8e2933a5": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-fa93a1f8-dc95-40d0-b5ca-f2aebaab0806": {
+  "us": true,
+  "years": null
+ },
+ "lv-palantir-fd952b52-7b9c-4056-a3dd-0bc41fcfe603": {
+  "us": true,
+  "years": null
+ }
+}
