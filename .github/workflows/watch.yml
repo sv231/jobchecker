@@ -1,0 +1,36 @@
+name: Job checker
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # every 10 minutes (GitHub may run it a few minutes late)
+  workflow_dispatch: {}       # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write             # lets it save state/ back to the repo
+
+concurrency:
+  group: job-checker
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check job boards
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TO_EMAIL: ${{ secrets.TO_EMAIL }}
+        run: python watcher.py
+      - name: Save state
+        run: |
+          git config user.name "job-checker"
+          git config user.email "job-checker@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || git commit -m "Update seen jobs"
+          git push
