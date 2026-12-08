@@ -1,4 +1,676 @@
 {
+ "agg-04690200-00da-4592-b697-fc3f8a39af9c": {
+  "company": "__aggregators__",
+  "loc": "Ardmore, PA",
+  "us": true,
+  "years": null
+ },
+ "agg-04b469a0-dcfe-4ba4-b011-d0cbc2f2f6bf": {
+  "company": "__aggregators__",
+  "loc": "Ardmore, PA",
+  "us": true,
+  "years": null
+ },
+ "agg-070b4427-8ef3-41a7-95a5-fdb0b312a355": {
+  "company": "__aggregators__",
+  "loc": "Greenwich, CT",
+  "us": true,
+  "years": null
+ },
+ "agg-07734488-59c0-444f-8d79-5ab6d4283215": {
+  "company": "__aggregators__",
+  "loc": "McLean, VA",
+  "us": true,
+  "years": null
+ },
+ "agg-07d9a5af-4f9d-4e8b-bd5b-609ba7e2a32e": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-0f4448c3-2086-46c1-b64b-2ecdf04a0881": {
+  "company": "__aggregators__",
+  "loc": "Salt Lake City, UT",
+  "us": true,
+  "years": null
+ },
+ "agg-101c0a59-cfc7-4ef9-bcf8-d70d2a67c4f7": {
+  "company": "__aggregators__",
+  "loc": "Ardmore, PA",
+  "us": true,
+  "years": null
+ },
+ "agg-11b1b607-fb40-4f0d-974e-b074e6549698": {
+  "company": "__aggregators__",
+  "loc": "Irving, TX",
+  "us": true,
+  "years": null
+ },
+ "agg-14e80d85-4ad4-4325-8b16-b03eeeb9834d": {
+  "company": "__aggregators__",
+  "loc": "Boston, MA; Seattle, WA; SF; Austin, TX; Detroit, MI; LA; Morristown, NJ; Dallas, TX; Philadelphia, PA; Chicago, IL; Charlotte, NC; Arlington County, Arlington, VA; St. Louis, MO; NYC; Atlanta, GA; San Diego, CA",
+  "us": true,
+  "years": null
+ },
+ "agg-1560332f-3e4c-4d15-819d-df9bf4889deb": {
+  "company": "__aggregators__",
+  "loc": "West Palm Beach, FL",
+  "us": true,
+  "years": null
+ },
+ "agg-1e295cb0-851c-4444-95da-daa70198fa7d": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-1e522b83-c1fe-4341-840b-cfe5d4b04790": {
+  "company": "__aggregators__",
+  "loc": "Honolulu, HI; Annapolis Junction, MD; Colorado Springs, CO; McLean, VA; Rome, NY; Panama City, FL; Charleston, SC; Atlanta, GA; Huntsville, AL; San Diego, CA; El Segundo, CA",
+  "us": true,
+  "years": null
+ },
+ "agg-1eeacbc8-6f20-4cf6-b5a2-0a2578151236": {
+  "company": "__aggregators__",
+  "loc": "Ardmore, PA",
+  "us": true,
+  "years": null
+ },
+ "agg-202582b8-f2ba-49d1-a082-3974fba7627a": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-260ebea6-b3a6-4e5e-8824-71490c13d10f": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-2958c86d-fef5-4422-a0a1-7bd489bfebf1": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-2c1a920f-ed76-4384-9a74-6cf0d01a9123": {
+  "company": "__aggregators__",
+  "loc": "Westport, CT",
+  "us": true,
+  "years": null
+ },
+ "agg-2d6b647d-ac44-4539-b4ac-403a696b90b1": {
+  "company": "__aggregators__",
+  "loc": "SF",
+  "us": true,
+  "years": null
+ },
+ "agg-2dcc58d5-e980-425f-8373-76d26b5546c2": {
+  "company": "__aggregators__",
+  "loc": "Bellevue, WA",
+  "us": true,
+  "years": null
+ },
+ "agg-30dc3855-0151-4bc1-bc73-852befcb0a29": {
+  "company": "__aggregators__",
+  "loc": "Wichita, KS",
+  "us": true,
+  "years": null
+ },
+ "agg-3197c0fa-efa1-4efc-9c3a-37fd84829e4a": {
+  "company": "__aggregators__",
+  "loc": "Dallas, TX",
+  "us": true,
+  "years": null
+ },
+ "agg-3647bae3-c200-4a53-b1c7-95950bfb5d06": {
+  "company": "__aggregators__",
+  "loc": "Quantico, VA; Stafford, VA",
+  "us": true,
+  "years": null
+ },
+ "agg-3c660071-514f-4ae0-933a-05082c35f633": {
+  "company": "__aggregators__",
+  "loc": "SF; Chicago, IL; NYC; Mountain View, CA; Atlanta, GA",
+  "us": true,
+  "years": null
+ },
+ "agg-3f17b1a4-77d1-4546-a76d-4448dc49d163": {
+  "company": "__aggregators__",
+  "loc": "Atlanta, GA",
+  "us": true,
+  "years": null
+ },
+ "agg-3f1af33c-1a12-43ba-b656-613117851e83": {
+  "company": "__aggregators__",
+  "loc": "Bala Cynwyd, PA",
+  "us": true,
+  "years": null
+ },
+ "agg-439c65c1-64f2-461c-8ca1-ca36969ef10a": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-44352150-beb1-4841-b767-18cd1d30802a": {
+  "company": "__aggregators__",
+  "loc": "San Antonio, TX",
+  "us": true,
+  "years": null
+ },
+ "agg-443c0a68-63ca-4026-94b7-cf3e555f2d0f": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-45121612-e5f7-499d-a2b8-403f1234f051": {
+  "company": "__aggregators__",
+  "loc": "London, UK",
+  "us": false,
+  "years": null
+ },
+ "agg-48008e25-fd18-4181-a61e-792a9c962548": {
+  "company": "__aggregators__",
+  "loc": "Philadelphia, PA; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-4c0ecb7d-5370-4670-b348-d2eb4e6be3f6": {
+  "company": "__aggregators__",
+  "loc": "Mountain View, CA",
+  "us": true,
+  "years": null
+ },
+ "agg-516cd8de-9e5d-41e9-ba3a-8390dc0a1d84": {
+  "company": "__aggregators__",
+  "loc": "Austin, TX",
+  "us": true,
+  "years": null
+ },
+ "agg-51f32fb7-7598-42ca-8622-4c4e85906b46": {
+  "company": "__aggregators__",
+  "loc": "Washington, DC",
+  "us": true,
+  "years": null
+ },
+ "agg-55723c85-bd8c-4d95-be54-2a6851a48b6c": {
+  "company": "__aggregators__",
+  "loc": "Philadelphia, PA; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-55c03818-d743-45eb-bb1d-d9d6f3cdcc5b": {
+  "company": "__aggregators__",
+  "loc": "London, UK",
+  "us": false,
+  "years": null
+ },
+ "agg-5b0e9d21-c3ae-4d90-942f-5d0d6ac9c90b": {
+  "company": "__aggregators__",
+  "loc": "Honolulu, HI; Annapolis Junction, MD; Colorado Springs, CO; McLean, VA; Rome, NY; Panama City, FL; Charleston, SC; Atlanta, GA; Huntsville, AL; San Diego, CA; El Segundo, CA",
+  "us": true,
+  "years": null
+ },
+ "agg-60f69f38-4cc3-4dbd-a041-e8208a00725c": {
+  "company": "__aggregators__",
+  "loc": "London, UK",
+  "us": false,
+  "years": null
+ },
+ "agg-629fac72-4880-42e9-b648-cdfa036a00ac": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-6470fc04-154d-4d53-9a4c-9f69aaba3aaf": {
+  "company": "__aggregators__",
+  "loc": "Philadelphia, PA; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-6b207657-76ee-4a7b-aa19-553a773d7f58": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-70c5e345-3c27-4d13-be7f-38b995fcf2ce": {
+  "company": "__aggregators__",
+  "loc": "Palo Alto, CA; Seattle, WA; SF; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-747b784e-260a-408e-9aaa-b44aae10b4e9": {
+  "company": "__aggregators__",
+  "loc": "Palo Alto, CA; Cambridge, MA; Madison, WI; Seattle, WA; Washington, DC; SF; Austin, TX; LA; San Jose, CA; Irvine, CA; South SF; Redwood City, CA; Raleigh, NC; San Bruno, CA; Redmond, WA; Durham, NC; Ann Arbor, MI; Santa Cruz, CA; Chicago, IL; Goleta, CA; Pittsburgh, PA; Kirkland, WA; Reston, VA; NYC; Bellevue, WA; Sunnyvale, CA; Mountain View, CA; Portland, OR; Boulder, CO; Atlanta, GA; San Diego, CA",
+  "us": true,
+  "years": null
+ },
+ "agg-765bb91e-34d7-4746-8e11-8598e700e845": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-767220be-24ed-405b-8e32-d10963671dc7": {
+  "company": "__aggregators__",
+  "loc": "Georgia",
+  "us": false,
+  "years": null
+ },
+ "agg-7f1252c2-2dd8-4334-9c9c-8ace10b21273": {
+  "company": "__aggregators__",
+  "loc": "Menlo Park, CA; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-8540d9e9-5a90-4ecb-a7f6-b854e696fb8e": {
+  "company": "__aggregators__",
+  "loc": "London, UK",
+  "us": false,
+  "years": null
+ },
+ "agg-854edc4e-b75d-45db-b9f6-9af76f207298": {
+  "company": "__aggregators__",
+  "loc": "Atlanta, GA",
+  "us": true,
+  "years": null
+ },
+ "agg-8668b886-e169-4a45-ae60-da68a6f0eabd": {
+  "company": "__aggregators__",
+  "loc": "Jacksonville, FL",
+  "us": true,
+  "years": null
+ },
+ "agg-8df7539c-d0c7-4783-8d10-a19510da93da": {
+  "company": "__aggregators__",
+  "loc": "Redmond, WA",
+  "us": true,
+  "years": null
+ },
+ "agg-9128f079-81ee-4606-84df-146be42a2b85": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-9176ab13-a88c-4083-a4e2-72bf78318423": {
+  "company": "__aggregators__",
+  "loc": "Bala Cynwyd, PA",
+  "us": true,
+  "years": null
+ },
+ "agg-9823b609-27f5-4c61-84a8-4ff83ad1b902": {
+  "company": "__aggregators__",
+  "loc": "London, UK",
+  "us": false,
+  "years": null
+ },
+ "agg-9d3e4916-4e1e-4317-83a1-92d2664ed59b": {
+  "company": "__aggregators__",
+  "loc": "Dallas, TX",
+  "us": true,
+  "years": null
+ },
+ "agg-a815c1a3-823d-405a-99ea-e82fbbb247cd": {
+  "company": "__aggregators__",
+  "loc": "Dallas, TX",
+  "us": true,
+  "years": null
+ },
+ "agg-ac439b9e-f181-49b4-8c99-d03558039e49": {
+  "company": "__aggregators__",
+  "loc": "Falls Church, VA",
+  "us": true,
+  "years": null
+ },
+ "agg-ac6aa9c2-ad7f-4788-9694-b6b784eb53a2": {
+  "company": "__aggregators__",
+  "loc": "Tampa, FL",
+  "us": true,
+  "years": null
+ },
+ "agg-adfa4c3b-1213-4bf2-a61f-026177398245": {
+  "company": "__aggregators__",
+  "loc": "London, UK; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-b2378902-0565-466e-8c16-f3e53b4f62e3": {
+  "company": "__aggregators__",
+  "loc": "Tampa, FL",
+  "us": true,
+  "years": null
+ },
+ "agg-b55ad3ad-86ef-4a40-9c55-0bc3f7bfb9a2": {
+  "company": "__aggregators__",
+  "loc": "London, UK",
+  "us": false,
+  "years": null
+ },
+ "agg-b6a6b28f-c858-4ef8-b6b4-aeda2206e9ad": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-bb6a3336-da15-4b50-b989-9e84766d0e86": {
+  "company": "__aggregators__",
+  "loc": "Menlo Park, CA",
+  "us": true,
+  "years": null
+ },
+ "agg-bc5fd93d-1adf-4324-a4e2-4dc91147bf69": {
+  "company": "__aggregators__",
+  "loc": "Palo Alto, CA; Seattle, WA; SF; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-bec41fe0-ae4c-44d3-bddd-15ca4a245c18": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-c7fba807-5093-4c31-8530-a4f7cc173e57": {
+  "company": "__aggregators__",
+  "loc": "Boston, MA",
+  "us": true,
+  "years": null
+ },
+ "agg-c8b772fa-9433-4ff4-8516-2c6249a464dd": {
+  "company": "__aggregators__",
+  "loc": "Seattle, WA; South SF; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-c924c806-5fa8-4f1d-9765-da6d89a05dc7": {
+  "company": "__aggregators__",
+  "loc": "New York, NY; San Francisco, CA",
+  "us": true,
+  "years": null
+ },
+ "agg-ce15dae3-7399-4de2-93b2-1047bc6aedc8": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-d1bd4c62-1898-4f9d-be41-c433dacb61f5": {
+  "company": "__aggregators__",
+  "loc": "Ardmore, PA",
+  "us": true,
+  "years": null
+ },
+ "agg-d9bb2856-f02d-4539-b7c0-81e9ade1a86b": {
+  "company": "__aggregators__",
+  "loc": "Toronto, ON, Canada",
+  "us": false,
+  "years": null
+ },
+ "agg-dbf537c0-6832-44db-a0c1-b567faf0971d": {
+  "company": "__aggregators__",
+  "loc": "Irving, TX",
+  "us": true,
+  "years": null
+ },
+ "agg-dc4fde37-ff4b-4326-ad59-9a80cfc0019f": {
+  "company": "__aggregators__",
+  "loc": "Belfast, UK",
+  "us": false,
+  "years": null
+ },
+ "agg-de926b0a-99e7-4dbd-94cd-334ec565be9f": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-df315241-eb49-45d9-af28-1d1bd4760716": {
+  "company": "__aggregators__",
+  "loc": "San Diego, CA",
+  "us": true,
+  "years": null
+ },
+ "agg-e3f3f004-23e7-439a-ab30-792358e16b7f": {
+  "company": "__aggregators__",
+  "loc": "SF; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-e4fe1246-7b41-43d4-ae14-874fab3e83aa": {
+  "company": "__aggregators__",
+  "loc": "Atlanta, GA",
+  "us": true,
+  "years": null
+ },
+ "agg-e7efbdf7-1fb3-47ce-bca3-4ad42107a5a7": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-e91b16a1-3d02-4a4f-a1f4-9e894c60c881": {
+  "company": "__aggregators__",
+  "loc": "Seattle, WA",
+  "us": true,
+  "years": null
+ },
+ "agg-ea185fae-1828-4e79-9bfa-34dc512cce8c": {
+  "company": "__aggregators__",
+  "loc": "London, UK",
+  "us": false,
+  "years": null
+ },
+ "agg-ed7434b9-376e-4899-b642-573225c9c7c9": {
+  "company": "__aggregators__",
+  "loc": "Albany, NY",
+  "us": true,
+  "years": null
+ },
+ "agg-efd12c2b-ee8c-4336-b12d-d2cfad76be41": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-f3cb1e27-85ef-4529-9ba5-6fb9462c60e9": {
+  "company": "__aggregators__",
+  "loc": "London, UK",
+  "us": false,
+  "years": null
+ },
+ "agg-f3fffaac-34e8-4f3e-aa74-fb1928331995": {
+  "company": "__aggregators__",
+  "loc": "Salt Lake City, UT",
+  "us": true,
+  "years": null
+ },
+ "agg-f4efdf50-f493-45be-a118-8178438f8958": {
+  "company": "__aggregators__",
+  "loc": "Tampa, FL",
+  "us": true,
+  "years": null
+ },
+ "agg-f6b73d49-ad99-40ba-844a-4f885a901a91": {
+  "company": "__aggregators__",
+  "loc": "Dallas, TX",
+  "us": true,
+  "years": null
+ },
+ "agg-fc37e578-b9e2-475c-8b6a-2fcf313f6d7c": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
+ "amz-10468289": {
+  "company": "Amazon",
+  "loc": "US, WA, Bellevue",
+  "us": true,
+  "years": 2
+ },
+ "amz-10494815": {
+  "company": "Amazon",
+  "loc": "US, WA, Bellevue",
+  "us": true,
+  "years": 2
+ },
+ "amz-10509454": {
+  "company": "Amazon",
+  "loc": "US, WA, Redmond",
+  "us": true,
+  "years": 1
+ },
+ "amz-10510852": {
+  "company": "Amazon",
+  "loc": "US, WA, Bellevue",
+  "us": true,
+  "years": 1
+ },
+ "amz-10561694": {
+  "company": "Amazon",
+  "loc": "US, NJ, Newark",
+  "us": true,
+  "years": 2
+ },
+ "amz-10569910": {
+  "company": "Amazon",
+  "loc": "US, WA, Redmond",
+  "us": true,
+  "years": 3
+ },
+ "amz-10570863": {
+  "company": "Amazon",
+  "loc": "US, TX, Austin",
+  "us": true,
+  "years": 1
+ },
+ "amz-10580770": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
+  "us": true,
+  "years": 1
+ },
+ "amz-10586988": {
+  "company": "Amazon",
+  "loc": "US, WA, Bellevue",
+  "us": true,
+  "years": 1
+ },
+ "amz-10598770": {
+  "company": "Amazon",
+  "loc": "US, WA, Redmond",
+  "us": true,
+  "years": 2
+ },
+ "amz-10606720": {
+  "company": "Amazon",
+  "loc": "US, NY, New York",
+  "us": true,
+  "years": 1
+ },
+ "amz-10609193": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
+  "us": true,
+  "years": null
+ },
+ "amz-10609827": {
+  "company": "Amazon",
+  "loc": "US, MA, Westboro",
+  "us": true,
+  "years": 2
+ },
+ "amz-10609853": {
+  "company": "Amazon",
+  "loc": "US, CA, San Francisco",
+  "us": true,
+  "years": 3
+ },
+ "amz-10610060": {
+  "company": "Amazon",
+  "loc": "US, WA, Bellevue",
+  "us": true,
+  "years": 2
+ },
+ "amz-10613550": {
+  "company": "Amazon",
+  "loc": "US, WA, Bellevue",
+  "us": true,
+  "years": 1
+ },
+ "amz-10614055": {
+  "company": "Amazon",
+  "loc": "US, WA, Bellevue",
+  "us": true,
+  "years": 1
+ },
+ "amz-10614183": {
+  "company": "Amazon",
+  "loc": "US, WA, Bellevue",
+  "us": true,
+  "years": 2
+ },
+ "amz-10614359": {
+  "company": "Amazon",
+  "loc": "US, KY, Florence",
+  "us": true,
+  "years": 3
+ },
+ "amz-10616006": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
+  "us": true,
+  "years": null
+ },
+ "amz-10619087": {
+  "company": "Amazon",
+  "loc": "US, TX, Austin",
+  "us": true,
+  "years": 3
+ },
+ "amz-10620345": {
+  "company": "Amazon",
+  "loc": "US, NY, New York",
+  "us": true,
+  "years": 5
+ },
+ "amz-10620575": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
+  "us": true,
+  "years": 1
+ },
+ "amz-10620800": {
+  "company": "Amazon",
+  "loc": "US, CA, Culver City",
+  "us": true,
+  "years": null
+ },
+ "ef-netflix.com-790319418775": {
+  "company": "Netflix",
+  "loc": "Los Gatos,California,United States of America",
+  "us": true,
+  "years": 4
+ },
+ "ef-netflix.com-790319418868": {
+  "company": "Netflix",
+  "loc": "Los Angeles,California,United States of America",
+  "us": true,
+  "years": 4
+ },
+ "ef-netflix.com-790319702952": {
+  "company": "Netflix",
+  "loc": "New York,New York,United States of America",
+  "us": true,
+  "years": 3
+ },
  "gh-aqr-7558085": {
   "us": true,
   "years": 1
@@ -916,6 +1588,270 @@
   "years": null
  },
  "lv-palantir-fd952b52-7b9c-4056-a3dd-0bc41fcfe603": {
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Commercial-Banking-Portfolio-Associate_R-589647": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-588285": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-588288": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-588290": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Corporate-Banking-Analyst---Fund-Finance-Portfolio-Management_R-585144": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/CITY-OF-LONDON/Analyst--Leveraged-Finance-Capital-Markets_R-589292": {
+  "company": "Wells Fargo",
+  "loc": "CITY OF LONDON,",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/CORVALLIS-OR/Client-Associate_R-587246": {
+  "company": "Wells Fargo",
+  "loc": "CORVALLIS, OR",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/DES-MOINES-IA/Business-Relationship-Support-Associate---GPL-Dedicated-CSO-3_R-588981": {
+  "company": "Wells Fargo",
+  "loc": "DES MOINES, IA; MINNEAPOLIS, MN",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/EL-SEGUNDO-CA/Public-Finance-Program-Analyst---West-Region_R-588658": {
+  "company": "Wells Fargo",
+  "loc": "EL SEGUNDO, CA; SAN FRANCISCO, CA",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/FLORENCE-SC/Associate-Roving-Personal-Banker_R-584096": {
+  "company": "Wells Fargo",
+  "loc": "FLORENCE, SC; DILLON, SC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/HAVRE-MT/Associate-Personal-Banker--SAFE----Havre_R-585994": {
+  "company": "Wells Fargo",
+  "loc": "HAVRE, MT",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/HEWLETT-NY/Associate-Personal-Banker---Hewlett-Branch_R-586069": {
+  "company": "Wells Fargo",
+  "loc": "HEWLETT, NY",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/HONOLULU-HI/Registered-Client-Associate_R-587342": {
+  "company": "Wells Fargo",
+  "loc": "HONOLULU, HI",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/Hyderabad-India/Commercial-Real-Estate-Portfolio-Associate_R-568077-1": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": 3
+ },
+ "wd-wf-/job/Hyderabad-India/Securities-Research-Associate---Corporate-Banking---Shift-timings-4-PM-to-2-AM_R-589724": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/LAKE-OSWEGO-OR/Registered-Client-Associate_R-587248": {
+  "company": "Wells Fargo",
+  "loc": "LAKE OSWEGO, OR",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/LAS-VEGAS-NV/Client-Associate_R-589275": {
+  "company": "Wells Fargo",
+  "loc": "LAS VEGAS, NV",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/MINNEAPOLIS-MN/Customer-Service-Associate-Licensed_R-582602": {
+  "company": "Wells Fargo",
+  "loc": "MINNEAPOLIS, MN",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/MINNEAPOLIS-MN/Customer-Service-Associate-Licensed_R-590644": {
+  "company": "Wells Fargo",
+  "loc": "MINNEAPOLIS, MN",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/MINNEAPOLIS-MN/Fraud---Claims-Operations-Associate_R-588257": {
+  "company": "Wells Fargo",
+  "loc": "MINNEAPOLIS, MN",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/NEW-YORK-NY/Associate-Executive-Specialist---CIB-Markets_R-589069-1": {
+  "company": "Wells Fargo",
+  "loc": "NEW YORK, NY",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/NEW-YORK-NY/Equity-Research---Securities-Research-Associate---Chemicals_R-588136": {
+  "company": "Wells Fargo",
+  "loc": "NEW YORK, NY",
+  "us": true,
+  "years": 2
+ },
+ "wd-wf-/job/NEW-YORK-NY/Equity-Research-Associate--Software---Small---Mid-Cap_R-572381": {
+  "company": "Wells Fargo",
+  "loc": "NEW YORK, NY",
+  "us": true,
+  "years": 2
+ },
+ "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
+  "company": "Wells Fargo",
+  "loc": "NEW YORK, NY; CHARLOTTE, NC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/OAKLAND-CA/Associate-Personal-Banker-Oakland-Chinatown_R-584198": {
+  "company": "Wells Fargo",
+  "loc": "OAKLAND, CA",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587": {
+  "company": "Wells Fargo",
+  "loc": "SAN FRANCISCO, CA; LOS ANGELES, CA",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Associate-Fiduciary-Specialist---International_R-576278": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor--Back-Office---Lockbox-_R-582497": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor--Lockbox_R-581516": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor_R-587187-1": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Associate-Private-Wealth-Portfolio-Specialist_R-580313": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Credit-Portfolio-Associate_R-569092-1": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Customer-Service-Associate-Licensed_R-569253": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Customer-Service-Associate-Licensed_R-585165": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Due-Diligence-Associate---ACH-Operations_R-586851": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
+  "years": 5
+ },
+ "wd-wf-/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Spanish_R-581156-4": {
+  "company": "Wells Fargo",
+  "loc": "Taguig City, Philippines",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative--Pampanga-Job-Fair-_R-587310": {
+  "company": "Wells Fargo",
+  "loc": "Taguig City, Philippines",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative_R-581182": {
+  "company": "Wells Fargo",
+  "loc": "Taguig City, Philippines",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Taguig-City-Philippines/Technology-Operations-Analyst_R-565525": {
+  "company": "Wells Fargo",
+  "loc": "Taguig City, Philippines",
+  "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/Taguig-City-Philippines/Underwriting-Associate---Personal-Loan_R-584161": {
+  "company": "Wells Fargo",
+  "loc": "Taguig City, Philippines",
+  "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/WASHINGTON-DC/Registered-Client-Associate_R-588348": {
+  "company": "Wells Fargo",
+  "loc": "WASHINGTON, DC",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1": {
+  "company": "Wells Fargo",
+  "loc": "WASHINGTON DC; CHICAGO, IL",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/WESTON-FL/Credit-Product-Portfolio-Specialist-Bilingual_R-584215": {
+  "company": "Wells Fargo",
+  "loc": "WESTON, FL",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/WILMINGTON-DE/Business-Analyst--Branded-Cards-Strategy---Analytics_R-584952": {
+  "company": "Wells Fargo",
+  "loc": "WILMINGTON, DE; IRVING, TX; CHARLOTTE, NC",
   "us": true,
   "years": null
  }

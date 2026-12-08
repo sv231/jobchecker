@@ -1,93 +1,111 @@
 {
  "2K": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "2k"
+  "slug": "2k",
+  "v": "3"
  },
  "AMD": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "AQR": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "aqr"
+  "slug": "aqr",
+  "v": "3"
  },
  "Accenture": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Activision": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Amazon": {
-  "checked": 1796691647.775307,
-  "platform": null,
-  "slug": null
+  "checked": 1796699462.2246702,
+  "platform": "amazon",
+  "slug": "us",
+  "v": "3"
  },
  "Apple": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Blackstone": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Booz Allen": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Brex": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "brex"
+  "slug": "brex",
+  "v": "3"
  },
  "Bridgewater": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Carnival": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Citadel": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Citi": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Coinbase": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "coinbase"
+  "slug": "coinbase",
+  "v": "3"
  },
  "D. E. Shaw": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Deloitte": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Discord": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "discord"
+  "slug": "discord",
+  "v": "3"
  },
  "Disney": {
   "checked": 1796691647.775307,
@@ -95,228 +113,273 @@
   "slug": "disney"
  },
  "EY-Parthenon": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "FT Partners": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "FanDuel": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "fanduel"
+  "slug": "fanduel",
+  "v": "3"
  },
  "Fidelity": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Figma": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "figma"
+  "slug": "figma",
+  "v": "3"
  },
  "GE Vernova": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Goldman Sachs": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Google": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Home Depot": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Hudson River Trading": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "wehrtyou"
+  "slug": "wehrtyou",
+  "v": "3"
  },
  "Interactive Brokers": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Intuit": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "JPMorgan": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Liberty Mutual": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Lowe's": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Man Group": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "mangroup"
+  "slug": "mangroup",
+  "v": "3"
  },
  "Mastercard": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Meta": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Microsoft": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Millennium": {
-  "checked": 1796691647.775307,
-  "platform": null,
-  "slug": null
+  "checked": 1796699462.2246702,
+  "platform": "workday",
+  "slug": "mlp.wd5.myworkdayjobs.com|mlp|mlpcareers",
+  "v": "3"
  },
  "Netflix": {
-  "checked": 1796691647.775307,
-  "platform": null,
-  "slug": null
+  "checked": 1796699462.2246702,
+  "platform": "eightfold",
+  "slug": "explore.jobs.netflix.net|netflix.com",
+  "v": "3"
  },
  "Nintendo of America": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "nintendo"
+  "slug": "nintendo",
+  "v": "3"
  },
  "Northrop Grumman": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "PGIM": {
-  "checked": 1796691647.775307,
-  "platform": null,
-  "slug": null
+  "checked": 1796699462.2246702,
+  "platform": "workday",
+  "slug": "pru.wd5.myworkdayjobs.com|pru|Careers",
+  "v": "3"
  },
  "Palantir": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "lever",
-  "slug": "palantir"
+  "slug": "palantir",
+  "v": "3"
  },
  "Paramount": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Pinterest": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "pinterest"
+  "slug": "pinterest",
+  "v": "3"
  },
  "Point72": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "point72"
+  "slug": "point72",
+  "v": "3"
  },
  "Rippling": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Schonfeld": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "schonfeld"
+  "slug": "schonfeld",
+  "v": "3"
  },
  "Southwest": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Starbucks": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "State Street": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Stripe": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "stripe"
+  "slug": "stripe",
+  "v": "3"
  },
  "Susquehanna": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "T. Rowe Price": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Target": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Two Sigma": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Uber": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "United Airlines": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "UnitedHealth Group": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Virtu": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": "greenhouse",
-  "slug": "virtu"
+  "slug": "virtu",
+  "v": "3"
  },
  "Visa": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  },
  "Wells Fargo": {
-  "checked": 1796691647.775307,
-  "platform": null,
-  "slug": null
+  "checked": 1796699462.2246702,
+  "platform": "workday",
+  "slug": "wd1.myworkdaysite.com|wf|WellsFargoJobs",
+  "v": "3"
  },
  "Wolverine": {
-  "checked": 1796691647.775307,
+  "checked": 1796699462.2246702,
   "platform": null,
-  "slug": null
+  "slug": null,
+  "v": "3"
  }
 }
