@@ -1,0 +1,355 @@
+[
+ {
+  "name": "Two Sigma",
+  "group": "Trading and research",
+  "try": [
+   "twosigma"
+  ]
+ },
+ {
+  "name": "Bridgewater",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Interactive Brokers",
+  "group": "Trading and research",
+  "try": [
+   "ibkr"
+  ]
+ },
+ {
+  "name": "T. Rowe Price",
+  "group": "Trading and research",
+  "try": [
+   "troweprice"
+  ]
+ },
+ {
+  "name": "Man Group",
+  "group": "Trading and research",
+  "try": [
+   "mangroup"
+  ]
+ },
+ {
+  "name": "Goldman Sachs",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Citadel",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "AQR",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "PGIM",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Blackstone",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "State Street",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "JPMorgan",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Wells Fargo",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Citi",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "D. E. Shaw",
+  "group": "Trading and research",
+  "try": [
+   "deshaw"
+  ]
+ },
+ {
+  "name": "Wolverine",
+  "group": "Trading and research",
+  "try": [
+   "wolverinetrading"
+  ]
+ },
+ {
+  "name": "Fidelity",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Millennium",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Point72",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Schonfeld",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Susquehanna",
+  "group": "Trading and research",
+  "try": [
+   "sig",
+   "susquehanna"
+  ]
+ },
+ {
+  "name": "Hudson River Trading",
+  "group": "Trading and research",
+  "try": [
+   "wehrtyou",
+   "hudsonrivertrading"
+  ]
+ },
+ {
+  "name": "Virtu",
+  "group": "Trading and research",
+  "try": []
+ },
+ {
+  "name": "Google",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Amazon",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Palantir",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Apple",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Microsoft",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Meta",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Netflix",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Uber",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Coinbase",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Stripe",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Figma",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Intuit",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Pinterest",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Rippling",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Brex",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Visa",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Mastercard",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "AMD",
+  "group": "Tech and data",
+  "try": []
+ },
+ {
+  "name": "Booz Allen",
+  "group": "Tech and data",
+  "try": [
+   "boozallen"
+  ]
+ },
+ {
+  "name": "Disney",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "Paramount",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "Discord",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "2K",
+  "group": "Media, gaming and consumer",
+  "try": [
+   "2k",
+   "taketwo"
+  ]
+ },
+ {
+  "name": "Activision",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "Nintendo of America",
+  "group": "Media, gaming and consumer",
+  "try": [
+   "nintendo"
+  ]
+ },
+ {
+  "name": "FanDuel",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "Starbucks",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "Target",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "Home Depot",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "Lowe's",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "Carnival",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "Southwest",
+  "group": "Media, gaming and consumer",
+  "try": []
+ },
+ {
+  "name": "United Airlines",
+  "group": "Media, gaming and consumer",
+  "try": [
+   "united"
+  ]
+ },
+ {
+  "name": "UnitedHealth Group",
+  "group": "Other",
+  "try": [
+   "unitedhealthgroup"
+  ]
+ },
+ {
+  "name": "GE Vernova",
+  "group": "Other",
+  "try": [
+   "gevernova"
+  ]
+ },
+ {
+  "name": "EY-Parthenon",
+  "group": "Other",
+  "try": []
+ },
+ {
+  "name": "Deloitte",
+  "group": "Other",
+  "try": []
+ },
+ {
+  "name": "Accenture",
+  "group": "Other",
+  "try": []
+ },
+ {
+  "name": "Northrop Grumman",
+  "group": "Other",
+  "try": []
+ },
+ {
+  "name": "Liberty Mutual",
+  "group": "Other",
+  "try": []
+ },
+ {
+  "name": "FT Partners",
+  "group": "Other",
+  "try": [
+   "ftpartners"
+  ]
+ }
+]
