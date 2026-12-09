@@ -17,12 +17,6 @@
   "us": true,
   "years": null
  },
- "agg-07734488-59c0-444f-8d79-5ab6d4283215": {
-  "company": "__aggregators__",
-  "loc": "McLean, VA",
-  "us": true,
-  "years": null
- },
  "agg-07d9a5af-4f9d-4e8b-bd5b-609ba7e2a32e": {
   "company": "__aggregators__",
   "loc": "NYC",
@@ -305,21 +299,9 @@
   "us": true,
   "years": null
  },
- "agg-ac6aa9c2-ad7f-4788-9694-b6b784eb53a2": {
-  "company": "__aggregators__",
-  "loc": "Tampa, FL",
-  "us": true,
-  "years": null
- },
  "agg-adfa4c3b-1213-4bf2-a61f-026177398245": {
   "company": "__aggregators__",
   "loc": "London, UK; NYC",
-  "us": true,
-  "years": null
- },
- "agg-b2378902-0565-466e-8c16-f3e53b4f62e3": {
-  "company": "__aggregators__",
-  "loc": "Tampa, FL",
   "us": true,
   "years": null
  },
@@ -461,12 +443,6 @@
   "us": true,
   "years": null
  },
- "agg-f4efdf50-f493-45be-a118-8178438f8958": {
-  "company": "__aggregators__",
-  "loc": "Tampa, FL",
-  "us": true,
-  "years": null
- },
  "agg-f6b73d49-ad99-40ba-844a-4f885a901a91": {
   "company": "__aggregators__",
   "loc": "Dallas, TX",
@@ -508,12 +484,6 @@
   "loc": "US, NJ, Newark",
   "us": true,
   "years": 2
- },
- "amz-10569910": {
-  "company": "Amazon",
-  "loc": "US, WA, Redmond",
-  "us": true,
-  "years": 3
  },
  "amz-10570863": {
   "company": "Amazon",
@@ -617,11 +587,47 @@
   "us": true,
   "years": null
  },
- "amz-10623539": {
-  "company": "Amazon",
-  "loc": "US, WA, Bellevue",
-  "us": true,
-  "years": 2
+ "ef-netflix.com-790315043614": {
+  "company": "Netflix",
+  "loc": "Vancouver,Canada",
+  "us": false,
+  "years": 5
+ },
+ "ef-netflix.com-790316431938": {
+  "company": "Netflix",
+  "loc": "Vancouver,Canada",
+  "us": false,
+  "years": 5
+ },
+ "ef-netflix.com-790316432046": {
+  "company": "Netflix",
+  "loc": "Vancouver,Canada",
+  "us": false,
+  "years": 5
+ },
+ "ef-netflix.com-790316455886": {
+  "company": "Netflix",
+  "loc": "Sydney,Australia",
+  "us": false,
+  "years": 5
+ },
+ "ef-netflix.com-790318591702": {
+  "company": "Netflix",
+  "loc": "Seoul,Korea, Republic of",
+  "us": false,
+  "years": 3
+ },
+ "ef-netflix.com-790318948903": {
+  "company": "Netflix",
+  "loc": "Manila,Philippines",
+  "us": false,
+  "years": 5
+ },
+ "ef-netflix.com-790319155818": {
+  "company": "Netflix",
+  "loc": "Tokyo,Japan",
+  "us": false,
+  "years": 3
  },
  "ef-netflix.com-790319188137": {
   "company": "Netflix",
@@ -652,6 +658,12 @@
   "loc": "New York,New York,United States of America",
   "us": true,
   "years": 3
+ },
+ "ef-netflix.com-790319746454": {
+  "company": "Netflix",
+  "loc": "Tokyo,Japan",
+  "us": false,
+  "years": 8
  },
  "ef-netflix.com-790319918842": {
   "company": "Netflix",
@@ -1645,12 +1657,6 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/Bengaluru-India/Commercial-Banking-Portfolio-Associate_R-589647": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/CENTRAL-SINGAPORE/Analyst--Treasury-Management-Sales-Support_R-579689": {
   "company": "Wells Fargo",
   "loc": "CENTRAL SINGAPORE,",
@@ -1663,13 +1669,13 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/CHARLOTTE-NC/Corporate-Banking-Analyst---Fund-Finance-Portfolio-Management_R-585144": {
+ "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-589697": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
   "us": true,
   "years": null
  },
- "wd-wf-/job/CHARLOTTE-NC/Fraud---Claims-Operations-Associate_R-590569-1": {
+ "wd-wf-/job/CHARLOTTE-NC/Corporate-Banking-Analyst---Fund-Finance-Portfolio-Management_R-585144": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
   "us": true,
@@ -1711,6 +1717,12 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/HOUSTON-TX/Corporate-Banking-Associate---Oil---Gas_R-580748": {
+  "company": "Wells Fargo",
+  "loc": "HOUSTON, TX",
+  "us": true,
+  "years": 2
+ },
  "wd-wf-/job/Hong-Kong-Hong-Kong/Analyst--Treasury-Management-Sales-Support_R-579692": {
   "company": "Wells Fargo",
   "loc": "Hong Kong, Hong Kong",
@@ -1729,27 +1741,39 @@
   "us": false,
   "years": 3
  },
- "wd-wf-/job/Hyderabad-India/Data-Management-Analyst_R-586129": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": 2
- },
  "wd-wf-/job/Hyderabad-India/Trade-Services-Associate_R-562397": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
   "years": null
  },
- "wd-wf-/job/LAKE-OSWEGO-OR/Registered-Client-Associate_R-587248": {
+ "wd-wf-/job/IRVING-TX/Business-Relationship-Support-Associate---GPL-Dedicated-CSO3_R-579544": {
   "company": "Wells Fargo",
-  "loc": "LAKE OSWEGO, OR",
+  "loc": "IRVING, TX",
   "us": true,
-  "years": 1
+  "years": null
  },
  "wd-wf-/job/LAS-VEGAS-NV/Client-Associate_R-589275": {
   "company": "Wells Fargo",
   "loc": "LAS VEGAS, NV",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/LIGHTHOUSE-POINT-FL/Associate-Personal-Banker--Safe-_R-591164": {
+  "company": "Wells Fargo",
+  "loc": "LIGHTHOUSE POINT, FL",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/LINWOOD-NJ/Client-Associate_R-586248": {
+  "company": "Wells Fargo",
+  "loc": "LINWOOD, NJ",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
+  "company": "Wells Fargo",
+  "loc": "LINWOOD, NJ",
   "us": true,
   "years": 1
  },
@@ -1765,11 +1789,11 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/MINNEAPOLIS-MN/Fraud---Claims-Operations-Associate_R-588257": {
+ "wd-wf-/job/NEW-YORK-NY/CIB-Credit-Sales-and-Trading-Control-Officer_R-589434": {
   "company": "Wells Fargo",
-  "loc": "MINNEAPOLIS, MN",
+  "loc": "NEW YORK, NY",
   "us": true,
-  "years": null
+  "years": 5
  },
  "wd-wf-/job/NEW-YORK-NY/Equity-Research-Associate--Software---Small---Mid-Cap_R-572381": {
   "company": "Wells Fargo",
@@ -1789,9 +1813,9 @@
   "us": true,
   "years": 1
  },
- "wd-wf-/job/OAKLAND-CA/Associate-Personal-Banker-Oakland-Chinatown_R-584198": {
+ "wd-wf-/job/SAN-ANTONIO-TX/Associate-Account-Resolution-Representative_R-591840": {
   "company": "Wells Fargo",
-  "loc": "OAKLAND, CA",
+  "loc": "SAN ANTONIO, TX",
   "us": true,
   "years": null
  },
@@ -1808,12 +1832,6 @@
   "years": 2
  },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor--Back-Office---Lockbox-_R-582497": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor--Lockbox_R-581516": {
   "company": "Wells Fargo",
   "loc": "TAGUIG CITY, 00",
   "us": false,
