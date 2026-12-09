@@ -1585,18 +1585,6 @@
   "us": true,
   "years": null
  },
- "wd-pru-/job/Atlanta-GA-USA/PGIM-Real-Estate--Investment-Associate--Atlanta--Georgia-_R-124934-2": {
-  "company": "PGIM",
-  "loc": "Atlanta, GA, USA",
-  "us": true,
-  "years": null
- },
- "wd-pru-/job/Letterkenny-Ireland/Analyst--Investment-Operations--iRisk-Data-Integrity----PGIM-Ireland_R-125280-1": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
- },
  "wd-pru-/job/Letterkenny-Ireland/Application-Management-Analyst---PGIM-Ireland_R-125219-2": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
@@ -1609,25 +1597,13 @@
   "us": false,
   "years": null
  },
- "wd-pru-/job/Letterkenny-Ireland/Associate--Business-Systems-Analyst--11am---7pm----PGIM-Ireland_R-125277-1": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
- },
  "wd-pru-/job/Letterkenny-Ireland/Business-Systems-Analyst--11am---7pm----PGIM-Ireland_R-125235-1": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
   "us": false,
   "years": null
  },
- "wd-pru-/job/Letterkenny-Ireland/Investment-Analyst---PGIM-Ireland_R-125276-1": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
- },
- "wd-pru-/job/Letterkenny-Ireland/Investment-Operations-Analyst---PGIM-Ireland_R-125256": {
+ "wd-pru-/job/Letterkenny-Ireland/PGIM---Collateral-Management-Operations-Analyst_R-125527-1": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
   "us": false,
@@ -1636,6 +1612,12 @@
  "wd-pru-/job/Letterkenny-Ireland/Stock-Plan-Administration-Analyst---PGIM-Ireland_R-125223": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Minneapolis-MN-USA/Planning---Business-Analyst---ILI_R-125453": {
+  "company": "PGIM",
+  "loc": "2 Locations",
   "us": false,
   "years": null
  },
@@ -1668,6 +1650,12 @@
   "loc": "Bengaluru, India",
   "us": false,
   "years": null
+ },
+ "wd-wf-/job/CENTRAL-SINGAPORE/Analyst--Treasury-Management-Sales-Support_R-579689": {
+  "company": "Wells Fargo",
+  "loc": "CENTRAL SINGAPORE,",
+  "us": false,
+  "years": 2
  },
  "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-588288": {
   "company": "Wells Fargo",
@@ -1723,6 +1711,12 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/Hong-Kong-Hong-Kong/Analyst--Treasury-Management-Sales-Support_R-579692": {
+  "company": "Wells Fargo",
+  "loc": "Hong Kong, Hong Kong",
+  "us": false,
+  "years": 2
+ },
  "wd-wf-/job/Hyderabad-India/Commercial-Loan-Closing-Associate_R-586968": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
@@ -1774,12 +1768,6 @@
  "wd-wf-/job/MINNEAPOLIS-MN/Fraud---Claims-Operations-Associate_R-588257": {
   "company": "Wells Fargo",
   "loc": "MINNEAPOLIS, MN",
-  "us": true,
-  "years": null
- },
- "wd-wf-/job/NEW-YORK-NY/Associate-Executive-Specialist---CIB-Markets_R-589069-1": {
-  "company": "Wells Fargo",
-  "loc": "NEW YORK, NY",
   "us": true,
   "years": null
  },
@@ -1874,6 +1862,12 @@
   "years": null
  },
  "wd-wf-/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative_R-581182": {
+  "company": "Wells Fargo",
+  "loc": "Taguig City, Philippines",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative_R-591594": {
   "company": "Wells Fargo",
   "loc": "Taguig City, Philippines",
   "us": false,
