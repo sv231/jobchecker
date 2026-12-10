@@ -401,6 +401,12 @@
   "us": true,
   "years": null
  },
+ "agg-e769df77-f78f-44e9-9366-58fc08c75905": {
+  "company": "__aggregators__",
+  "loc": "Remote in USA",
+  "us": true,
+  "years": null
+ },
  "agg-e7efbdf7-1fb3-47ce-bca3-4ad42107a5a7": {
   "company": "__aggregators__",
   "loc": "NYC",
@@ -586,6 +592,12 @@
   "loc": "US, CA, Culver City",
   "us": true,
   "years": null
+ },
+ "amz-10625165": {
+  "company": "Amazon",
+  "loc": "US, TX, Austin",
+  "us": true,
+  "years": 3
  },
  "ef-netflix.com-790315043614": {
   "company": "Netflix",
@@ -875,6 +887,12 @@
   "us": true,
   "years": 1
  },
+ "gh-fanduel-8471896": {
+  "company": "FanDuel",
+  "loc": "Jersey City, New Jersey, United States",
+  "us": true,
+  "years": 1
+ },
  "gh-figma-6215865004": {
   "us": true,
   "years": 3
@@ -930,6 +948,12 @@
  "gh-mangroup-5057395101": {
   "us": false,
   "years": 2
+ },
+ "gh-mangroup-5073513101": {
+  "company": "Man Group",
+  "loc": "London",
+  "us": false,
+  "years": null
  },
  "gh-pinterest-8138097": {
   "us": true,
@@ -1391,6 +1415,12 @@
   "us": true,
   "years": 2
  },
+ "gh-stripe-8447255": {
+  "company": "Stripe",
+  "loc": "Bangalore",
+  "us": false,
+  "years": 3
+ },
  "gh-stripe-8461052": {
   "company": "Stripe",
   "loc": "United States",
@@ -1681,6 +1711,18 @@
   "us": true,
   "years": null
  },
+ "wd-wf-/job/CHARLOTTE-NC/Customer-Service-Associate-Licensed_R-591901": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Finance-Data-Management-Analyst_R-583118-1": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC; MINNEAPOLIS, MN",
+  "us": true,
+  "years": 1
+ },
  "wd-wf-/job/CHARLOTTE-NC/Market-Risk-Specialist---Corporate-and-Investment-Banking_R-583111": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
@@ -1795,12 +1837,6 @@
   "us": true,
   "years": 5
  },
- "wd-wf-/job/NEW-YORK-NY/Equity-Research-Associate--Software---Small---Mid-Cap_R-572381": {
-  "company": "Wells Fargo",
-  "loc": "NEW YORK, NY",
-  "us": true,
-  "years": 2
- },
  "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
   "company": "Wells Fargo",
   "loc": "NEW YORK, NY; CHARLOTTE, NC",
@@ -1823,6 +1859,12 @@
   "company": "Wells Fargo",
   "loc": "SAN FRANCISCO, CA; LOS ANGELES, CA",
   "us": true,
+  "years": null
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Associate-Commercial-Loan-Servicing-Representative_R-575971": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
   "years": null
  },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Fiduciary-Specialist---International_R-576278": {

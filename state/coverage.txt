@@ -4,53 +4,53 @@ AMD | not found | - | -
 AQR | greenhouse | aqr | 53
 Accenture | not found | - | -
 Activision | not found | - | -
-Amazon | amazon | us | 332
+Amazon | amazon | us | 330
 Apple | not found | - | -
 Blackstone | not found | - | -
 Booz Allen | not found | - | -
-Brex | greenhouse | brex | 268
+Brex | greenhouse | brex | 271
 Bridgewater | not found | - | -
 Carnival | not found | - | -
 Citadel | not found | - | -
 Citi | not found | - | -
-Coinbase | greenhouse | coinbase | 255
+Coinbase | greenhouse | coinbase | 254
 D. E. Shaw | not found | - | -
 Deloitte | not found | - | -
 Discord | greenhouse | discord | 29
 EY-Parthenon | not found | - | -
 FT Partners | not found | - | -
-FanDuel | greenhouse | fanduel | 108
+FanDuel | greenhouse | fanduel | 109
 Fidelity | not found | - | -
 Figma | greenhouse | figma | 147
 GE Vernova | not found | - | -
 Goldman Sachs | not found | - | -
 Google | not found | - | -
 Home Depot | not found | - | -
-Hudson River Trading | greenhouse | wehrtyou | 84
+Hudson River Trading | greenhouse | wehrtyou | 83
 Interactive Brokers | not found | - | -
 Intuit | not found | - | -
 JPMorgan | not found | - | -
 Liberty Mutual | not found | - | -
 Lowe's | not found | - | -
-Man Group | greenhouse | mangroup | 58
+Man Group | greenhouse | mangroup | 56
 Mastercard | not found | - | -
 Meta | not found | - | -
 Microsoft | not found | - | -
 Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 449
-Nintendo of America | greenhouse | nintendo | 59
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 451
+Nintendo of America | greenhouse | nintendo | 60
 Northrop Grumman | not found | - | -
 PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
 Palantir | lever | palantir | 309
 Paramount | not found | - | -
-Pinterest | greenhouse | pinterest | 133
+Pinterest | greenhouse | pinterest | 132
 Point72 | greenhouse | point72 | 200
 Rippling | not found | - | -
 Schonfeld | greenhouse | schonfeld | 64
 Southwest | not found | - | -
 Starbucks | not found | - | -
 State Street | not found | - | -
-Stripe | greenhouse | stripe | 739
+Stripe | greenhouse | stripe | 738
 Susquehanna | not found | - | -
 T. Rowe Price | not found | - | -
 Target | not found | - | -
