@@ -539,12 +539,6 @@
   "us": true,
   "years": 2
  },
- "amz-10613550": {
-  "company": "Amazon",
-  "loc": "US, WA, Bellevue",
-  "us": true,
-  "years": 1
- },
  "amz-10614055": {
   "company": "Amazon",
   "loc": "US, WA, Bellevue",
@@ -587,65 +581,11 @@
   "us": true,
   "years": 1
  },
- "amz-10620800": {
-  "company": "Amazon",
-  "loc": "US, CA, Culver City",
-  "us": true,
-  "years": null
- },
- "amz-10625165": {
-  "company": "Amazon",
-  "loc": "US, TX, Austin",
-  "us": true,
-  "years": 3
- },
  "amz-10626316": {
   "company": "Amazon",
   "loc": "US, TX, Austin",
   "us": true,
   "years": null
- },
- "ef-netflix.com-790315043614": {
-  "company": "Netflix",
-  "loc": "Vancouver,Canada",
-  "us": false,
-  "years": 5
- },
- "ef-netflix.com-790316431938": {
-  "company": "Netflix",
-  "loc": "Vancouver,Canada",
-  "us": false,
-  "years": 5
- },
- "ef-netflix.com-790316432046": {
-  "company": "Netflix",
-  "loc": "Vancouver,Canada",
-  "us": false,
-  "years": 5
- },
- "ef-netflix.com-790316455886": {
-  "company": "Netflix",
-  "loc": "Sydney,Australia",
-  "us": false,
-  "years": 5
- },
- "ef-netflix.com-790318591702": {
-  "company": "Netflix",
-  "loc": "Seoul,Korea, Republic of",
-  "us": false,
-  "years": 3
- },
- "ef-netflix.com-790318948903": {
-  "company": "Netflix",
-  "loc": "Manila,Philippines",
-  "us": false,
-  "years": 5
- },
- "ef-netflix.com-790319155818": {
-  "company": "Netflix",
-  "loc": "Tokyo,Japan",
-  "us": false,
-  "years": 3
  },
  "ef-netflix.com-790319188137": {
   "company": "Netflix",
@@ -676,12 +616,6 @@
   "loc": "New York,New York,United States of America",
   "us": true,
   "years": 3
- },
- "ef-netflix.com-790319746454": {
-  "company": "Netflix",
-  "loc": "Tokyo,Japan",
-  "us": false,
-  "years": 8
  },
  "ef-netflix.com-790319918842": {
   "company": "Netflix",
@@ -853,6 +787,30 @@
  },
  "gh-brex-8971503002": {
   "us": true,
+  "years": 1
+ },
+ "gh-brex-8983321002": {
+  "company": "Brex",
+  "loc": "New York, New York, United States",
+  "us": true,
+  "years": 1
+ },
+ "gh-brex-8983326002": {
+  "company": "Brex",
+  "loc": "San Francisco, California, United States",
+  "us": true,
+  "years": 1
+ },
+ "gh-brex-8983338002": {
+  "company": "Brex",
+  "loc": "Seattle, Washington, United States",
+  "us": true,
+  "years": 1
+ },
+ "gh-brex-8983403002": {
+  "company": "Brex",
+  "loc": "Vancouver, British Columbia, Canada",
+  "us": false,
   "years": 1
  },
  "gh-coinbase-8131356": {
@@ -1729,18 +1687,6 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-589697": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC",
-  "us": true,
-  "years": null
- },
- "wd-wf-/job/CHARLOTTE-NC/Corporate-Banking-Analyst---Fund-Finance-Portfolio-Management_R-585144": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/CHARLOTTE-NC/Customer-Service-Associate-Licensed_R-591901": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
@@ -1757,12 +1703,6 @@
   "company": "Wells Fargo",
   "loc": "CITY OF LONDON,",
   "us": false,
-  "years": null
- },
- "wd-wf-/job/EL-SEGUNDO-CA/Public-Finance-Program-Analyst---West-Region_R-588658": {
-  "company": "Wells Fargo",
-  "loc": "EL SEGUNDO, CA; SAN FRANCISCO, CA",
-  "us": true,
   "years": null
  },
  "wd-wf-/job/HONOLULU-HI/Registered-Client-Associate_R-587342": {
@@ -1783,11 +1723,11 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Hyderabad-India/Commercial-Real-Estate-Portfolio-Associate_R-568077-1": {
+ "wd-wf-/job/Hyderabad-India/CIB-Lending-Operations-Administration-Associate_R-591011": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
-  "years": 3
+  "years": null
  },
  "wd-wf-/job/Hyderabad-India/Trade-Services-Associate_R-562397": {
   "company": "Wells Fargo",
@@ -1800,12 +1740,6 @@
   "loc": "IRVING, TX",
   "us": true,
   "years": null
- },
- "wd-wf-/job/LAS-VEGAS-NV/Client-Associate_R-589275": {
-  "company": "Wells Fargo",
-  "loc": "LAS VEGAS, NV",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/LIGHTHOUSE-POINT-FL/Associate-Personal-Banker--Safe-_R-591164": {
   "company": "Wells Fargo",
@@ -1824,6 +1758,12 @@
   "loc": "LINWOOD, NJ",
   "us": true,
   "years": 1
+ },
+ "wd-wf-/job/MCLEAN-VA/Commercial-Real-Estate-Associate---GSE_R-590342": {
+  "company": "Wells Fargo",
+  "loc": "MCLEAN, VA",
+  "us": true,
+  "years": 2
  },
  "wd-wf-/job/MELVILLE-NY/Registered-Client-Associate_R-590565": {
   "company": "Wells Fargo",
@@ -1855,10 +1795,22 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2027-Investment-Banking-Summer-Associate-Program--CA----Early-Careers_R-568620": {
+  "company": "Wells Fargo",
+  "loc": "SAN FRANCISCO, CA; LOS ANGELES, CA",
+  "us": true,
+  "years": 2
+ },
  "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587": {
   "company": "Wells Fargo",
   "loc": "SAN FRANCISCO, CA; LOS ANGELES, CA",
   "us": true,
+  "years": null
+ },
+ "wd-wf-/job/TAGUIG-CITY-00/Associate-Commercial-Lending-Servicing-Representative_R-590226": {
+  "company": "Wells Fargo",
+  "loc": "TAGUIG CITY, 00",
+  "us": false,
   "years": null
  },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Commercial-Loan-Servicing-Representative_R-575971": {
@@ -1909,7 +1861,19 @@
   "us": false,
   "years": null
  },
+ "wd-wf-/job/TEMPE-AZ/Merchant-Call-Center-Sales-Associate_R-590947": {
+  "company": "Wells Fargo",
+  "loc": "TEMPE, AZ",
+  "us": true,
+  "years": null
+ },
  "wd-wf-/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Spanish_R-581156-4": {
+  "company": "Wells Fargo",
+  "loc": "Taguig City, Philippines",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Spanish_R-590556-4": {
   "company": "Wells Fargo",
   "loc": "Taguig City, Philippines",
   "us": false,
@@ -1944,12 +1908,6 @@
   "loc": "Taguig City, Philippines",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/WASHINGTON-DC/Registered-Client-Associate_R-588348": {
-  "company": "Wells Fargo",
-  "loc": "WASHINGTON, DC",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1": {
   "company": "Wells Fargo",
