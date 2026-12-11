@@ -149,12 +149,6 @@
   "us": true,
   "years": null
  },
- "agg-4c0ecb7d-5370-4670-b348-d2eb4e6be3f6": {
-  "company": "__aggregators__",
-  "loc": "Mountain View, CA",
-  "us": true,
-  "years": null
- },
  "agg-516cd8de-9e5d-41e9-ba3a-8390dc0a1d84": {
   "company": "__aggregators__",
   "loc": "Austin, TX",
@@ -203,12 +197,6 @@
   "us": true,
   "years": null
  },
- "agg-6b207657-76ee-4a7b-aa19-553a773d7f58": {
-  "company": "__aggregators__",
-  "loc": "NYC",
-  "us": true,
-  "years": null
- },
  "agg-70c5e345-3c27-4d13-be7f-38b995fcf2ce": {
   "company": "__aggregators__",
   "loc": "Palo Alto, CA; Seattle, WA; SF; NYC",
@@ -231,6 +219,12 @@
   "company": "__aggregators__",
   "loc": "Georgia",
   "us": false,
+  "years": null
+ },
+ "agg-7d874436-67c5-40ed-8216-4b14737913b9": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
   "years": null
  },
  "agg-7f1252c2-2dd8-4334-9c9c-8ace10b21273": {
@@ -509,6 +503,12 @@
   "us": true,
   "years": 1
  },
+ "amz-10593916": {
+  "company": "Amazon",
+  "loc": "US, CA, San Francisco",
+  "us": true,
+  "years": 1
+ },
  "amz-10598770": {
   "company": "Amazon",
   "loc": "US, WA, Redmond",
@@ -598,6 +598,12 @@
   "loc": "US, TX, Austin",
   "us": true,
   "years": 3
+ },
+ "amz-10626316": {
+  "company": "Amazon",
+  "loc": "US, TX, Austin",
+  "us": true,
+  "years": null
  },
  "ef-netflix.com-790315043614": {
   "company": "Netflix",
@@ -730,6 +736,12 @@
  "gh-aqr-8358665": {
   "us": true,
   "years": 1
+ },
+ "gh-aqr-8373635": {
+  "company": "AQR",
+  "loc": "Greenwich, CT",
+  "us": true,
+  "years": 5
  },
  "gh-aqr-8381242": {
   "us": false,
@@ -884,6 +896,12 @@
   "years": 2
  },
  "gh-fanduel-8349867": {
+  "us": true,
+  "years": 1
+ },
+ "gh-fanduel-8412171": {
+  "company": "FanDuel",
+  "loc": "New York City",
   "us": true,
   "years": 1
  },
@@ -1183,6 +1201,18 @@
   "us": true,
   "years": 3
  },
+ "gh-schonfeld-8462993": {
+  "company": "Schonfeld",
+  "loc": "Hong Kong, Hong Kong",
+  "us": false,
+  "years": 5
+ },
+ "gh-schonfeld-8473439": {
+  "company": "Schonfeld",
+  "loc": "Zurich, Switzerland",
+  "us": false,
+  "years": 5
+ },
  "gh-stripe-5416444": {
   "us": false,
   "years": 3
@@ -1208,6 +1238,12 @@
   "years": 7
  },
  "gh-stripe-7544547": {
+  "us": false,
+  "years": null
+ },
+ "gh-stripe-7651078": {
+  "company": "Stripe",
+  "loc": "Mexico City",
   "us": false,
   "years": null
  },
@@ -1693,12 +1729,6 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-588288": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-589697": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
@@ -1717,12 +1747,6 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/CHARLOTTE-NC/Finance-Data-Management-Analyst_R-583118-1": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC; MINNEAPOLIS, MN",
-  "us": true,
-  "years": 1
- },
  "wd-wf-/job/CHARLOTTE-NC/Market-Risk-Specialist---Corporate-and-Investment-Banking_R-583111": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
@@ -1733,18 +1757,6 @@
   "company": "Wells Fargo",
   "loc": "CITY OF LONDON,",
   "us": false,
-  "years": null
- },
- "wd-wf-/job/CORVALLIS-OR/Client-Associate_R-587246": {
-  "company": "Wells Fargo",
-  "loc": "CORVALLIS, OR",
-  "us": true,
-  "years": 1
- },
- "wd-wf-/job/DES-MOINES-IA/Business-Relationship-Support-Associate---GPL-Dedicated-CSO-3_R-588981": {
-  "company": "Wells Fargo",
-  "loc": "DES MOINES, IA; MINNEAPOLIS, MN",
-  "us": true,
   "years": null
  },
  "wd-wf-/job/EL-SEGUNDO-CA/Public-Finance-Program-Analyst---West-Region_R-588658": {
@@ -1768,12 +1780,6 @@
  "wd-wf-/job/Hong-Kong-Hong-Kong/Analyst--Treasury-Management-Sales-Support_R-579692": {
   "company": "Wells Fargo",
   "loc": "Hong Kong, Hong Kong",
-  "us": false,
-  "years": 2
- },
- "wd-wf-/job/Hyderabad-India/Commercial-Loan-Closing-Associate_R-586968": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
   "us": false,
   "years": 2
  },
@@ -1848,12 +1854,6 @@
   "loc": "NORWELL, MA",
   "us": true,
   "years": 1
- },
- "wd-wf-/job/SAN-ANTONIO-TX/Associate-Account-Resolution-Representative_R-591840": {
-  "company": "Wells Fargo",
-  "loc": "SAN ANTONIO, TX",
-  "us": true,
-  "years": null
  },
  "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587": {
   "company": "Wells Fargo",
