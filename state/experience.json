@@ -455,12 +455,6 @@
   "us": true,
   "years": null
  },
- "amz-10468289": {
-  "company": "Amazon",
-  "loc": "US, WA, Bellevue",
-  "us": true,
-  "years": 2
- },
  "amz-10494815": {
   "company": "Amazon",
   "loc": "US, WA, Bellevue",
@@ -616,12 +610,6 @@
   "loc": "New York,New York,United States of America",
   "us": true,
   "years": 3
- },
- "ef-netflix.com-790319918842": {
-  "company": "Netflix",
-  "loc": "London,United Kingdom",
-  "us": false,
-  "years": null
  },
  "gh-aqr-7558085": {
   "us": true,
@@ -835,6 +823,12 @@
  },
  "gh-coinbase-8402367": {
   "us": false,
+  "years": 3
+ },
+ "gh-coinbase-8464288": {
+  "company": "Coinbase",
+  "loc": "Remote - USA",
+  "us": true,
   "years": 3
  },
  "gh-discord-8865033002": {
@@ -1621,6 +1615,12 @@
   "us": true,
   "years": null
  },
+ "wd-pru-/job/Hamilton-Bermuda/Associate-Actuary--Valuation---Hybrid-_R-125454-1": {
+  "company": "PGIM",
+  "loc": "Hamilton, Bermuda",
+  "us": false,
+  "years": 3
+ },
  "wd-pru-/job/Letterkenny-Ireland/Application-Management-Analyst---PGIM-Ireland_R-125219-2": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
@@ -1633,7 +1633,25 @@
   "us": false,
   "years": null
  },
+ "wd-pru-/job/Letterkenny-Ireland/Associate-Actuary--Reinsurance-Operations-Analytics---PGIM-Ireland_R-125426-1": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": 5
+ },
  "wd-pru-/job/Letterkenny-Ireland/Business-Systems-Analyst--11am---7pm----PGIM-Ireland_R-125235-1": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Client-Management-Associate--Life-Insurance---PGIM-Ireland_R-125499-1": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": 2
+ },
+ "wd-pru-/job/Letterkenny-Ireland/Finance-Transformation-Business-Analyst---PGIM-Ireland_R-125577-1": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
   "us": false,
@@ -1663,6 +1681,30 @@
   "us": true,
   "years": null
  },
+ "wd-pru-/job/Newark-NJ-USA/Associate--Investment-Operations---Asset-Based-Finance---PGIM-Alternative-Investments--Hybrid--Newark--NJ-_R-125023-2": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": 5
+ },
+ "wd-pru-/job/Newark-NJ-USA/Associate--Investment-Operations---Asset-Based-Finance---PGIM-Alternative-Investments--Hybrid--Newark--NJ-_R-125324-2": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": 5
+ },
+ "wd-pru-/job/Newark-NJ-USA/Associate--Investment-Operations---Bank-Loan-Settlements---PGIM-Alternative-Investments--Hybrid--Newark--NJ-_R-125373-2": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": 5
+ },
+ "wd-pru-/job/Newark-NJ-USA/Associate-Actuary--Retirement---Hybrid-_R-125246-2": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": null
+ },
  "wd-pru-/job/Newark-NJ-USA/PGIM---Investment-Analyst--Portfolio-Analysis-Group_R-125264": {
   "company": "PGIM",
   "loc": "Newark, NJ, USA",
@@ -1670,6 +1712,12 @@
   "years": null
  },
  "wd-pru-/job/Newark-NJ-USA/PGIM-Credit--Investment-Research-Analyst_R-125523-1": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": null
+ },
+ "wd-pru-/job/Newark-NJ-USA/PGIM-Quantitative-Solutions--Trader_R-125459-1": {
   "company": "PGIM",
   "loc": "Newark, NJ, USA",
   "us": true,
@@ -1794,12 +1842,6 @@
   "loc": "NORWELL, MA",
   "us": true,
   "years": 1
- },
- "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2027-Investment-Banking-Summer-Associate-Program--CA----Early-Careers_R-568620": {
-  "company": "Wells Fargo",
-  "loc": "SAN FRANCISCO, CA; LOS ANGELES, CA",
-  "us": true,
-  "years": 2
  },
  "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587": {
   "company": "Wells Fargo",
