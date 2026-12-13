@@ -287,12 +287,6 @@
   "us": true,
   "years": null
  },
- "agg-ac439b9e-f181-49b4-8c99-d03558039e49": {
-  "company": "__aggregators__",
-  "loc": "Falls Church, VA",
-  "us": true,
-  "years": null
- },
  "agg-adfa4c3b-1213-4bf2-a61f-026177398245": {
   "company": "__aggregators__",
   "loc": "London, UK; NYC",
@@ -1615,42 +1609,6 @@
   "us": true,
   "years": null
  },
- "wd-pru-/job/Hamilton-Bermuda/Associate-Actuary--Valuation---Hybrid-_R-125454-1": {
-  "company": "PGIM",
-  "loc": "Hamilton, Bermuda",
-  "us": false,
-  "years": 3
- },
- "wd-pru-/job/Letterkenny-Ireland/Application-Management-Analyst---PGIM-Ireland_R-125219-2": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
- },
- "wd-pru-/job/Letterkenny-Ireland/Asset-Management-Analyst-Graduate---PGIM-Ireland_R-125474-1": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
- },
- "wd-pru-/job/Letterkenny-Ireland/Associate-Actuary--Reinsurance-Operations-Analytics---PGIM-Ireland_R-125426-1": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": 5
- },
- "wd-pru-/job/Letterkenny-Ireland/Business-Systems-Analyst--11am---7pm----PGIM-Ireland_R-125235-1": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
- },
- "wd-pru-/job/Letterkenny-Ireland/Client-Management-Associate--Life-Insurance---PGIM-Ireland_R-125499-1": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": 2
- },
  "wd-pru-/job/Letterkenny-Ireland/Finance-Transformation-Business-Analyst---PGIM-Ireland_R-125577-1": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
@@ -1670,60 +1628,6 @@
   "years": null
  },
  "wd-pru-/job/Minneapolis-MN-USA/Planning---Business-Analyst---ILI_R-125453": {
-  "company": "PGIM",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-pru-/job/Newark-NJ-USA/Associate--Credit-Documentation---PGIM-Investment-Operations--Remote--Newark--NJ-_R-125464-2": {
-  "company": "PGIM",
-  "loc": "Newark, NJ, USA",
-  "us": true,
-  "years": null
- },
- "wd-pru-/job/Newark-NJ-USA/Associate--Investment-Operations---Asset-Based-Finance---PGIM-Alternative-Investments--Hybrid--Newark--NJ-_R-125023-2": {
-  "company": "PGIM",
-  "loc": "Newark, NJ, USA",
-  "us": true,
-  "years": 5
- },
- "wd-pru-/job/Newark-NJ-USA/Associate--Investment-Operations---Asset-Based-Finance---PGIM-Alternative-Investments--Hybrid--Newark--NJ-_R-125324-2": {
-  "company": "PGIM",
-  "loc": "Newark, NJ, USA",
-  "us": true,
-  "years": 5
- },
- "wd-pru-/job/Newark-NJ-USA/Associate--Investment-Operations---Bank-Loan-Settlements---PGIM-Alternative-Investments--Hybrid--Newark--NJ-_R-125373-2": {
-  "company": "PGIM",
-  "loc": "Newark, NJ, USA",
-  "us": true,
-  "years": 5
- },
- "wd-pru-/job/Newark-NJ-USA/Associate-Actuary--Retirement---Hybrid-_R-125246-2": {
-  "company": "PGIM",
-  "loc": "Newark, NJ, USA",
-  "us": true,
-  "years": null
- },
- "wd-pru-/job/Newark-NJ-USA/PGIM---Investment-Analyst--Portfolio-Analysis-Group_R-125264": {
-  "company": "PGIM",
-  "loc": "Newark, NJ, USA",
-  "us": true,
-  "years": null
- },
- "wd-pru-/job/Newark-NJ-USA/PGIM-Credit--Investment-Research-Analyst_R-125523-1": {
-  "company": "PGIM",
-  "loc": "Newark, NJ, USA",
-  "us": true,
-  "years": null
- },
- "wd-pru-/job/Newark-NJ-USA/PGIM-Quantitative-Solutions--Trader_R-125459-1": {
-  "company": "PGIM",
-  "loc": "Newark, NJ, USA",
-  "us": true,
-  "years": null
- },
- "wd-pru-/job/Newark-NJ-USA/PGIM-Real-Estate---Analyst-Associate--Data-Analytics---Governance_R-125266-2": {
   "company": "PGIM",
   "loc": "2 Locations",
   "us": false,
@@ -1770,12 +1674,6 @@
   "loc": "Hong Kong, Hong Kong",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/Hyderabad-India/CIB-Lending-Operations-Administration-Associate_R-591011": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/Hyderabad-India/Trade-Services-Associate_R-562397": {
   "company": "Wells Fargo",
@@ -1843,6 +1741,12 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/PETERSBURG-AK/Petersburg-Associate-Personal-Banker--SAFE-_R-590691": {
+  "company": "Wells Fargo",
+  "loc": "PETERSBURG, AK",
+  "us": true,
+  "years": null
+ },
  "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587": {
   "company": "Wells Fargo",
   "loc": "SAN FRANCISCO, CA; LOS ANGELES, CA",
@@ -1850,12 +1754,6 @@
   "years": null
  },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Commercial-Lending-Servicing-Representative_R-590226": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/TAGUIG-CITY-00/Associate-Commercial-Loan-Servicing-Representative_R-575971": {
   "company": "Wells Fargo",
   "loc": "TAGUIG CITY, 00",
   "us": false,
