@@ -4,11 +4,11 @@ AMD | not found | - | -
 AQR | greenhouse | aqr | 49
 Accenture | not found | - | -
 Activision | not found | - | -
-Amazon | amazon | us | 332
+Amazon | amazon | us | 333
 Apple | not found | - | -
 Blackstone | not found | - | -
 Booz Allen | not found | - | -
-Brex | greenhouse | brex | 285
+Brex | greenhouse | brex | 288
 Bridgewater | not found | - | -
 Carnival | not found | - | -
 Citadel | not found | - | -
@@ -50,9 +50,9 @@ Schonfeld | greenhouse | schonfeld | 64
 Southwest | not found | - | -
 Starbucks | not found | - | -
 State Street | not found | - | -
-Stripe | greenhouse | stripe | 732
+Stripe | greenhouse | stripe | 731
 Susquehanna | not found | - | -
-T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | -
+T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | 20
 Target | not found | - | -
 Two Sigma | not found | - | -
 Uber | not found | - | -
@@ -60,5 +60,5 @@ United Airlines | not found | - | -
 UnitedHealth Group | not found | - | -
 Virtu | greenhouse | virtu | 39
 Visa | not found | - | -
-Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 151
+Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 149
 Wolverine | not found | - | -
