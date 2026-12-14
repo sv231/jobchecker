@@ -47,6 +47,12 @@
   "us": true,
   "years": null
  },
+ "agg-1caa9391-936f-4dc3-9df5-ce8e4ad58225": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
  "agg-1e522b83-c1fe-4341-840b-cfe5d4b04790": {
   "company": "__aggregators__",
   "loc": "Honolulu, HI; Annapolis Junction, MD; Colorado Springs, CO; McLean, VA; Rome, NY; Panama City, FL; Charleston, SC; Atlanta, GA; Huntsville, AL; San Diego, CA; El Segundo, CA",
@@ -566,6 +572,12 @@
  "amz-10620575": {
   "company": "Amazon",
   "loc": "US, WA, Seattle",
+  "us": true,
+  "years": 1
+ },
+ "amz-10622447": {
+  "company": "Amazon",
+  "loc": "US, AZ, Tempe",
   "us": true,
   "years": 1
  },
@@ -1163,6 +1175,12 @@
   "us": false,
   "years": 3
  },
+ "gh-stripe-5423044": {
+  "company": "Stripe",
+  "loc": "Bengaluru",
+  "us": false,
+  "years": 2
+ },
  "gh-stripe-5601881": {
   "us": true,
   "years": 6
@@ -1717,6 +1735,12 @@
   "us": true,
   "years": null
  },
+ "wd-wf-/job/BIRMINGHAM-AL/Roebuck---Associate-Personal-Banker--SAFE-_R-591465": {
+  "company": "Wells Fargo",
+  "loc": "BIRMINGHAM, AL",
+  "us": true,
+  "years": null
+ },
  "wd-wf-/job/CENTRAL-SINGAPORE/Analyst--Treasury-Management-Sales-Support_R-579689": {
   "company": "Wells Fargo",
   "loc": "CENTRAL SINGAPORE,",
@@ -1747,17 +1771,23 @@
   "us": true,
   "years": 1
  },
- "wd-wf-/job/HOUSTON-TX/Corporate-Banking-Associate---Oil---Gas_R-580748": {
-  "company": "Wells Fargo",
-  "loc": "HOUSTON, TX",
-  "us": true,
-  "years": 2
- },
  "wd-wf-/job/Hong-Kong-Hong-Kong/Analyst--Treasury-Management-Sales-Support_R-579692": {
   "company": "Wells Fargo",
   "loc": "Hong Kong, Hong Kong",
   "us": false,
   "years": 2
+ },
+ "wd-wf-/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-591303": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Hyderabad-India/Corporate-Banking-Analyst_R-584056-1": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": 4
  },
  "wd-wf-/job/Hyderabad-India/Trade-Services-Associate_R-562397": {
   "company": "Wells Fargo",

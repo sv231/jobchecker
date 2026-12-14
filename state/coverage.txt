@@ -12,7 +12,7 @@ Brex | greenhouse | brex | 288
 Bridgewater | not found | - | -
 Carnival | not found | - | -
 Citadel | not found | - | -
-Citi | not found | - | -
+Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | -
 Coinbase | greenhouse | coinbase | 245
 D. E. Shaw | not found | - | -
 Deloitte | not found | - | -
@@ -21,8 +21,8 @@ EY-Parthenon | not found | - | -
 FT Partners | not found | - | -
 FanDuel | greenhouse | fanduel | 111
 Fidelity | not found | - | -
-Figma | greenhouse | figma | 147
-GE Vernova | not found | - | -
+Figma | greenhouse | figma | 146
+GE Vernova | workday | gevernova.wd5.myworkdayjobs.com|gevernova|Vernova_ExternalSite | -
 Goldman Sachs | not found | - | -
 Google | not found | - | -
 Home Depot | not found | - | -
@@ -32,19 +32,19 @@ Intuit | not found | - | -
 JPMorgan | not found | - | -
 Liberty Mutual | not found | - | -
 Lowe's | not found | - | -
-Man Group | greenhouse | mangroup | 55
+Man Group | greenhouse | mangroup | 54
 Mastercard | not found | - | -
 Meta | not found | - | -
 Microsoft | not found | - | -
-Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | 0
+Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
 Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 452
 Nintendo of America | greenhouse | nintendo | 57
 Northrop Grumman | not found | - | -
-PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | 20
+PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
 Palantir | lever | palantir | 309
 Paramount | not found | - | -
 Pinterest | greenhouse | pinterest | 130
-Point72 | greenhouse | point72 | 199
+Point72 | greenhouse | point72 | 198
 Rippling | not found | - | -
 Schonfeld | greenhouse | schonfeld | 64
 Southwest | not found | - | -
@@ -52,7 +52,7 @@ Starbucks | not found | - | -
 State Street | not found | - | -
 Stripe | greenhouse | stripe | 731
 Susquehanna | not found | - | -
-T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | 20
+T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | -
 Target | not found | - | -
 Two Sigma | not found | - | -
 Uber | not found | - | -
