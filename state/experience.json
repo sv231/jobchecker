@@ -77,12 +77,6 @@
   "us": true,
   "years": null
  },
- "agg-2c1a920f-ed76-4384-9a74-6cf0d01a9123": {
-  "company": "__aggregators__",
-  "loc": "Westport, CT",
-  "us": true,
-  "years": null
- },
  "agg-2d6b647d-ac44-4539-b4ac-403a696b90b1": {
   "company": "__aggregators__",
   "loc": "SF",
@@ -371,12 +365,6 @@
   "us": true,
   "years": null
  },
- "agg-e769df77-f78f-44e9-9366-58fc08c75905": {
-  "company": "__aggregators__",
-  "loc": "Remote in USA",
-  "us": true,
-  "years": null
- },
  "agg-e7efbdf7-1fb3-47ce-bca3-4ad42107a5a7": {
   "company": "__aggregators__",
   "loc": "NYC",
@@ -503,23 +491,11 @@
   "us": true,
   "years": 2
  },
- "amz-10614055": {
-  "company": "Amazon",
-  "loc": "US, WA, Bellevue",
-  "us": true,
-  "years": 1
- },
  "amz-10614183": {
   "company": "Amazon",
   "loc": "US, WA, Bellevue",
   "us": true,
   "years": 2
- },
- "amz-10614359": {
-  "company": "Amazon",
-  "loc": "US, KY, Florence",
-  "us": true,
-  "years": 3
  },
  "amz-10616006": {
   "company": "Amazon",
@@ -545,17 +521,17 @@
   "us": true,
   "years": null
  },
- "ef-netflix.com-790319188137": {
-  "company": "Netflix",
-  "loc": "Los Gatos,California,United States of America",
+ "amz-10629830": {
+  "company": "Amazon",
+  "loc": "US, TX, Irving",
   "us": true,
-  "years": 5
+  "years": 1
  },
- "ef-netflix.com-790319298965": {
-  "company": "Netflix",
-  "loc": "Los Gatos,California,United States of America",
+ "amz-10629925": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
   "us": true,
-  "years": 3
+  "years": null
  },
  "ef-netflix.com-790319418775": {
   "company": "Netflix",
@@ -888,12 +864,6 @@
  "gh-mangroup-5057395101": {
   "us": false,
   "years": 2
- },
- "gh-mangroup-5073513101": {
-  "company": "Man Group",
-  "loc": "London",
-  "us": false,
-  "years": null
  },
  "gh-pinterest-8138097": {
   "us": true,
@@ -1459,6 +1429,12 @@
   "us": false,
   "years": 3
  },
+ "gh-virtu-8920557002": {
+  "company": "Virtu",
+  "loc": "Austin, TX",
+  "us": true,
+  "years": null
+ },
  "gh-wehrtyou-7407294": {
   "us": true,
   "years": null
@@ -1621,6 +1597,36 @@
   "us": true,
   "years": null
  },
+ "wd-bah-/job/Norfolk-VA/Financial-Analyst_R0254629": {
+  "company": "Booz Allen",
+  "loc": "Norfolk, VA",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Scientist---Space-Intelligence_Req194210-1": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Scientist---Supply-Chain_Req197963": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Scientist_Req190508": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/OPERATIONS-BUSINESS-ANALYST_Req198317-1": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "us": true,
+  "years": null
+ },
  "wd-pru-/job/Letterkenny-Ireland/Finance-Transformation-Business-Analyst---PGIM-Ireland_R-125577-1": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
@@ -1645,93 +1651,39 @@
   "us": false,
   "years": null
  },
- "wd-troweprice-/job/Baltimore-MD/Analyst--Investment-Liaison_83553": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": null
- },
  "wd-troweprice-/job/Baltimore-MD/Analyst--Middle-Office_84363": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
   "years": null
  },
- "wd-troweprice-/job/Baltimore-MD/Associate-Analyst---Financials_84415": {
+ "wd-troweprice-/job/Baltimore-MD/Equity-Trader---TRPIM_84625": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
   "years": null
  },
- "wd-troweprice-/job/Baltimore-MD/Associate-Analyst---Technology_80209": {
+ "wd-troweprice-/job/Baltimore-MD/Portfolio-Specialist--Target-Date-Solutions_83414": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
   "years": null
  },
- "wd-troweprice-/job/Baltimore-MD/Digital-Client-Experience-Analyst_83787": {
+ "wd-troweprice-/job/Baltimore-MD/Tactical-Asset-Allocation-Strategist---Fixed-Income_84184-1": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
   "years": null
  },
- "wd-troweprice-/job/Baltimore-MD/Investment-AI-Solutions-Analyst_81557": {
-  "company": "T. Rowe Price",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-troweprice-/job/Baltimore-MD/Investment-Analyst--Biotechnology-Sector_84291": {
+ "wd-troweprice-/job/Baltimore-MD/XMLNAME-2026-Summer-MBA-Intern---Fixed-Income--Credit-Research-_84641": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Baltimore-MD/Multi-Asset-Product-Analyst_81079": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": 2
- },
- "wd-troweprice-/job/Baltimore-MD/Senior-Portfolio-Investment-Analyst---Equity_84338": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Owings-Mills-MD/Analyst--Client-Operations_84472": {
-  "company": "T. Rowe Price",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-troweprice-/job/Owings-Mills-MD/Analyst--Offer-Management_84573": {
-  "company": "T. Rowe Price",
-  "loc": "Owings Mills, MD",
-  "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Owings-Mills-MD/Analyst--Report-Intake---Governance_84647": {
-  "company": "T. Rowe Price",
-  "loc": "Owings Mills, MD",
-  "us": true,
-  "years": null
+  "years": 85
  },
  "wd-troweprice-/job/Owings-Mills-MD/Benefits-Analyst--Leave-Administration-_84086": {
   "company": "T. Rowe Price",
   "loc": "Owings Mills, MD",
-  "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Owings-Mills-MD/Financial-Data-Analyst_84200": {
-  "company": "T. Rowe Price",
-  "loc": "Owings Mills, MD",
-  "us": true,
-  "years": null
- },
- "wd-wf-/job/BIRMINGHAM-AL/Roebuck---Associate-Personal-Banker--SAFE-_R-591465": {
-  "company": "Wells Fargo",
-  "loc": "BIRMINGHAM, AL",
   "us": true,
   "years": null
  },
@@ -1759,23 +1711,11 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/CHARLOTTE-NC/Market-Risk-Specialist---Corporate-and-Investment-Banking_R-583111": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/EL-MONTE-CA/Business-Relationship-Support-Associate---GPL-Dedicated-Team_R-592381": {
   "company": "Wells Fargo",
   "loc": "EL MONTE, CA",
   "us": true,
   "years": null
- },
- "wd-wf-/job/FRISCO-TX/Client-Associate_R-591785": {
-  "company": "Wells Fargo",
-  "loc": "FRISCO, TX",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/HONOLULU-HI/Registered-Client-Associate_R-587342": {
   "company": "Wells Fargo",
@@ -1789,16 +1729,10 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Hyderabad-India/Corporate-Banking-Analyst_R-584056-1": {
+ "wd-wf-/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-592495": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
-  "years": 4
- },
- "wd-wf-/job/IRVING-TX/Business-Relationship-Support-Associate---GPL-Dedicated-CSO3_R-579544": {
-  "company": "Wells Fargo",
-  "loc": "IRVING, TX",
-  "us": true,
   "years": null
  },
  "wd-wf-/job/LIGHTHOUSE-POINT-FL/Associate-Personal-Banker--Safe-_R-591164": {
@@ -1806,12 +1740,6 @@
   "loc": "LIGHTHOUSE POINT, FL",
   "us": true,
   "years": null
- },
- "wd-wf-/job/LINWOOD-NJ/Client-Associate_R-586248": {
-  "company": "Wells Fargo",
-  "loc": "LINWOOD, NJ",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
   "company": "Wells Fargo",
@@ -1831,6 +1759,12 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/MINNEAPOLIS-MN/Business-Relationship-Support-Associate--Dedicated-_R-589251": {
+  "company": "Wells Fargo",
+  "loc": "MINNEAPOLIS, MN",
+  "us": true,
+  "years": null
+ },
  "wd-wf-/job/MINNEAPOLIS-MN/Customer-Service-Associate-Licensed_R-582602": {
   "company": "Wells Fargo",
   "loc": "MINNEAPOLIS, MN",
@@ -1849,11 +1783,11 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/PETERSBURG-AK/Petersburg-Associate-Personal-Banker--SAFE-_R-590691": {
+ "wd-wf-/job/ROCKFORD-IL/Client-Associate_R-592165-1": {
   "company": "Wells Fargo",
-  "loc": "PETERSBURG, AK",
+  "loc": "ROCKFORD, IL",
   "us": true,
-  "years": null
+  "years": 1
  },
  "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587": {
   "company": "Wells Fargo",
@@ -1956,6 +1890,12 @@
   "loc": "WASHINGTON DC; CHICAGO, IL",
   "us": true,
   "years": null
+ },
+ "wd-wf-/job/WEST-DES-MOINES-IA/Client-Associate_R-592253": {
+  "company": "Wells Fargo",
+  "loc": "WEST DES MOINES, IA",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/WESTON-FL/Credit-Product-Portfolio-Specialist-Bilingual_R-584215": {
   "company": "Wells Fargo",
