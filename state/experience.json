@@ -47,12 +47,6 @@
   "us": true,
   "years": null
  },
- "agg-1caa9391-936f-4dc3-9df5-ce8e4ad58225": {
-  "company": "__aggregators__",
-  "loc": "NYC",
-  "us": true,
-  "years": null
- },
  "agg-1e522b83-c1fe-4341-840b-cfe5d4b04790": {
   "company": "__aggregators__",
   "loc": "Honolulu, HI; Annapolis Junction, MD; Colorado Springs, CO; McLean, VA; Rome, NY; Panama City, FL; Charleston, SC; Atlanta, GA; Huntsville, AL; San Diego, CA; El Segundo, CA",
@@ -113,10 +107,10 @@
   "us": true,
   "years": null
  },
- "agg-3c660071-514f-4ae0-933a-05082c35f633": {
+ "agg-36d570cb-0459-473f-8789-61743ea7ef06": {
   "company": "__aggregators__",
-  "loc": "SF; Chicago, IL; NYC; Mountain View, CA; Atlanta, GA",
-  "us": true,
+  "loc": "London, UK",
+  "us": false,
   "years": null
  },
  "agg-3f1af33c-1a12-43ba-b656-613117851e83": {
@@ -185,12 +179,6 @@
   "us": true,
   "years": null
  },
- "agg-60f69f38-4cc3-4dbd-a041-e8208a00725c": {
-  "company": "__aggregators__",
-  "loc": "London, UK",
-  "us": false,
-  "years": null
- },
  "agg-629fac72-4880-42e9-b648-cdfa036a00ac": {
   "company": "__aggregators__",
   "loc": "NYC",
@@ -219,12 +207,6 @@
   "company": "__aggregators__",
   "loc": "NYC",
   "us": true,
-  "years": null
- },
- "agg-767220be-24ed-405b-8e32-d10963671dc7": {
-  "company": "__aggregators__",
-  "loc": "Georgia",
-  "us": false,
   "years": null
  },
  "agg-7d874436-67c5-40ed-8216-4b14737913b9": {
@@ -275,12 +257,6 @@
   "us": true,
   "years": null
  },
- "agg-9823b609-27f5-4c61-84a8-4ff83ad1b902": {
-  "company": "__aggregators__",
-  "loc": "London, UK",
-  "us": false,
-  "years": null
- },
  "agg-9d3e4916-4e1e-4317-83a1-92d2664ed59b": {
   "company": "__aggregators__",
   "loc": "Dallas, TX",
@@ -290,6 +266,12 @@
  "agg-a815c1a3-823d-405a-99ea-e82fbbb247cd": {
   "company": "__aggregators__",
   "loc": "Dallas, TX",
+  "us": true,
+  "years": null
+ },
+ "agg-ab6cb65d-01c3-421d-bc8b-48584e8d4cba": {
+  "company": "__aggregators__",
+  "loc": "Atlanta, GA",
   "us": true,
   "years": null
  },
@@ -389,12 +371,6 @@
   "us": true,
   "years": null
  },
- "agg-e4fe1246-7b41-43d4-ae14-874fab3e83aa": {
-  "company": "__aggregators__",
-  "loc": "Atlanta, GA",
-  "us": true,
-  "years": null
- },
  "agg-e769df77-f78f-44e9-9366-58fc08c75905": {
   "company": "__aggregators__",
   "loc": "Remote in USA",
@@ -429,12 +405,6 @@
   "company": "__aggregators__",
   "loc": "NYC",
   "us": true,
-  "years": null
- },
- "agg-f3cb1e27-85ef-4529-9ba5-6fb9462c60e9": {
-  "company": "__aggregators__",
-  "loc": "London, UK",
-  "us": false,
   "years": null
  },
  "agg-f3fffaac-34e8-4f3e-aa74-fb1928331995": {
@@ -557,23 +527,11 @@
   "us": true,
   "years": null
  },
- "amz-10619087": {
-  "company": "Amazon",
-  "loc": "US, TX, Austin",
-  "us": true,
-  "years": 3
- },
  "amz-10620345": {
   "company": "Amazon",
   "loc": "US, NY, New York",
   "us": true,
   "years": 5
- },
- "amz-10620575": {
-  "company": "Amazon",
-  "loc": "US, WA, Seattle",
-  "us": true,
-  "years": 1
  },
  "amz-10622447": {
   "company": "Amazon",
@@ -869,6 +827,12 @@
   "us": true,
   "years": 1
  },
+ "gh-fanduel-8473780": {
+  "company": "FanDuel",
+  "loc": "New York City",
+  "us": true,
+  "years": 1
+ },
  "gh-figma-6215865004": {
   "us": true,
   "years": 3
@@ -1083,6 +1047,12 @@
   "us": false,
   "years": 1
  },
+ "gh-point72-8985097002": {
+  "company": "Point72",
+  "loc": "London, UK",
+  "us": false,
+  "years": 30
+ },
  "gh-schonfeld-7517021": {
   "us": false,
   "years": 3
@@ -1170,6 +1140,12 @@
   "loc": "Zurich, Switzerland",
   "us": false,
   "years": 5
+ },
+ "gh-schonfeld-8485266": {
+  "company": "Schonfeld",
+  "loc": "S\u00e3o Paulo, Brazil",
+  "us": false,
+  "years": null
  },
  "gh-stripe-5416444": {
   "us": false,
@@ -1427,6 +1403,18 @@
   "us": true,
   "years": 5
  },
+ "gh-stripe-8477964": {
+  "company": "Stripe",
+  "loc": "SF, SEA, NYC, CHI ",
+  "us": true,
+  "years": 3
+ },
+ "gh-stripe-8484847": {
+  "company": "Stripe",
+  "loc": "Dublin ",
+  "us": false,
+  "years": 5
+ },
  "gh-virtu-4929955002": {
   "us": false,
   "years": 2
@@ -1619,6 +1607,12 @@
   "us": true,
   "years": null
  },
+ "lv-palantir-f5fd9dca-06c0-4268-ad40-82a02947e78c": {
+  "company": "Palantir",
+  "loc": "Palo Alto, CA",
+  "us": true,
+  "years": 5
+ },
  "lv-palantir-fa93a1f8-dc95-40d0-b5ca-f2aebaab0806": {
   "us": true,
   "years": null
@@ -1741,11 +1735,23 @@
   "us": true,
   "years": null
  },
+ "wd-wf-/job/BLOOMINGTON-MN/Client-Associate_R-591828": {
+  "company": "Wells Fargo",
+  "loc": "BLOOMINGTON, MN",
+  "us": true,
+  "years": 1
+ },
  "wd-wf-/job/CENTRAL-SINGAPORE/Analyst--Treasury-Management-Sales-Support_R-579689": {
   "company": "Wells Fargo",
   "loc": "CENTRAL SINGAPORE,",
   "us": false,
   "years": 2
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-589239-1": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/CHARLOTTE-NC/Customer-Service-Associate-Licensed_R-591901": {
   "company": "Wells Fargo",
@@ -1759,11 +1765,17 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/CITY-OF-LONDON/Analyst--Leveraged-Finance-Capital-Markets_R-589292": {
+ "wd-wf-/job/EL-MONTE-CA/Business-Relationship-Support-Associate---GPL-Dedicated-Team_R-592381": {
   "company": "Wells Fargo",
-  "loc": "CITY OF LONDON,",
-  "us": false,
+  "loc": "EL MONTE, CA",
+  "us": true,
   "years": null
+ },
+ "wd-wf-/job/FRISCO-TX/Client-Associate_R-591785": {
+  "company": "Wells Fargo",
+  "loc": "FRISCO, TX",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/HONOLULU-HI/Registered-Client-Associate_R-587342": {
   "company": "Wells Fargo",
@@ -1777,23 +1789,11 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-591303": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/Hyderabad-India/Corporate-Banking-Analyst_R-584056-1": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
   "years": 4
- },
- "wd-wf-/job/Hyderabad-India/Trade-Services-Associate_R-562397": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/IRVING-TX/Business-Relationship-Support-Associate---GPL-Dedicated-CSO3_R-579544": {
   "company": "Wells Fargo",
@@ -1849,12 +1849,6 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/NORWELL-MA/Client-Associate_R-585603": {
-  "company": "Wells Fargo",
-  "loc": "NORWELL, MA",
-  "us": true,
-  "years": 1
- },
  "wd-wf-/job/PETERSBURG-AK/Petersburg-Associate-Personal-Banker--SAFE-_R-590691": {
   "company": "Wells Fargo",
   "loc": "PETERSBURG, AK",
@@ -1886,12 +1880,6 @@
   "years": null
  },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor_R-587187-1": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/TAGUIG-CITY-00/Associate-Private-Wealth-Portfolio-Specialist_R-580313": {
   "company": "Wells Fargo",
   "loc": "TAGUIG CITY, 00",
   "us": false,
