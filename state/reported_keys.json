@@ -20,6 +20,7 @@
  "amazon|globalstockplananalystbxt",
  "amazon|licensingstrategyopsmgrcontentlicensinganalyticsstrategyoperationsteamlaso",
  "amazon|operationsanalystrioperations",
+ "amazon|supplychainanalystgpcsamer",
  "apple|itdatainternanalyticsautomation",
  "aqr|machinelearningresearchassociateintern",
  "blackstone|blackstonecharitablefoundationanalyst",
@@ -152,10 +153,12 @@
  "wellsfargo|customerserviceassociatelicensed",
  "wellsfargo|financedatamanagementanalyst",
  "wellsfargo|fraudclaimsoperationsassociate",
+ "wellsfargo|loanworkoutassociate",
  "wellsfargo|marketriskspecialistcorporateandinvestmentbanking",
  "wellsfargo|merchantcallcentersalesassociate",
  "wellsfargo|petersburgassociatepersonalbankersafe",
  "wellsfargo|publicfinanceprogramanalystwestregion",
  "wellsfargo|registeredclientassociate",
- "wellsfargo|roebuckassociatepersonalbankersafe"
+ "wellsfargo|roebuckassociatepersonalbankersafe",
+ "wellsfargo|supervisorycontrolassociate"
 ]

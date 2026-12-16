@@ -179,6 +179,12 @@
   "us": true,
   "years": null
  },
+ "agg-6211047e-7c2b-4b17-a41f-8ece45208ed1": {
+  "company": "__aggregators__",
+  "loc": "Annapolis Junction, MD; Fort Meade, MD",
+  "us": true,
+  "years": null
+ },
  "agg-629fac72-4880-42e9-b648-cdfa036a00ac": {
   "company": "__aggregators__",
   "loc": "NYC",
@@ -527,6 +533,12 @@
   "us": true,
   "years": 1
  },
+ "amz-10631073": {
+  "company": "Amazon",
+  "loc": "US, AZ, Tempe",
+  "us": true,
+  "years": 1
+ },
  "ef-netflix.com-790319418775": {
   "company": "Netflix",
   "loc": "Los Gatos,California,United States of America",
@@ -735,6 +747,12 @@
   "us": false,
   "years": 1
  },
+ "gh-coinbase-7676009": {
+  "company": "Coinbase",
+  "loc": "Remote - USA",
+  "us": true,
+  "years": 2
+ },
  "gh-coinbase-8131356": {
   "us": true,
   "years": 1
@@ -858,6 +876,12 @@
  "gh-mangroup-5057395101": {
   "us": false,
   "years": 2
+ },
+ "gh-mangroup-5082179101": {
+  "company": "Man Group",
+  "loc": "Boston",
+  "us": true,
+  "years": 3
  },
  "gh-pinterest-8138097": {
   "us": true,
@@ -1325,6 +1349,12 @@
   "us": true,
   "years": 7
  },
+ "gh-stripe-8387814": {
+  "company": "Stripe",
+  "loc": "US Remote",
+  "us": true,
+  "years": 6
+ },
  "gh-stripe-8387820": {
   "us": true,
   "years": 5
@@ -1378,6 +1408,12 @@
   "loc": "SF, SEA, NYC, CHI ",
   "us": true,
   "years": 3
+ },
+ "gh-stripe-8477968": {
+  "company": "Stripe",
+  "loc": "London",
+  "us": false,
+  "years": 8
  },
  "gh-stripe-8484847": {
   "company": "Stripe",
@@ -1933,17 +1969,29 @@
   "us": false,
   "years": 4
  },
+ "wd-wf-/job/Bengaluru-India/Credit-Portfolio-Associate_R-591944": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": 2
+ },
  "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Specialist---EMEA-Transaction-Reporting-QA--EMIR--MiFID--SFTR--MAS--HKMA_R-587214": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-583947": {
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-591387": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
   "years": null
+ },
+ "wd-wf-/job/CEDAR-RAPIDS-IA/Client-Associate_R-592681": {
+  "company": "Wells Fargo",
+  "loc": "CEDAR RAPIDS, IA",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/CENTRAL-SINGAPORE/Analyst--Treasury-Management-Sales-Support_R-579689": {
   "company": "Wells Fargo",
@@ -1960,6 +2008,12 @@
  "wd-wf-/job/CHARLOTTE-NC/Customer-Service-Associate-Licensed_R-591901": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Supervisory-Control-Associate_R-584704": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC; IRVING, TX; SAINT LOUIS, MO; MINNEAPOLIS, MN",
   "us": true,
   "years": null
  },
@@ -1992,12 +2046,6 @@
   "loc": "LINWOOD, NJ",
   "us": true,
   "years": 1
- },
- "wd-wf-/job/MCLEAN-VA/Commercial-Real-Estate-Associate---GSE_R-590342": {
-  "company": "Wells Fargo",
-  "loc": "MCLEAN, VA",
-  "us": true,
-  "years": 2
  },
  "wd-wf-/job/MINNEAPOLIS-MN/Customer-Service-Associate-Licensed_R-582602": {
   "company": "Wells Fargo",
@@ -2035,10 +2083,16 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/TAGUIG-CITY-00/Associate-Commercial-Lending-Servicing-Representative_R-590226": {
+ "wd-wf-/job/SAVANNAH-GA/Client-Associate_R-586762": {
   "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
+  "loc": "SAVANNAH, GA",
+  "us": true,
+  "years": 1
+ },
+ "wd-wf-/job/SIOUX-FALLS-SD/Loan-Workout-Associate_R-592578-1": {
+  "company": "Wells Fargo",
+  "loc": "SIOUX FALLS, SD",
+  "us": true,
   "years": null
  },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Fiduciary-Specialist---International_R-576278": {
@@ -2077,19 +2131,7 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/TEMPE-AZ/Merchant-Call-Center-Sales-Associate_R-590947": {
-  "company": "Wells Fargo",
-  "loc": "TEMPE, AZ",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Spanish_R-581156-4": {
-  "company": "Wells Fargo",
-  "loc": "Taguig City, Philippines",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Spanish_R-590556-4": {
   "company": "Wells Fargo",
   "loc": "Taguig City, Philippines",
   "us": false,
