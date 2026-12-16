@@ -113,6 +113,12 @@
   "us": true,
   "years": null
  },
+ "agg-4060f153-ab15-44d4-9f86-1bf555dbf0f7": {
+  "company": "__aggregators__",
+  "loc": "Atlanta, GA",
+  "us": true,
+  "years": null
+ },
  "agg-439c65c1-64f2-461c-8ca1-ca36969ef10a": {
   "company": "__aggregators__",
   "loc": "NYC",
@@ -236,12 +242,6 @@
  "agg-8df7539c-d0c7-4783-8d10-a19510da93da": {
   "company": "__aggregators__",
   "loc": "Redmond, WA",
-  "us": true,
-  "years": null
- },
- "agg-9128f079-81ee-4606-84df-146be42a2b85": {
-  "company": "__aggregators__",
-  "loc": "NYC",
   "us": true,
   "years": null
  },
@@ -526,12 +526,6 @@
   "loc": "US, TX, Irving",
   "us": true,
   "years": 1
- },
- "amz-10629925": {
-  "company": "Amazon",
-  "loc": "US, WA, Seattle",
-  "us": true,
-  "years": null
  },
  "ef-netflix.com-790319418775": {
   "company": "Netflix",
@@ -1181,6 +1175,12 @@
   "us": false,
   "years": 8
  },
+ "gh-stripe-7975698": {
+  "company": "Stripe",
+  "loc": "Bengaluru",
+  "us": false,
+  "years": null
+ },
  "gh-stripe-7975721": {
   "us": false,
   "years": 3
@@ -1603,6 +1603,168 @@
   "us": true,
   "years": null
  },
+ "wd-blackstone-/job/Luxembourg/International-Finance--Risk-Management--Analyst_41423": {
+  "company": "Blackstone",
+  "loc": "Luxembourg",
+  "us": false,
+  "years": null
+ },
+ "wd-blackstone-/job/Miami/Portfolio-Management---Valuations---Analytics--Associate_43891": {
+  "company": "Blackstone",
+  "loc": "Miami",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/Miami/Private-Equity-Investor-Product-Strategy--AVP_39969-2": {
+  "company": "Blackstone",
+  "loc": "Miami",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-Jersey/Private-Equity-Investor-Product-Strategy--Associate_46609": {
+  "company": "Blackstone",
+  "loc": "New Jersey",
+  "us": false,
+  "years": null
+ },
+ "wd-blackstone-/job/New-Jersey/Private-Equity-Valuations---Analytics--AVP_44613": {
+  "company": "Blackstone",
+  "loc": "New Jersey",
+  "us": false,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York-601-Lex/Private-Wealth-Solutions---Internal-Sales--Associate_31726-5": {
+  "company": "Blackstone",
+  "loc": "New York 601 Lex",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/BXMA--Quantitative-Strategy--Analyst_41729": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Blackstone-Multi-Asset-Investing--BXMA---Total-Portfolio-Management--Trading-Assistant_45169": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Government-Relations--Associate_46800": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Public-Affairs--Associate_43586": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Strategic-Partners-Portfolio-Management---Associate_46614": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Albuquerque-NM/Associate--Relationship-Management_2138832": {
+  "company": "Fidelity",
+  "loc": "Albuquerque, NM",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Bangalore-Karnataka/Equity-Portfolio-Analyst---Equity-Research_2138655": {
+  "company": "Fidelity",
+  "loc": "Bangalore, Karnataka",
+  "us": false,
+  "years": null
+ },
+ "wd-fmr-/job/Boston-MA/Analyst--Electronic-Equity-Trading---Onboarding-and-Implementation_2138691-1": {
+  "company": "Fidelity",
+  "loc": "Boston, MA",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Boston-MA/Real-Estate-Asset-Management-Analyst_2138695": {
+  "company": "Fidelity",
+  "loc": "Boston, MA",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Dublin-Ireland/Corporate-Actions-Analyst_2139083-1": {
+  "company": "Fidelity",
+  "loc": "Dublin, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-fmr-/job/Merrimack-NH/Associate-Trust-Offer_2139222": {
+  "company": "Fidelity",
+  "loc": "Merrimack, NH",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Merrimack-NH/Fixed-Income-Quantitative-Analyst_2133211-1": {
+  "company": "Fidelity",
+  "loc": "Merrimack, NH",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Merrimack-NH/Health-and-Welfare-Business-Analyst_2136227": {
+  "company": "Fidelity",
+  "loc": "Merrimack, NH",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Westlake-TX/Associate--Quality-Control_2138915": {
+  "company": "Fidelity",
+  "loc": "Westlake, TX",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Westlake-TX/Associate--Quality-Control_2138916": {
+  "company": "Fidelity",
+  "loc": "Westlake, TX",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Westlake-TX/Retirement-Analyst--Fidelity-Workplace-Consulting_2139079": {
+  "company": "Fidelity",
+  "loc": "Westlake, TX",
+  "us": true,
+  "years": 5
+ },
+ "wd-gevernova-/job/Toronto/Executive-Compensation-Analyst_R5058582-2": {
+  "company": "GE Vernova",
+  "loc": "3 Locations",
+  "us": false,
+  "years": null
+ },
  "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Scientist---Space-Intelligence_Req194210-1": {
   "company": "Home Depot",
   "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
@@ -1651,35 +1813,107 @@
   "us": false,
   "years": null
  },
+ "wd-statestreet-/job/Bangalore-India/Offboarding--Associate-2_R-801718-1": {
+  "company": "State Street",
+  "loc": "Bangalore, India",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Quincy-Massachusetts/Core-Operations--Associate-2_R-800215": {
+  "company": "State Street",
+  "loc": "Quincy, Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Quincy-Massachusetts/Core-Operations--Associate-2_R-800216": {
+  "company": "State Street",
+  "loc": "Quincy, Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Quincy-Massachusetts/Core-Operations--Associate-2_R-801145": {
+  "company": "State Street",
+  "loc": "Quincy, Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Quincy-Massachusetts/Transfer-Agency--Associate-2_R-799874": {
+  "company": "State Street",
+  "loc": "Quincy, Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-798788": {
+  "company": "State Street",
+  "loc": "Sacramento, California",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-798922": {
+  "company": "State Street",
+  "loc": "Sacramento, California",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-799016": {
+  "company": "State Street",
+  "loc": "Sacramento, California",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-800217-1": {
+  "company": "State Street",
+  "loc": "Sacramento, California",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-801085-1": {
+  "company": "State Street",
+  "loc": "Sacramento, California",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-801086-1": {
+  "company": "State Street",
+  "loc": "Sacramento, California",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-801169": {
+  "company": "State Street",
+  "loc": "Sacramento, California",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-801229": {
+  "company": "State Street",
+  "loc": "Sacramento, California",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Taipei-Taiwan/Transfer-Agent--Associate-2_R-801295": {
+  "company": "State Street",
+  "loc": "Taipei, Taiwan",
+  "us": false,
+  "years": null
+ },
+ "wd-target-/job/8400-89th-Ave-NSte-410---TCPS-410-Brooklyn-ParkMN-55445-1872/Forklift-Operator--Dayside-_R0000481471": {
+  "company": "Target",
+  "loc": "8400 89th Ave N,Ste 410   TCPS-410 Brooklyn Park,MN 55445-1872",
+  "us": true,
+  "years": null
+ },
+ "wd-target-/job/8400-89th-Ave-NSte-410---TCPS-410-Brooklyn-ParkMN-55445-1872/Forklift-Operator--Overnight-_R0000483785": {
+  "company": "Target",
+  "loc": "8400 89th Ave N,Ste 410   TCPS-410 Brooklyn Park,MN 55445-1872",
+  "us": true,
+  "years": null
+ },
  "wd-troweprice-/job/Baltimore-MD/Analyst--Middle-Office_84363": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
   "years": null
- },
- "wd-troweprice-/job/Baltimore-MD/Equity-Trader---TRPIM_84625": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Baltimore-MD/Portfolio-Specialist--Target-Date-Solutions_83414": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Baltimore-MD/Tactical-Asset-Allocation-Strategist---Fixed-Income_84184-1": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Baltimore-MD/XMLNAME-2026-Summer-MBA-Intern---Fixed-Income--Credit-Research-_84641": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": 85
  },
  "wd-troweprice-/job/Owings-Mills-MD/Benefits-Analyst--Leave-Administration-_84086": {
   "company": "T. Rowe Price",
@@ -1692,6 +1926,24 @@
   "loc": "BLOOMINGTON, MN",
   "us": true,
   "years": 1
+ },
+ "wd-wf-/job/Bengaluru-India/Corporate-Banking-Analyst_R-584056-1": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": 4
+ },
+ "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Specialist---EMEA-Transaction-Reporting-QA--EMIR--MiFID--SFTR--MAS--HKMA_R-587214": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-583947": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
  },
  "wd-wf-/job/CENTRAL-SINGAPORE/Analyst--Treasury-Management-Sales-Support_R-579689": {
   "company": "Wells Fargo",
@@ -1735,12 +1987,6 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/LIGHTHOUSE-POINT-FL/Associate-Personal-Banker--Safe-_R-591164": {
-  "company": "Wells Fargo",
-  "loc": "LIGHTHOUSE POINT, FL",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
   "company": "Wells Fargo",
   "loc": "LINWOOD, NJ",
@@ -1753,18 +1999,6 @@
   "us": true,
   "years": 2
  },
- "wd-wf-/job/MELVILLE-NY/Registered-Client-Associate_R-590565": {
-  "company": "Wells Fargo",
-  "loc": "MELVILLE, NY",
-  "us": true,
-  "years": 1
- },
- "wd-wf-/job/MINNEAPOLIS-MN/Business-Relationship-Support-Associate--Dedicated-_R-589251": {
-  "company": "Wells Fargo",
-  "loc": "MINNEAPOLIS, MN",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/MINNEAPOLIS-MN/Customer-Service-Associate-Licensed_R-582602": {
   "company": "Wells Fargo",
   "loc": "MINNEAPOLIS, MN",
@@ -1776,6 +2010,12 @@
   "loc": "NEW YORK, NY",
   "us": true,
   "years": 5
+ },
+ "wd-wf-/job/NEW-YORK-NY/Client-Associate_R-591996": {
+  "company": "Wells Fargo",
+  "loc": "NEW YORK, NY",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
   "company": "Wells Fargo",
