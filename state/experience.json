@@ -233,12 +233,6 @@
   "us": false,
   "years": null
  },
- "agg-854edc4e-b75d-45db-b9f6-9af76f207298": {
-  "company": "__aggregators__",
-  "loc": "Atlanta, GA",
-  "us": true,
-  "years": null
- },
  "agg-8668b886-e169-4a45-ae60-da68a6f0eabd": {
   "company": "__aggregators__",
   "loc": "Jacksonville, FL",
@@ -536,6 +530,18 @@
  "amz-10631073": {
   "company": "Amazon",
   "loc": "US, AZ, Tempe",
+  "us": true,
+  "years": 1
+ },
+ "amz-10631567": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
+  "us": true,
+  "years": 1
+ },
+ "amz-10631568": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
   "us": true,
   "years": 1
  },
@@ -1034,6 +1040,18 @@
  "gh-point72-8960110002": {
   "us": false,
   "years": 1
+ },
+ "gh-point72-8981328002": {
+  "company": "Point72",
+  "loc": "New York, New York",
+  "us": true,
+  "years": 1
+ },
+ "gh-point72-8981360002": {
+  "company": "Point72",
+  "loc": "New York, New York",
+  "us": true,
+  "years": 5
  },
  "gh-point72-8985097002": {
   "company": "Point72",
@@ -1729,6 +1747,36 @@
   "us": true,
   "years": null
  },
+ "wd-citi-/job/Bogota--Colombia/XMLNAME-2025-LATAM-Markets-Analyst-Program---Colombia_25831823": {
+  "company": "Citi",
+  "loc": "Bogota  Colombia",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/London--United-Kingdom/FX-Options-Trader_26961953": {
+  "company": "Citi",
+  "loc": "London  United Kingdom",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/New-York-New-York-United-States/Trader_261001901": {
+  "company": "Citi",
+  "loc": "New York New York United States",
+  "us": true,
+  "years": null
+ },
+ "wd-citi-/job/New-York-New-York-United-States/Trading-Assistant---Mortgage-Trading_261014363": {
+  "company": "Citi",
+  "loc": "New York New York United States",
+  "us": true,
+  "years": null
+ },
+ "wd-citi-/job/Ofallon-Missouri-United-States/Trade-Support-Specialist_261014322": {
+  "company": "Citi",
+  "loc": "Ofallon Missouri United States",
+  "us": true,
+  "years": null
+ },
  "wd-fmr-/job/Albuquerque-NM/Associate--Relationship-Management_2138832": {
   "company": "Fidelity",
   "loc": "Albuquerque, NM",
@@ -1981,12 +2029,6 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-591387": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/CEDAR-RAPIDS-IA/Client-Associate_R-592681": {
   "company": "Wells Fargo",
   "loc": "CEDAR RAPIDS, IA",
@@ -2011,17 +2053,17 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/CHARLOTTE-NC/Supervisory-Control-Associate_R-584704": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC; IRVING, TX; SAINT LOUIS, MO; MINNEAPOLIS, MN",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/EL-MONTE-CA/Business-Relationship-Support-Associate---GPL-Dedicated-Team_R-592381": {
   "company": "Wells Fargo",
   "loc": "EL MONTE, CA",
   "us": true,
   "years": null
+ },
+ "wd-wf-/job/FORT-LAUDERDALE-FL/Brokerage-Client-Assistant_R-592689-1": {
+  "company": "Wells Fargo",
+  "loc": "FORT LAUDERDALE, FL",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/HONOLULU-HI/Registered-Client-Associate_R-587342": {
   "company": "Wells Fargo",
