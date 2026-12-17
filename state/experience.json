@@ -287,6 +287,12 @@
   "us": true,
   "years": null
  },
+ "agg-b8e605ac-68f2-4e38-a7b3-6e9049c8c977": {
+  "company": "__aggregators__",
+  "loc": "Seattle, WA",
+  "us": true,
+  "years": null
+ },
  "agg-bb6a3336-da15-4b50-b989-9e84766d0e86": {
   "company": "__aggregators__",
   "loc": "Menlo Park, CA",
@@ -544,24 +550,6 @@
   "loc": "US, WA, Seattle",
   "us": true,
   "years": 1
- },
- "ef-netflix.com-790319418775": {
-  "company": "Netflix",
-  "loc": "Los Gatos,California,United States of America",
-  "us": true,
-  "years": 4
- },
- "ef-netflix.com-790319418868": {
-  "company": "Netflix",
-  "loc": "Los Angeles,California,United States of America",
-  "us": true,
-  "years": 4
- },
- "ef-netflix.com-790319702952": {
-  "company": "Netflix",
-  "loc": "New York,New York,United States of America",
-  "us": true,
-  "years": 3
  },
  "gh-aqr-7558085": {
   "us": true,
@@ -1058,6 +1046,12 @@
   "loc": "London, UK",
   "us": false,
   "years": 30
+ },
+ "gh-point72-8985354002": {
+  "company": "Point72",
+  "loc": "India",
+  "us": false,
+  "years": 2
  },
  "gh-schonfeld-7517021": {
   "us": false,
@@ -1747,34 +1741,88 @@
   "us": true,
   "years": null
  },
- "wd-citi-/job/Bogota--Colombia/XMLNAME-2025-LATAM-Markets-Analyst-Program---Colombia_25831823": {
+ "wd-citi-/job/DLF-CYBERCITY-12B/Data-Operations-MIS-Specialists_26970351": {
   "company": "Citi",
-  "loc": "Bogota  Colombia",
+  "loc": "DLF CYBERCITY 12B; PLOT NO-1, S.NO. 77",
+  "us": false,
+  "years": 7
+ },
+ "wd-citi-/job/DLF-CYBERCITY-12B/IT-Business-Analyst_25929082": {
+  "company": "Citi",
+  "loc": "DLF CYBERCITY 12B",
   "us": false,
   "years": null
  },
- "wd-citi-/job/London--United-Kingdom/FX-Options-Trader_26961953": {
+ "wd-citi-/job/Kuala-Lumpur-Selangor-Malaysia/Custody-Ops-Readiness--Business-Analyst--Intmd-Analyst---Hybrid_24819263-1": {
   "company": "Citi",
-  "loc": "London  United Kingdom",
+  "loc": "Kuala Lumpur Selangor Malaysia",
   "us": false,
   "years": null
  },
- "wd-citi-/job/New-York-New-York-United-States/Trader_261001901": {
+ "wd-citi-/job/METALICA-BUILDING/Credit-Analyst_26995960": {
   "company": "Citi",
-  "loc": "New York New York United States",
-  "us": true,
+  "loc": "METALICA BUILDING",
+  "us": false,
   "years": null
  },
- "wd-citi-/job/New-York-New-York-United-States/Trading-Assistant---Mortgage-Trading_261014363": {
+ "wd-citi-/job/Milan-Milano-Italy/Banking--Commercial-Banking--Summer-Analyst--Milan---Italy-2027_26993595": {
   "company": "Citi",
-  "loc": "New York New York United States",
-  "us": true,
+  "loc": "Milan Milano Italy",
+  "us": false,
   "years": null
  },
- "wd-citi-/job/Ofallon-Missouri-United-States/Trade-Support-Specialist_261014322": {
+ "wd-citi-/job/Mumbai-Maharashtra-India/Supplier-Onboard-Analyst_24809090": {
   "company": "Citi",
-  "loc": "Ofallon Missouri United States",
-  "us": true,
+  "loc": "Mumbai Maharashtra India",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Mumbai-Maharashtra-India/Transfer-Pricing-Analyst_24744667": {
+  "company": "Citi",
+  "loc": "Mumbai Maharashtra India",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Paris--France/Banking--Commercial-Banking--Full-Time-Analyst--Paris---France-2027_26996668": {
+  "company": "Citi",
+  "loc": "Paris  France",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Shanghai-Shanghai-China/KYC-Analyst_24805087": {
+  "company": "Citi",
+  "loc": "Shanghai Shanghai China",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Shanghai-Shanghai-China/KYC-Analyst_24805752-1": {
+  "company": "Citi",
+  "loc": "Shanghai Shanghai China",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Shanghai-Shanghai-China/KYC-Ops-Analyst_24809803": {
+  "company": "Citi",
+  "loc": "Shanghai Shanghai China",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Sofia--Bulgaria/Credit-Analyst_261011720-1": {
+  "company": "Citi",
+  "loc": "Sofia  Bulgaria",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Stockholm--Sweden/Banking--Commercial-Banking--Full-Time-Analyst--Stockholm---Sweden-2027_26993677": {
+  "company": "Citi",
+  "loc": "Stockholm  Sweden",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/TAURUS/Banking--Commercial-Banking--Full-Time-Analyst--Frankfurt---Germany-2027_26993638": {
+  "company": "Citi",
+  "loc": "TAURUS",
+  "us": false,
   "years": null
  },
  "wd-fmr-/job/Albuquerque-NM/Associate--Relationship-Management_2138832": {
@@ -1897,6 +1945,12 @@
   "us": false,
   "years": null
  },
+ "wd-pru-/job/Newark-NJ-USA/Analyst--PGIM-Investment-Operations---Collateral-Management---Hybrid--Newark--NJ-_R-125586-2": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": null
+ },
  "wd-statestreet-/job/Bangalore-India/Offboarding--Associate-2_R-801718-1": {
   "company": "State Street",
   "loc": "Bangalore, India",
@@ -1997,6 +2051,36 @@
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
+  "years": null
+ },
+ "wd-troweprice-/job/Baltimore-MD/Emerging-Markets-Fixed-Income-Trader_84282": {
+  "company": "T. Rowe Price",
+  "loc": "Baltimore, MD",
+  "us": true,
+  "years": null
+ },
+ "wd-troweprice-/job/Baltimore-MD/Investments-AI-Enablement-Lead_82757": {
+  "company": "T. Rowe Price",
+  "loc": "Baltimore, MD",
+  "us": true,
+  "years": null
+ },
+ "wd-troweprice-/job/Baltimore-MD/Municipal-Bond-Trader_84284": {
+  "company": "T. Rowe Price",
+  "loc": "Baltimore, MD",
+  "us": true,
+  "years": null
+ },
+ "wd-troweprice-/job/Baltimore-MD/Small-Cap-Growth-Equity-Strategy-Associate-Analyst_82404": {
+  "company": "T. Rowe Price",
+  "loc": "Baltimore, MD",
+  "us": true,
+  "years": null
+ },
+ "wd-troweprice-/job/Owings-Mills-MD/Associate-Analyst--Real-Time-Desk_83774": {
+  "company": "T. Rowe Price",
+  "loc": "2 Locations",
+  "us": false,
   "years": null
  },
  "wd-troweprice-/job/Owings-Mills-MD/Benefits-Analyst--Leave-Administration-_84086": {
@@ -2100,12 +2184,6 @@
   "loc": "NEW YORK, NY",
   "us": true,
   "years": 5
- },
- "wd-wf-/job/NEW-YORK-NY/Client-Associate_R-591996": {
-  "company": "Wells Fargo",
-  "loc": "NEW YORK, NY",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
   "company": "Wells Fargo",
