@@ -1,10 +1,4 @@
 {
- "agg-04690200-00da-4592-b697-fc3f8a39af9c": {
-  "company": "__aggregators__",
-  "loc": "Ardmore, PA",
-  "us": true,
-  "years": null
- },
  "agg-04b469a0-dcfe-4ba4-b011-d0cbc2f2f6bf": {
   "company": "__aggregators__",
   "loc": "Ardmore, PA",
@@ -50,12 +44,6 @@
  "agg-1e522b83-c1fe-4341-840b-cfe5d4b04790": {
   "company": "__aggregators__",
   "loc": "Honolulu, HI; Annapolis Junction, MD; Colorado Springs, CO; McLean, VA; Rome, NY; Panama City, FL; Charleston, SC; Atlanta, GA; Huntsville, AL; San Diego, CA; El Segundo, CA",
-  "us": true,
-  "years": null
- },
- "agg-1eeacbc8-6f20-4cf6-b5a2-0a2578151236": {
-  "company": "__aggregators__",
-  "loc": "Ardmore, PA",
   "us": true,
   "years": null
  },
@@ -533,12 +521,6 @@
   "us": true,
   "years": 1
  },
- "amz-10631073": {
-  "company": "Amazon",
-  "loc": "US, AZ, Tempe",
-  "us": true,
-  "years": 1
- },
  "amz-10631567": {
   "company": "Amazon",
   "loc": "US, WA, Seattle",
@@ -550,6 +532,12 @@
   "loc": "US, WA, Seattle",
   "us": true,
   "years": 1
+ },
+ "amz-10632554": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
+  "us": true,
+  "years": 2
  },
  "gh-aqr-7558085": {
   "us": true,
@@ -1151,6 +1139,12 @@
   "company": "Schonfeld",
   "loc": "S\u00e3o Paulo, Brazil",
   "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8498226": {
+  "company": "Schonfeld",
+  "loc": "Greenwich, Connecticut, United States",
+  "us": true,
   "years": null
  },
  "gh-stripe-5416444": {
@@ -1765,34 +1759,16 @@
   "us": true,
   "years": null
  },
- "wd-citi-/job/Bogota--Colombia/Markets---Sales-and-Trading--Internship--Bogot---Colombia--2026_25907844": {
+ "wd-citi-/job/Chiyoda-ku-Tokyo-Japan/---2027--Markets-Sales-and-Trading--Full-Time-Analyst--Tokyo-Japan--Class-of-2027-_25911606": {
   "company": "Citi",
-  "loc": "Bogota  Colombia",
+  "loc": "Chiyoda-ku Tokyo Japan",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Mumbai-Maharashtra-India/International---Quality-Assurance--Monitoring---Testing-Analyst-2---Officer_261013175": {
+ "wd-citi-/job/New-York-New-York-United-States/US-Agency-Trader_26988897-2": {
   "company": "Citi",
-  "loc": "Mumbai Maharashtra India",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Singapore--Singapore/KYC-Operations-Analyst-2---International-Personal-Banking--Wealth-Operations_26930576": {
-  "company": "Citi",
-  "loc": "Singapore  Singapore",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Taguig--Philippines/Enterprise-Operations---Technology--Summer-Analyst--Internship---Philippines_25855095-1": {
-  "company": "Citi",
-  "loc": "Taguig  Philippines",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Taguig--Philippines/Officer---Ops-Sup-Intermed-Analyst--APAC-IBCO-_25875226": {
-  "company": "Citi",
-  "loc": "Taguig  Philippines",
-  "us": false,
+  "loc": "New York New York United States",
+  "us": true,
   "years": null
  },
  "wd-fmr-/job/Albuquerque-NM/Associate--Relationship-Management_2138832": {
@@ -2238,12 +2214,6 @@
   "loc": "TAGUIG CITY, 00",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor--Back-Office---Lockbox-_R-582497": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor_R-587187-1": {
   "company": "Wells Fargo",
