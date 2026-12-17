@@ -1607,6 +1607,12 @@
   "us": true,
   "years": null
  },
+ "lv-palantir-c1849644-0d00-4bd2-ac68-1d9f16de098e": {
+  "company": "Palantir",
+  "loc": "London, United Kingdom",
+  "us": false,
+  "years": 3
+ },
  "lv-palantir-d505f854-d339-448b-bf7e-46e2f32cff78": {
   "us": true,
   "years": null
@@ -1741,87 +1747,33 @@
   "us": true,
   "years": null
  },
- "wd-citi-/job/DLF-CYBERCITY-12B/Data-Operations-MIS-Specialists_26970351": {
+ "wd-citi-/job/Bogota--Colombia/Markets---Sales-and-Trading--Internship--Bogot---Colombia--2026_25907844": {
   "company": "Citi",
-  "loc": "DLF CYBERCITY 12B; PLOT NO-1, S.NO. 77",
-  "us": false,
-  "years": 7
- },
- "wd-citi-/job/DLF-CYBERCITY-12B/IT-Business-Analyst_25929082": {
-  "company": "Citi",
-  "loc": "DLF CYBERCITY 12B",
+  "loc": "Bogota  Colombia",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Kuala-Lumpur-Selangor-Malaysia/Custody-Ops-Readiness--Business-Analyst--Intmd-Analyst---Hybrid_24819263-1": {
-  "company": "Citi",
-  "loc": "Kuala Lumpur Selangor Malaysia",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/METALICA-BUILDING/Credit-Analyst_26995960": {
-  "company": "Citi",
-  "loc": "METALICA BUILDING",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Milan-Milano-Italy/Banking--Commercial-Banking--Summer-Analyst--Milan---Italy-2027_26993595": {
-  "company": "Citi",
-  "loc": "Milan Milano Italy",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Mumbai-Maharashtra-India/Supplier-Onboard-Analyst_24809090": {
+ "wd-citi-/job/Mumbai-Maharashtra-India/International---Quality-Assurance--Monitoring---Testing-Analyst-2---Officer_261013175": {
   "company": "Citi",
   "loc": "Mumbai Maharashtra India",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Mumbai-Maharashtra-India/Transfer-Pricing-Analyst_24744667": {
+ "wd-citi-/job/Singapore--Singapore/KYC-Operations-Analyst-2---International-Personal-Banking--Wealth-Operations_26930576": {
   "company": "Citi",
-  "loc": "Mumbai Maharashtra India",
+  "loc": "Singapore  Singapore",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Paris--France/Banking--Commercial-Banking--Full-Time-Analyst--Paris---France-2027_26996668": {
+ "wd-citi-/job/Taguig--Philippines/Enterprise-Operations---Technology--Summer-Analyst--Internship---Philippines_25855095-1": {
   "company": "Citi",
-  "loc": "Paris  France",
+  "loc": "Taguig  Philippines",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Shanghai-Shanghai-China/KYC-Analyst_24805087": {
+ "wd-citi-/job/Taguig--Philippines/Officer---Ops-Sup-Intermed-Analyst--APAC-IBCO-_25875226": {
   "company": "Citi",
-  "loc": "Shanghai Shanghai China",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Shanghai-Shanghai-China/KYC-Analyst_24805752-1": {
-  "company": "Citi",
-  "loc": "Shanghai Shanghai China",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Shanghai-Shanghai-China/KYC-Ops-Analyst_24809803": {
-  "company": "Citi",
-  "loc": "Shanghai Shanghai China",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Sofia--Bulgaria/Credit-Analyst_261011720-1": {
-  "company": "Citi",
-  "loc": "Sofia  Bulgaria",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Stockholm--Sweden/Banking--Commercial-Banking--Full-Time-Analyst--Stockholm---Sweden-2027_26993677": {
-  "company": "Citi",
-  "loc": "Stockholm  Sweden",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/TAURUS/Banking--Commercial-Banking--Full-Time-Analyst--Frankfurt---Germany-2027_26993638": {
-  "company": "Citi",
-  "loc": "TAURUS",
+  "loc": "Taguig  Philippines",
   "us": false,
   "years": null
  },
@@ -1897,28 +1849,64 @@
   "us": false,
   "years": null
  },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Scientist---Space-Intelligence_Req194210-1": {
+ "wd-homedepot-/job/DALLAS-HUB---5715/General-Rental-Associate---Fort-Worth--TX_Req200828": {
   "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "loc": "DALLAS HUB - 5715",
   "us": true,
   "years": null
  },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Scientist---Supply-Chain_Req197963": {
+ "wd-homedepot-/job/GEORGIA---VIRTUAL---GA01/Associate-Data-Scientist---Pro-Intelligence_Req200350": {
   "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "loc": "GEORGIA - VIRTUAL - GA01",
+  "us": false,
+  "years": null
+ },
+ "wd-homedepot-/job/GEORGIA---VIRTUAL---GA01/HR-Services-Contact-Center-Associate---Bilingual_Req201360-1": {
+  "company": "Home Depot",
+  "loc": "GEORGIA - VIRTUAL - GA01",
+  "us": false,
+  "years": null
+ },
+ "wd-homedepot-/job/GEORGIA---VIRTUAL---GA01/HR-Services-Contact-Center-Associate_Req201361": {
+  "company": "Home Depot",
+  "loc": "GEORGIA - VIRTUAL - GA01",
+  "us": false,
+  "years": null
+ },
+ "wd-homedepot-/job/HDIS-MINNEAPOLIS---1660/Warehouse-Associate_Req199651": {
+  "company": "Home Depot",
+  "loc": "HDIS MINNEAPOLIS - 1660",
   "us": true,
   "years": null
  },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Data-Scientist_Req190508": {
+ "wd-homedepot-/job/PENNANT-PARK-ATLANTA---9141/ANALYST-TRADE-CREDIT-SERVICES---Account-Origination_Req187955": {
   "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "loc": "PENNANT PARK, ATLANTA - 9141",
   "us": true,
   "years": null
  },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/OPERATIONS-BUSINESS-ANALYST_Req198317-1": {
+ "wd-homedepot-/job/PENNANT-PARK-ATLANTA---9141/Pro-Associate-Merchant--Plumbing_Req200271": {
   "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "loc": "PENNANT PARK, ATLANTA - 9141",
   "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/SERVICES-OFFICE-HDI-NORTH-BAY---1420/Warehouse-Associate_Req198966-1": {
+  "company": "Home Depot",
+  "loc": "SERVICES OFFICE, HDI NORTH BAY - 1420",
+  "us": false,
+  "years": null
+ },
+ "wd-homedepot-/job/SERVICES-OFFICE-NASHVILLE---1431/Warehouse-Associate---Nashville--TN_Req200893-1": {
+  "company": "Home Depot",
+  "loc": "SERVICES OFFICE, NASHVILLE - 1431",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/SERVICES-OFFICE-TEMPE---1423/Warehouse-Associate_Req199674-1": {
+  "company": "Home Depot",
+  "loc": "SERVICES OFFICE, TEMPE - 1423",
+  "us": false,
   "years": null
  },
  "wd-pru-/job/Letterkenny-Ireland/Finance-Transformation-Business-Analyst---PGIM-Ireland_R-125577-1": {
@@ -2113,6 +2101,24 @@
   "us": false,
   "years": 2
  },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Accounts-Payable_R-591452": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Fees---Commission_R-591327": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-591458": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
  "wd-wf-/job/CEDAR-RAPIDS-IA/Client-Associate_R-592681": {
   "company": "Wells Fargo",
   "loc": "CEDAR RAPIDS, IA",
@@ -2166,6 +2172,12 @@
   "loc": "Hyderabad, India",
   "us": false,
   "years": null
+ },
+ "wd-wf-/job/Hyderabad-India/Wells-Fargo-Investment-Banking-Analyst--Securities-Research-Associate-_R-592214": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": 2
  },
  "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
   "company": "Wells Fargo",
