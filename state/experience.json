@@ -197,6 +197,12 @@
   "us": true,
   "years": null
  },
+ "agg-6d802e7f-6e60-429d-a194-23349be895fb": {
+  "company": "__aggregators__",
+  "loc": "Atlanta, GA",
+  "us": true,
+  "years": null
+ },
  "agg-70c5e345-3c27-4d13-be7f-38b995fcf2ce": {
   "company": "__aggregators__",
   "loc": "Palo Alto, CA; Seattle, WA; SF; NYC",
@@ -442,12 +448,6 @@
   "loc": "US, NJ, Newark",
   "us": true,
   "years": 2
- },
- "amz-10570863": {
-  "company": "Amazon",
-  "loc": "US, TX, Austin",
-  "us": true,
-  "years": 1
  },
  "amz-10580770": {
   "company": "Amazon",
@@ -1093,6 +1093,12 @@
   "us": true,
   "years": null
  },
+ "gh-schonfeld-8172068": {
+  "company": "Schonfeld",
+  "loc": "New York, New York, United States",
+  "us": true,
+  "years": null
+ },
  "gh-schonfeld-8185689": {
   "us": false,
   "years": null
@@ -1333,6 +1339,12 @@
   "us": false,
   "years": 2
  },
+ "gh-stripe-8325189": {
+  "company": "Stripe",
+  "loc": "San Francisco",
+  "us": true,
+  "years": null
+ },
  "gh-stripe-8336062": {
   "us": false,
   "years": 8
@@ -1432,6 +1444,12 @@
   "loc": "Dublin ",
   "us": false,
   "years": 5
+ },
+ "gh-stripe-8496305": {
+  "company": "Stripe",
+  "loc": "San Francisco, New York",
+  "us": true,
+  "years": null
  },
  "gh-virtu-4929955002": {
   "us": false,
@@ -2083,19 +2101,7 @@
   "us": true,
   "years": 1
  },
- "wd-wf-/job/Bengaluru-India/Corporate-Banking-Analyst_R-584056-1": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": 4
- },
  "wd-wf-/job/Bengaluru-India/Credit-Portfolio-Associate_R-591944": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": 2
- },
- "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Specialist---EMEA-Transaction-Reporting-QA--EMIR--MiFID--SFTR--MAS--HKMA_R-587214": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
@@ -2167,12 +2173,6 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-592495": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/Hyderabad-India/Wells-Fargo-Investment-Banking-Analyst--Securities-Research-Associate-_R-592214": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
@@ -2202,6 +2202,12 @@
   "loc": "NEW YORK, NY; CHARLOTTE, NC",
   "us": true,
   "years": null
+ },
+ "wd-wf-/job/PITTSBURGH-PA/Client-Associate_R-592092-1": {
+  "company": "Wells Fargo",
+  "loc": "PITTSBURGH, PA",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/ROCKFORD-IL/Client-Associate_R-592165-1": {
   "company": "Wells Fargo",
@@ -2240,12 +2246,6 @@
   "years": null
  },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor_R-587187-1": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/TAGUIG-CITY-00/Credit-Portfolio-Associate_R-569092-1": {
   "company": "Wells Fargo",
   "loc": "TAGUIG CITY, 00",
   "us": false,
@@ -2304,6 +2304,12 @@
   "loc": "WASHINGTON DC; CHICAGO, IL",
   "us": true,
   "years": null
+ },
+ "wd-wf-/job/WEST-DES-MOINES-IA/Business-Execution-Associate_R-590089": {
+  "company": "Wells Fargo",
+  "loc": "WEST DES MOINES, IA",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/WEST-DES-MOINES-IA/Client-Associate_R-592253": {
   "company": "Wells Fargo",
