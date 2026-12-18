@@ -17,6 +17,12 @@
   "us": true,
   "years": null
  },
+ "agg-0a71cee1-35ea-4696-92a7-8b1c89978336": {
+  "company": "__aggregators__",
+  "loc": "Cambridge, UK",
+  "us": false,
+  "years": null
+ },
  "agg-0f4448c3-2086-46c1-b64b-2ecdf04a0881": {
   "company": "__aggregators__",
   "loc": "Salt Lake City, UT",
@@ -68,12 +74,6 @@
  "agg-2958c86d-fef5-4422-a0a1-7bd489bfebf1": {
   "company": "__aggregators__",
   "loc": "NYC",
-  "us": true,
-  "years": null
- },
- "agg-2d6b647d-ac44-4539-b4ac-403a696b90b1": {
-  "company": "__aggregators__",
-  "loc": "SF",
   "us": true,
   "years": null
  },
@@ -509,6 +509,12 @@
   "us": true,
   "years": 2
  },
+ "ef-netflix.com-790320198561": {
+  "company": "Netflix",
+  "loc": "Los Angeles,California,United States of America",
+  "us": true,
+  "years": 3
+ },
  "gh-aqr-7558085": {
   "us": true,
   "years": 1
@@ -730,6 +736,12 @@
   "years": 3
  },
  "gh-coinbase-8464288": {
+  "company": "Coinbase",
+  "loc": "Remote - USA",
+  "us": true,
+  "years": 3
+ },
+ "gh-coinbase-8501912": {
   "company": "Coinbase",
   "loc": "Remote - USA",
   "us": true,
@@ -1873,6 +1885,12 @@
   "us": false,
   "years": null
  },
+ "wd-homedepot-/job/HDIS-ARVADA-RELO---2175/Warehouse-Associate_Req201618-1": {
+  "company": "Home Depot",
+  "loc": "HDIS ARVADA (RELO) - 2175",
+  "us": false,
+  "years": null
+ },
  "wd-homedepot-/job/HDIS-MINNEAPOLIS---1660/Warehouse-Associate_Req199651": {
   "company": "Home Depot",
   "loc": "HDIS MINNEAPOLIS - 1660",
@@ -2017,35 +2035,35 @@
   "us": true,
   "years": null
  },
- "wd-troweprice-/job/Baltimore-MD/Analyst--Middle-Office_84363": {
+ "wd-troweprice-/job/Baltimore-MD/Biotech-Associate_84173-1": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
-  "years": null
+  "years": 1
  },
- "wd-troweprice-/job/Baltimore-MD/Emerging-Markets-Fixed-Income-Trader_84282": {
+ "wd-troweprice-/job/Baltimore-MD/Intermediary-Sales-Associate_81628": {
   "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
+  "loc": "Baltimore, MD; Colorado Springs, CO",
   "us": true,
-  "years": null
+  "years": 2
  },
- "wd-troweprice-/job/Baltimore-MD/Investments-AI-Enablement-Lead_82757": {
+ "wd-troweprice-/job/Baltimore-MD/Relationship-Management-Associate--Key-Accounts---Strategic-Partnerships_80591-1": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Baltimore-MD/Municipal-Bond-Trader_84284": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": null
+  "years": 85
  },
  "wd-troweprice-/job/Baltimore-MD/Small-Cap-Growth-Equity-Strategy-Associate-Analyst_82404": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
   "us": true,
   "years": null
+ },
+ "wd-troweprice-/job/Colorado-Springs-CO/Retail-Investment-Services-Associate_84430": {
+  "company": "T. Rowe Price",
+  "loc": "Colorado Springs, CO",
+  "us": true,
+  "years": 0
  },
  "wd-troweprice-/job/Owings-Mills-MD/Associate-Analyst--Real-Time-Desk_83774": {
   "company": "T. Rowe Price",
@@ -2058,6 +2076,12 @@
   "loc": "Owings Mills, MD",
   "us": true,
   "years": null
+ },
+ "wd-troweprice-/job/Owings-Mills-MD/Retail-Investment-Services-Associate_84347-1": {
+  "company": "T. Rowe Price",
+  "loc": "Owings Mills, MD",
+  "us": true,
+  "years": 0
  },
  "wd-wf-/job/BLOOMINGTON-MN/Client-Associate_R-591828": {
   "company": "Wells Fargo",
@@ -2130,6 +2154,12 @@
   "loc": "Hyderabad, India",
   "us": false,
   "years": 2
+ },
+ "wd-wf-/job/IRVING-TX/Trade-Services-Associate_R-592257": {
+  "company": "Wells Fargo",
+  "loc": "IRVING, TX",
+  "us": true,
+  "years": null
  },
  "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
   "company": "Wells Fargo",
@@ -2220,12 +2250,6 @@
   "loc": "TAGUIG CITY, 00",
   "us": false,
   "years": null
- },
- "wd-wf-/job/THE-WOODLANDS-TX/Client-Associate_R-592620": {
-  "company": "Wells Fargo",
-  "loc": "THE WOODLANDS, TX",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Spanish_R-581156-4": {
   "company": "Wells Fargo",

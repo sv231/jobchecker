@@ -147,6 +147,7 @@
  "troweprice|associateanalystfinancials",
  "troweprice|associateanalysttechnology",
  "troweprice|benefitsanalystleaveadministration",
+ "troweprice|biotechassociate",
  "troweprice|digitalclientexperienceanalyst",
  "troweprice|emergingmarketsfixedincometrader",
  "troweprice|equitytradertrpim",
@@ -156,6 +157,7 @@
  "troweprice|municipalbondtrader",
  "troweprice|portfolioinvestmentanalystequity",
  "troweprice|portfoliospecialisttargetdatesolutions",
+ "troweprice|retailinvestmentservicesassociate",
  "troweprice|smallcapgrowthequitystrategyassociateanalyst",
  "troweprice|tacticalassetallocationstrategistfixedincomemultiasset",
  "virtu|businessdevelopmentanalyst",
@@ -190,5 +192,6 @@
  "wellsfargo|publicfinanceprogramanalystwestregion",
  "wellsfargo|registeredclientassociate",
  "wellsfargo|roebuckassociatepersonalbankersafe",
- "wellsfargo|supervisorycontrolassociate"
+ "wellsfargo|supervisorycontrolassociate",
+ "wellsfargo|tradeservicesassociate"
 ]
