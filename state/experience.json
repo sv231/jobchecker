@@ -287,12 +287,6 @@
   "us": true,
   "years": null
  },
- "agg-b8e605ac-68f2-4e38-a7b3-6e9049c8c977": {
-  "company": "__aggregators__",
-  "loc": "Seattle, WA",
-  "us": true,
-  "years": null
- },
  "agg-bb6a3336-da15-4b50-b989-9e84766d0e86": {
   "company": "__aggregators__",
   "loc": "Menlo Park, CA",
@@ -308,12 +302,6 @@
  "agg-bec41fe0-ae4c-44d3-bddd-15ca4a245c18": {
   "company": "__aggregators__",
   "loc": "NYC",
-  "us": true,
-  "years": null
- },
- "agg-c7fba807-5093-4c31-8530-a4f7cc173e57": {
-  "company": "__aggregators__",
-  "loc": "Boston, MA",
   "us": true,
   "years": null
  },
@@ -345,12 +333,6 @@
   "company": "__aggregators__",
   "loc": "Irving, TX",
   "us": true,
-  "years": null
- },
- "agg-dc4fde37-ff4b-4326-ad59-9a80cfc0019f": {
-  "company": "__aggregators__",
-  "loc": "Belfast, UK",
-  "us": false,
   "years": null
  },
  "agg-de926b0a-99e7-4dbd-94cd-334ec565be9f": {
@@ -1157,12 +1139,6 @@
   "us": false,
   "years": 3
  },
- "gh-stripe-5423044": {
-  "company": "Stripe",
-  "loc": "Bengaluru",
-  "us": false,
-  "years": 2
- },
  "gh-stripe-5601881": {
   "us": true,
   "years": 6
@@ -1254,6 +1230,12 @@
  "gh-stripe-8093103": {
   "us": false,
   "years": null
+ },
+ "gh-stripe-8102597": {
+  "company": "Stripe",
+  "loc": "Bangalore ",
+  "us": false,
+  "years": 2
  },
  "gh-stripe-8104748": {
   "us": false,
@@ -2107,6 +2089,12 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative-Fresher_R-592205": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
  "wd-wf-/job/Bengaluru-India/Credit-Portfolio-Associate_R-591944": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
@@ -2119,13 +2107,7 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Fees---Commission_R-591327": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-591458": {
+ "wd-wf-/job/Bengaluru-India/Trade-and-Transaction-Reporting-Associate_R-592779": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
@@ -2161,17 +2143,17 @@
   "us": true,
   "years": 1
  },
- "wd-wf-/job/HONOLULU-HI/Registered-Client-Associate_R-587342": {
-  "company": "Wells Fargo",
-  "loc": "HONOLULU, HI",
-  "us": true,
-  "years": 1
- },
  "wd-wf-/job/Hong-Kong-Hong-Kong/Analyst--Treasury-Management-Sales-Support_R-579692": {
   "company": "Wells Fargo",
   "loc": "Hong Kong, Hong Kong",
   "us": false,
   "years": 2
+ },
+ "wd-wf-/job/Hyderabad-India/Business-Execution-Associate_R-588537": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": null
  },
  "wd-wf-/job/Hyderabad-India/Wells-Fargo-Investment-Banking-Analyst--Securities-Research-Associate-_R-592214": {
   "company": "Wells Fargo",
