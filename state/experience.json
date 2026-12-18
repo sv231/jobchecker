@@ -53,6 +53,12 @@
   "us": true,
   "years": null
  },
+ "agg-258c75b6-5887-4ae3-a852-6172ab1ff52b": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
  "agg-260ebea6-b3a6-4e5e-8824-71490c13d10f": {
   "company": "__aggregators__",
   "loc": "NYC",
@@ -1687,12 +1693,6 @@
   "us": true,
   "years": null
  },
- "wd-blackstone-/job/New-Jersey/Private-Equity-Investor-Product-Strategy--Associate_46609": {
-  "company": "Blackstone",
-  "loc": "New Jersey",
-  "us": false,
-  "years": null
- },
  "wd-blackstone-/job/New-Jersey/Private-Equity-Valuations---Analytics--AVP_44613": {
   "company": "Blackstone",
   "loc": "New Jersey",
@@ -1723,12 +1723,6 @@
   "us": true,
   "years": null
  },
- "wd-blackstone-/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
  "wd-blackstone-/job/New-York/Blackstone-Multi-Asset-Investing--BXMA---Total-Portfolio-Management--Trading-Assistant_45169": {
   "company": "Blackstone",
   "loc": "New York",
@@ -1741,7 +1735,7 @@
   "us": true,
   "years": null
  },
- "wd-blackstone-/job/New-York/Government-Relations--Associate_46800": {
+ "wd-blackstone-/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823": {
   "company": "Blackstone",
   "loc": "New York",
   "us": true,
@@ -1753,40 +1747,112 @@
   "us": true,
   "years": null
  },
- "wd-blackstone-/job/New-York/Strategic-Partners-Portfolio-Management---Associate_46614": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/Chiyoda-ku-Tokyo-Japan/---2027--Markets-Sales-and-Trading--Full-Time-Analyst--Tokyo-Japan--Class-of-2027-_25911606": {
+ "wd-citi-/job/Belfast--United-Kingdom/Business-Associate---C12---BELFAST_261017118-1": {
   "company": "Citi",
-  "loc": "Chiyoda-ku Tokyo Japan",
+  "loc": "Belfast  United Kingdom",
   "us": false,
   "years": null
  },
- "wd-citi-/job/New-York-New-York-United-States/US-Agency-Trader_26988897-2": {
+ "wd-citi-/job/Dallas-Texas-United-States/Associate-Banker---C13---DALLAS_25830411": {
+  "company": "Citi",
+  "loc": "Dallas Texas United States",
+  "us": true,
+  "years": null
+ },
+ "wd-citi-/job/Heredia--Costa-Rica/Business-Associate_261017114": {
+  "company": "Citi",
+  "loc": "Heredia  Costa Rica",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Heredia--Costa-Rica/Programmatic-Campaign-Associate_261016220-1": {
+  "company": "Citi",
+  "loc": "Heredia  Costa Rica",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Kowloon--Hong-Kong/CPC-Banker-Associate_261004080": {
+  "company": "Citi",
+  "loc": "Kowloon  Hong Kong",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Kowloon--Hong-Kong/Citigold-Associate_25920819": {
+  "company": "Citi",
+  "loc": "Kowloon  Hong Kong",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Kuala-Lumpur-Selangor-Malaysia/Corporate-Banking-Associate---AVP_23685416": {
+  "company": "Citi",
+  "loc": "Kuala Lumpur Selangor Malaysia",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/London--United-Kingdom/Corporate-Banking-Associate_261004010": {
+  "company": "Citi",
+  "loc": "London  United Kingdom",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/New-York-New-York-United-States/Relationship-Associate---Power_261004307": {
   "company": "Citi",
   "loc": "New York New York United States",
   "us": true,
   "years": null
  },
- "wd-fmr-/job/Albuquerque-NM/Associate--Relationship-Management_2138832": {
-  "company": "Fidelity",
-  "loc": "Albuquerque, NM",
+ "wd-citi-/job/San-Francisco-California-United-States/Investment-Associate_261012623": {
+  "company": "Citi",
+  "loc": "San Francisco California United States; New York New York United States",
   "us": true,
-  "years": null
+  "years": 2
  },
- "wd-fmr-/job/Bangalore-Karnataka/Equity-Portfolio-Analyst---Equity-Research_2138655": {
-  "company": "Fidelity",
-  "loc": "Bangalore, Karnataka",
+ "wd-citi-/job/Sao-Paulo-Sao-Paulo-Brazil/Relationship-Associate_261016916": {
+  "company": "Citi",
+  "loc": "Sao Paulo Sao Paulo Brazil",
   "us": false,
   "years": null
  },
- "wd-fmr-/job/Boston-MA/Analyst--Electronic-Equity-Trading---Onboarding-and-Implementation_2138691-1": {
-  "company": "Fidelity",
-  "loc": "Boston, MA",
-  "us": true,
+ "wd-citi-/job/Sao-Paulo-Sao-Paulo-Brazil/Research-Associate_261016195": {
+  "company": "Citi",
+  "loc": "Sao Paulo Sao Paulo Brazil",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Sg--Singapore/Service-Associate_25894754-1": {
+  "company": "Citi",
+  "loc": "Sg  Singapore",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Sg--Singapore/Service-Associate_25897017": {
+  "company": "Citi",
+  "loc": "Sg  Singapore",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Singapore--Singapore/Citigold-Service-Associate_26995907": {
+  "company": "Citi",
+  "loc": "Singapore  Singapore",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Taguig--Philippines/Business-Associate---C12---TAGUIG_25833174-1": {
+  "company": "Citi",
+  "loc": "Taguig  Philippines",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Taipei-Taipei-City-Taiwan/Build-Management-Associate--Taiwan_25840831": {
+  "company": "Citi",
+  "loc": "Taipei Taipei City Taiwan",
+  "us": false,
+  "years": 2
+ },
+ "wd-citi-/job/Zurich--Switzerland/Client-Experience-Associate_261005797": {
+  "company": "Citi",
+  "loc": "Zurich  Switzerland",
+  "us": false,
   "years": null
  },
  "wd-fmr-/job/Boston-MA/Real-Estate-Asset-Management-Analyst_2138695": {
@@ -1795,15 +1861,9 @@
   "us": true,
   "years": null
  },
- "wd-fmr-/job/Dublin-Ireland/Corporate-Actions-Analyst_2139083-1": {
+ "wd-fmr-/job/Columbus-OH/Active-Trader-Service---Greater-Columbus--OH-Area--REMOTE-_2135440": {
   "company": "Fidelity",
-  "loc": "Dublin, Ireland",
-  "us": false,
-  "years": null
- },
- "wd-fmr-/job/Merrimack-NH/Associate-Trust-Offer_2139222": {
-  "company": "Fidelity",
-  "loc": "Merrimack, NH",
+  "loc": "Columbus, OH",
   "us": true,
   "years": null
  },
@@ -1816,18 +1876,6 @@
  "wd-fmr-/job/Merrimack-NH/Health-and-Welfare-Business-Analyst_2136227": {
   "company": "Fidelity",
   "loc": "Merrimack, NH",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Westlake-TX/Associate--Quality-Control_2138915": {
-  "company": "Fidelity",
-  "loc": "Westlake, TX",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Westlake-TX/Associate--Quality-Control_2138916": {
-  "company": "Fidelity",
-  "loc": "Westlake, TX",
   "us": true,
   "years": null
  },
@@ -1903,17 +1951,11 @@
   "us": false,
   "years": null
  },
- "wd-pru-/job/Letterkenny-Ireland/Finance-Transformation-Business-Analyst---PGIM-Ireland_R-125577-1": {
+ "wd-pru-/job/Letterkenny-Ireland/Associate-Actuary--Bermuda----PGIM-Ireland_R-125147": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
   "us": false,
-  "years": null
- },
- "wd-pru-/job/Letterkenny-Ireland/PGIM---Collateral-Management-Operations-Analyst_R-125527-1": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
+  "years": 7
  },
  "wd-pru-/job/Letterkenny-Ireland/Stock-Plan-Administration-Analyst---PGIM-Ireland_R-125223": {
   "company": "PGIM",
@@ -1927,93 +1969,81 @@
   "us": false,
   "years": null
  },
- "wd-pru-/job/Newark-NJ-USA/Analyst--PGIM-Investment-Operations---Collateral-Management---Hybrid--Newark--NJ-_R-125586-2": {
-  "company": "PGIM",
-  "loc": "Newark, NJ, USA",
-  "us": true,
-  "years": null
- },
- "wd-statestreet-/job/Bangalore-India/Offboarding--Associate-2_R-801718-1": {
+ "wd-statestreet-/job/Burlington-Massachusetts/Business-Analysis--Real-Assets-AVP-3_R-788286": {
   "company": "State Street",
-  "loc": "Bangalore, India",
+  "loc": "2 Locations",
   "us": false,
   "years": null
  },
- "wd-statestreet-/job/Quincy-Massachusetts/Core-Operations--Associate-2_R-800215": {
+ "wd-statestreet-/job/Burlington-Massachusetts/Primary-System-Analyst--Off_R-794570": {
+  "company": "State Street",
+  "loc": "Burlington Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Burlington-Massachusetts/Primary-Systems-Analyst--Off_R-795662": {
+  "company": "State Street",
+  "loc": "Burlington Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Burlington-Massachusetts/Senior-Technical-Business-Analyst_R-773155": {
+  "company": "State Street",
+  "loc": "Burlington Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Frankfurt-Germany/IT-Business-Analyst--AVP_R-802043": {
+  "company": "State Street",
+  "loc": "Frankfurt, Germany",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Frankfurt-Germany/Systems-Software-Analyst--Officer_R-802021-1": {
+  "company": "State Street",
+  "loc": "Frankfurt, Germany",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/HINJEWADI-PUNE/Officer---Business-Analyst_R-802522": {
+  "company": "State Street",
+  "loc": "HINJEWADI PUNE",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Hangzhou-China/Business-System-Analyst--AVP_R-798020": {
+  "company": "State Street",
+  "loc": "Hangzhou, China",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Hyderabad-India/Telemetry-E2E-Analyst--Officer_R-796079": {
+  "company": "State Street",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Quincy-Massachusetts/Cyber-Fusion-Operations-Analyst-2_R-801459": {
+  "company": "State Street",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Quincy-Massachusetts/Payment-Traceability-Business-Analyst---Officer_R-799515": {
   "company": "State Street",
   "loc": "Quincy, Massachusetts",
   "us": false,
   "years": null
  },
- "wd-statestreet-/job/Quincy-Massachusetts/Core-Operations--Associate-2_R-800216": {
+ "wd-statestreet-/job/Singapore-Singapore/Cyber-Defense-Centre-Analyst--Officer_R-798099": {
   "company": "State Street",
-  "loc": "Quincy, Massachusetts",
+  "loc": "Singapore, Singapore",
   "us": false,
   "years": null
  },
- "wd-statestreet-/job/Quincy-Massachusetts/Core-Operations--Associate-2_R-801145": {
+ "wd-statestreet-/job/Singapore-Singapore/Early-Career-Cyber-Defense-Centre-Analyst--Officer-1_R-798098-1": {
   "company": "State Street",
-  "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Quincy-Massachusetts/Transfer-Agency--Associate-2_R-799874": {
-  "company": "State Street",
-  "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-798788": {
-  "company": "State Street",
-  "loc": "Sacramento, California",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-798922": {
-  "company": "State Street",
-  "loc": "Sacramento, California",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-799016": {
-  "company": "State Street",
-  "loc": "Sacramento, California",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-800217-1": {
-  "company": "State Street",
-  "loc": "Sacramento, California",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-801085-1": {
-  "company": "State Street",
-  "loc": "Sacramento, California",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-801086-1": {
-  "company": "State Street",
-  "loc": "Sacramento, California",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-801169": {
-  "company": "State Street",
-  "loc": "Sacramento, California",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-801229": {
-  "company": "State Street",
-  "loc": "Sacramento, California",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Taipei-Taiwan/Transfer-Agent--Associate-2_R-801295": {
-  "company": "State Street",
-  "loc": "Taipei, Taiwan",
+  "loc": "Singapore, Singapore",
   "us": false,
   "years": null
  },
@@ -2113,12 +2143,6 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/CHARLOTTE-NC/Associate-Operations-Processor_R-589239-1": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC",
-  "us": true,
-  "years": 1
- },
  "wd-wf-/job/CHARLOTTE-NC/Customer-Service-Associate-Licensed_R-591901": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
@@ -2176,6 +2200,12 @@
  "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
   "company": "Wells Fargo",
   "loc": "NEW YORK, NY; CHARLOTTE, NC",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/PHILADELPHIA-PA/Associate-Operations-Processor-1_R-589885": {
+  "company": "Wells Fargo",
+  "loc": "PHILADELPHIA, PA",
   "us": true,
   "years": null
  },
