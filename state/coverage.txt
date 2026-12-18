@@ -1,5 +1,5 @@
 Company | System | Board | Jobs read last time
-2K | greenhouse | 2k | 69
+2K | greenhouse | 2k | 68
 AMD | not found | - | -
 AQR | greenhouse | aqr | 48
 Accenture | not found | - | -
@@ -13,15 +13,15 @@ Bridgewater | not found | - | -
 Carnival | not found | - | -
 Citadel | not found | - | -
 Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | -
-Coinbase | greenhouse | coinbase | 223
+Coinbase | greenhouse | coinbase | 221
 D. E. Shaw | not found | - | -
 Deloitte | not found | - | -
-Discord | greenhouse | discord | 24
+Discord | greenhouse | discord | 23
 EY-Parthenon | not found | - | -
 FT Partners | not found | - | -
-FanDuel | greenhouse | fanduel | 110
+FanDuel | greenhouse | fanduel | 108
 Fidelity | workday | fmr.wd1.myworkdayjobs.com|fmr|FidelityCareers | -
-Figma | greenhouse | figma | 156
+Figma | greenhouse | figma | 153
 GE Vernova | workday | gevernova.wd5.myworkdayjobs.com|gevernova|Vernova_ExternalSite | -
 Goldman Sachs | not found | - | -
 Google | not found | - | -
@@ -37,8 +37,8 @@ Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCare
 Meta | not found | - | -
 Microsoft | not found | - | -
 Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 448
-Nintendo of America | greenhouse | nintendo | 59
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 453
+Nintendo of America | greenhouse | nintendo | 58
 Northrop Grumman | not found | - | -
 PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
 Palantir | lever | palantir | 314
@@ -46,11 +46,11 @@ Paramount | not found | - | -
 Pinterest | greenhouse | pinterest | 131
 Point72 | greenhouse | point72 | 200
 Rippling | not found | - | -
-Schonfeld | greenhouse | schonfeld | 65
+Schonfeld | greenhouse | schonfeld | 64
 Southwest | not found | - | -
 Starbucks | not found | - | -
 State Street | workday | statestreet.wd1.myworkdayjobs.com|statestreet|Global | -
-Stripe | greenhouse | stripe | 741
+Stripe | greenhouse | stripe | 744
 Susquehanna | not found | - | -
 T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | -
 Target | workday | target.wd5.myworkdayjobs.com|target|targetcareers | -
@@ -58,7 +58,7 @@ Two Sigma | not found | - | -
 Uber | not found | - | -
 United Airlines | not found | - | -
 UnitedHealth Group | not found | - | -
-Virtu | greenhouse | virtu | 40
+Virtu | greenhouse | virtu | 39
 Visa | not found | - | -
-Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 154
+Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 159
 Wolverine | not found | - | -

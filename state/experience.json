@@ -191,12 +191,6 @@
   "us": true,
   "years": null
  },
- "agg-6d802e7f-6e60-429d-a194-23349be895fb": {
-  "company": "__aggregators__",
-  "loc": "Atlanta, GA",
-  "us": true,
-  "years": null
- },
  "agg-70c5e345-3c27-4d13-be7f-38b995fcf2ce": {
   "company": "__aggregators__",
   "loc": "Palo Alto, CA; Seattle, WA; SF; NYC",
@@ -260,12 +254,6 @@
  "agg-a815c1a3-823d-405a-99ea-e82fbbb247cd": {
   "company": "__aggregators__",
   "loc": "Dallas, TX",
-  "us": true,
-  "years": null
- },
- "agg-ab6cb65d-01c3-421d-bc8b-48584e8d4cba": {
-  "company": "__aggregators__",
-  "loc": "Atlanta, GA",
   "us": true,
   "years": null
  },
@@ -338,12 +326,6 @@
  "agg-de926b0a-99e7-4dbd-94cd-334ec565be9f": {
   "company": "__aggregators__",
   "loc": "NYC",
-  "us": true,
-  "years": null
- },
- "agg-df315241-eb49-45d9-af28-1d1bd4760716": {
-  "company": "__aggregators__",
-  "loc": "San Diego, CA",
   "us": true,
   "years": null
  },
@@ -1066,12 +1048,6 @@
   "years": null
  },
  "gh-schonfeld-8171692": {
-  "us": true,
-  "years": null
- },
- "gh-schonfeld-8172068": {
-  "company": "Schonfeld",
-  "loc": "New York, New York, United States",
   "us": true,
   "years": null
  },
@@ -2089,12 +2065,6 @@
   "us": true,
   "years": 1
  },
- "wd-wf-/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative-Fresher_R-592205": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/Bengaluru-India/Credit-Portfolio-Associate_R-591944": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
@@ -2250,6 +2220,12 @@
   "loc": "TAGUIG CITY, 00",
   "us": false,
   "years": null
+ },
+ "wd-wf-/job/THE-WOODLANDS-TX/Client-Associate_R-592620": {
+  "company": "Wells Fargo",
+  "loc": "THE WOODLANDS, TX",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Spanish_R-581156-4": {
   "company": "Wells Fargo",
