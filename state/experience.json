@@ -1657,136 +1657,52 @@
   "us": true,
   "years": null
  },
- "wd-blackstone-/job/New-York/BXMA--Quantitative-Strategy--Analyst_41729": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-York/Blackstone-Multi-Asset-Investing--BXMA---Total-Portfolio-Management--Trading-Assistant_45169": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-York/Desktop-Support---Executive-Support--Associate---Enterprise-Technology_45493": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-York/Finance---Investment-Operations---PE-Retail---Associate_45789": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/Belfast--United-Kingdom/Business-Associate---C12---BELFAST_261017118-1": {
+ "wd-citi-/job/Budapest--Hungary/Credit-Analyst_261013882": {
   "company": "Citi",
-  "loc": "Belfast  United Kingdom",
+  "loc": "Budapest  Hungary",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Dallas-Texas-United-States/Associate-Banker---C13---DALLAS_25830411": {
+ "wd-citi-/job/DLF-CYBERCITY-12B/SAS-Data-Analyst_26932650": {
   "company": "Citi",
-  "loc": "Dallas Texas United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/Heredia--Costa-Rica/Business-Associate_261017114": {
-  "company": "Citi",
-  "loc": "Heredia  Costa Rica",
+  "loc": "DLF CYBERCITY 12B",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Heredia--Costa-Rica/Programmatic-Campaign-Associate_261016220-1": {
+ "wd-citi-/job/METALICA-BUILDING/Credit-Analyst_261015295": {
   "company": "Citi",
-  "loc": "Heredia  Costa Rica",
+  "loc": "METALICA BUILDING",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Kowloon--Hong-Kong/CPC-Banker-Associate_261004080": {
-  "company": "Citi",
-  "loc": "Kowloon  Hong Kong",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Kowloon--Hong-Kong/Citigold-Associate_25920819": {
-  "company": "Citi",
-  "loc": "Kowloon  Hong Kong",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Kuala-Lumpur-Selangor-Malaysia/Corporate-Banking-Associate---AVP_23685416": {
-  "company": "Citi",
-  "loc": "Kuala Lumpur Selangor Malaysia",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/London--United-Kingdom/Corporate-Banking-Associate_261004010": {
-  "company": "Citi",
-  "loc": "London  United Kingdom",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/New-York-New-York-United-States/Relationship-Associate---Power_261004307": {
+ "wd-citi-/job/New-York-New-York-United-States/Markets-Analyst_261008140": {
   "company": "Citi",
   "loc": "New York New York United States",
   "us": true,
   "years": null
  },
- "wd-citi-/job/San-Francisco-California-United-States/Investment-Associate_261012623": {
-  "company": "Citi",
-  "loc": "San Francisco California United States; New York New York United States",
-  "us": true,
-  "years": 2
- },
- "wd-citi-/job/Sao-Paulo-Sao-Paulo-Brazil/Relationship-Associate_261016916": {
-  "company": "Citi",
-  "loc": "Sao Paulo Sao Paulo Brazil",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Sao-Paulo-Sao-Paulo-Brazil/Research-Associate_261016195": {
-  "company": "Citi",
-  "loc": "Sao Paulo Sao Paulo Brazil",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Sg--Singapore/Service-Associate_25894754-1": {
-  "company": "Citi",
-  "loc": "Sg  Singapore",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Sg--Singapore/Service-Associate_25897017": {
-  "company": "Citi",
-  "loc": "Sg  Singapore",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Singapore--Singapore/Citigold-Service-Associate_26995907": {
-  "company": "Citi",
-  "loc": "Singapore  Singapore",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Taguig--Philippines/Business-Associate---C12---TAGUIG_25833174-1": {
+ "wd-citi-/job/Taguig--Philippines/Reference-Data-Services-Analyst---Entity-Data-Management---APAC---EMEA-Shift_261009308": {
   "company": "Citi",
   "loc": "Taguig  Philippines",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Taipei-Taipei-City-Taiwan/Build-Management-Associate--Taiwan_25840831": {
+ "wd-citi-/job/Taguig--Philippines/Reference-Data-Services-Junior-Analyst---Data-Quality---EMEA-Shift_26995104": {
   "company": "Citi",
-  "loc": "Taipei Taipei City Taiwan",
+  "loc": "Taguig  Philippines",
   "us": false,
-  "years": 2
+  "years": null
  },
- "wd-citi-/job/Zurich--Switzerland/Client-Experience-Associate_261005797": {
+ "wd-citi-/job/Warsaw--Poland/Risk---Full-Time-Analyst--Warsaw--2027_26995429": {
   "company": "Citi",
-  "loc": "Zurich  Switzerland",
+  "loc": "Warsaw  Poland",
   "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Wilmington-Delaware-United-States/US-Consumer-Cards---Full-Time-Analyst--Wilmington--DE---USA--2027_261005759": {
+  "company": "Citi",
+  "loc": "Wilmington Delaware United States",
+  "us": true,
   "years": null
  },
  "wd-fmr-/job/Westlake-TX/Performance-and-Attribution-Analyst_2138457": {
@@ -1944,54 +1860,6 @@
   "loc": "Singapore, Singapore",
   "us": false,
   "years": null
- },
- "wd-troweprice-/job/Baltimore-MD/Biotech-Associate_84173-1": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": 1
- },
- "wd-troweprice-/job/Baltimore-MD/Intermediary-Sales-Associate_81628": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD; Colorado Springs, CO",
-  "us": true,
-  "years": 2
- },
- "wd-troweprice-/job/Baltimore-MD/Relationship-Management-Associate--Key-Accounts---Strategic-Partnerships_80591-1": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": 85
- },
- "wd-troweprice-/job/Baltimore-MD/Small-Cap-Growth-Equity-Strategy-Associate-Analyst_82404": {
-  "company": "T. Rowe Price",
-  "loc": "Baltimore, MD",
-  "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Colorado-Springs-CO/Retail-Investment-Services-Associate_84430": {
-  "company": "T. Rowe Price",
-  "loc": "Colorado Springs, CO",
-  "us": true,
-  "years": 0
- },
- "wd-troweprice-/job/Owings-Mills-MD/Associate-Analyst--Real-Time-Desk_83774": {
-  "company": "T. Rowe Price",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-troweprice-/job/Owings-Mills-MD/Benefits-Analyst--Leave-Administration-_84086": {
-  "company": "T. Rowe Price",
-  "loc": "Owings Mills, MD",
-  "us": true,
-  "years": null
- },
- "wd-troweprice-/job/Owings-Mills-MD/Retail-Investment-Services-Associate_84347-1": {
-  "company": "T. Rowe Price",
-  "loc": "Owings Mills, MD",
-  "us": true,
-  "years": 0
  },
  "wd-wf-/job/BLOOMINGTON-MN/Client-Associate_R-591828": {
   "company": "Wells Fargo",
