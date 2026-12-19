@@ -1669,12 +1669,6 @@
   "us": false,
   "years": null
  },
- "wd-blackstone-/job/New-York-601-Lex/Private-Wealth-Solutions---Internal-Sales--Associate_31726-5": {
-  "company": "Blackstone",
-  "loc": "New York 601 Lex",
-  "us": true,
-  "years": null
- },
  "wd-blackstone-/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566": {
   "company": "Blackstone",
   "loc": "New York",
@@ -1855,9 +1849,9 @@
   "us": true,
   "years": 5
  },
- "wd-gevernova-/job/Toronto/Executive-Compensation-Analyst_R5058582-2": {
+ "wd-gevernova-/job/Markham/Finance-Coop---Grid-Automation_R5025772-2": {
   "company": "GE Vernova",
-  "loc": "3 Locations",
+  "loc": "Markham",
   "us": false,
   "years": null
  },
@@ -1924,24 +1918,6 @@
  "wd-homedepot-/job/SERVICES-OFFICE-TEMPE---1423/Warehouse-Associate_Req199674-1": {
   "company": "Home Depot",
   "loc": "SERVICES OFFICE, TEMPE - 1423",
-  "us": false,
-  "years": null
- },
- "wd-pru-/job/Letterkenny-Ireland/Associate-Actuary--Bermuda----PGIM-Ireland_R-125147": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": 7
- },
- "wd-pru-/job/Letterkenny-Ireland/Stock-Plan-Administration-Analyst---PGIM-Ireland_R-125223": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
- },
- "wd-pru-/job/Minneapolis-MN-USA/Planning---Business-Analyst---ILI_R-125453": {
-  "company": "PGIM",
-  "loc": "2 Locations",
   "us": false,
   "years": null
  },
@@ -2094,12 +2070,6 @@
   "loc": "Bengaluru, India",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Accounts-Payable_R-591452": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/Bengaluru-India/Trade-and-Transaction-Reporting-Associate_R-592779": {
   "company": "Wells Fargo",
