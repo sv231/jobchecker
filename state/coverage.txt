@@ -12,7 +12,7 @@ Brex | greenhouse | brex | 283
 Bridgewater | not found | - | -
 Carnival | not found | - | -
 Citadel | not found | - | -
-Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | 40
+Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | 20
 Coinbase | greenhouse | coinbase | 221
 D. E. Shaw | not found | - | -
 Deloitte | not found | - | -
@@ -25,7 +25,7 @@ Figma | greenhouse | figma | 152
 GE Vernova | workday | gevernova.wd5.myworkdayjobs.com|gevernova|Vernova_ExternalSite | -
 Goldman Sachs | not found | - | -
 Google | not found | - | -
-Home Depot | workday | homedepot.wd5.myworkdayjobs.com|homedepot|CareerDepot | -
+Home Depot | workday | homedepot.wd5.myworkdayjobs.com|homedepot|CareerDepot | 20
 Hudson River Trading | greenhouse | wehrtyou | 81
 Interactive Brokers | not found | - | -
 Intuit | not found | - | -
@@ -37,10 +37,10 @@ Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCare
 Meta | not found | - | -
 Microsoft | not found | - | -
 Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | 0
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 100
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 452
 Nintendo of America | greenhouse | nintendo | 61
-Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | -
-PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | 15
+Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | 39
+PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | 20
 Palantir | lever | palantir | 315
 Paramount | not found | - | -
 Pinterest | greenhouse | pinterest | 129
@@ -49,7 +49,7 @@ Rippling | not found | - | -
 Schonfeld | greenhouse | schonfeld | 63
 Southwest | not found | - | -
 Starbucks | not found | - | -
-State Street | workday | statestreet.wd1.myworkdayjobs.com|statestreet|Global | -
+State Street | workday | statestreet.wd1.myworkdayjobs.com|statestreet|Global | 20
 Stripe | greenhouse | stripe | 741
 Susquehanna | not found | - | -
 T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | 20
