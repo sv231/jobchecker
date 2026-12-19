@@ -1657,21 +1657,45 @@
   "us": true,
   "years": null
  },
- "wd-citi-/job/DLF-CYBERCITY-12B/SAS-Data-Analyst_26932650": {
-  "company": "Citi",
-  "loc": "DLF CYBERCITY 12B",
+ "wd-blackstone-/job/Tokyo/Private-Wealth---Client-Coverage--Associate-VP_41760-2": {
+  "company": "Blackstone",
+  "loc": "Tokyo",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Taguig--Philippines/Reference-Data-Services-Analyst---Entity-Data-Management---APAC---EMEA-Shift_261009308": {
+ "wd-citi-/job/Belfast--United-Kingdom/Human-Resources---Summer-Analyst--United-Kingdom---Belfast--2027_261006361": {
   "company": "Citi",
-  "loc": "Taguig  Philippines",
+  "loc": "Belfast  United Kingdom",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Taguig--Philippines/Reference-Data-Services-Junior-Analyst---Data-Quality---EMEA-Shift_26995104": {
+ "wd-citi-/job/Budapest--Hungary/Product-Control-Analyst_25826424": {
   "company": "Citi",
-  "loc": "Taguig  Philippines",
+  "loc": "Budapest  Hungary",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/London--United-Kingdom/Leveraged-Finance-Underwriting---Analyst_261014908": {
+  "company": "Citi",
+  "loc": "London  United Kingdom",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Penang-Pulau-Pinang-penang-Malaysia/Operations---Full-Time-Analyst--Penang---2026_26965965-1": {
+  "company": "Citi",
+  "loc": "Penang Pulau Pinang (penang) Malaysia",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Penang-Pulau-Pinang-penang-Malaysia/Operations---Full-Time-Analyst--Penang---2026_26972919": {
+  "company": "Citi",
+  "loc": "Penang Pulau Pinang (penang) Malaysia",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Pune-Maharashtra-India/Ops-Sup-Analyst_24811583": {
+  "company": "Citi",
+  "loc": "Pune Maharashtra India",
   "us": false,
   "years": null
  },
@@ -1681,21 +1705,63 @@
   "us": true,
   "years": 3
  },
- "wd-gevernova-/job/Markham/Finance-Coop---Grid-Automation_R5025772-2": {
+ "wd-gevernova-/job/Atlanta/Strategy-Analyst---Nuclear_R5061673-2": {
   "company": "GE Vernova",
-  "loc": "Markham",
+  "loc": "5 Locations",
   "us": false,
   "years": null
  },
- "wd-homedepot-/job/PENNANT-PARK-ATLANTA---9141/ANALYST-TRADE-CREDIT-SERVICES---Account-Origination_Req187955": {
-  "company": "Home Depot",
-  "loc": "PENNANT PARK, ATLANTA - 9141",
-  "us": true,
+ "wd-gevernova-/job/Campinas/Supply-Chain-Finance-Analyst--Campinas-SP-_R5061855-1": {
+  "company": "GE Vernova",
+  "loc": "Campinas",
+  "us": false,
   "years": null
  },
- "wd-homedepot-/job/PENNANT-PARK-ATLANTA---9141/ANALYST-TRADE-CREDIT-SERVICES_Req201452": {
+ "wd-gevernova-/job/Findlay-Township/Sourcing-Analyst_R5060486-2": {
+  "company": "GE Vernova",
+  "loc": "Findlay Township",
+  "us": false,
+  "years": null
+ },
+ "wd-gevernova-/job/Istanbul/Immigration-Analyst_R5058820-1": {
+  "company": "GE Vernova",
+  "loc": "Istanbul",
+  "us": false,
+  "years": null
+ },
+ "wd-gevernova-/job/Remote/Tooling-Digital-Operations-Analyst_26-2863": {
+  "company": "GE Vernova",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-gevernova-/job/Vadodara/Manufacturing-Finance-Analyst_R5060871-3": {
+  "company": "GE Vernova",
+  "loc": "Vadodara",
+  "us": false,
+  "years": null
+ },
+ "wd-gevernova-/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2": {
+  "company": "GE Vernova",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-gevernova-/job/Washington-DC/Supplier-Sustainability---Supply-Chain-Decarbonization-Analyst_R5061205-2": {
+  "company": "GE Vernova",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-homedepot-/job/GEORGIA---VIRTUAL---GA01/Analyst-FBS_Req201123": {
   "company": "Home Depot",
-  "loc": "PENNANT PARK, ATLANTA - 9141",
+  "loc": "GEORGIA - VIRTUAL - GA01",
+  "us": false,
+  "years": null
+ },
+ "wd-homedepot-/job/GLOBAL-CUSTOM-COMMERCEBLINDS-OFFICE-HOUSTON---2140/Financial-Analyst_Req199902": {
+  "company": "Home Depot",
+  "loc": "GLOBAL CUSTOM COMMERCE/BLINDS OFFICE, HOUSTON - 2140",
   "us": true,
   "years": null
  },
@@ -1711,9 +1777,33 @@
   "us": true,
   "years": null
  },
- "wd-homedepot-/job/PENNANT-PARK-ATLANTA---9141/Analyst-Trade-Credit-Services_Req197565": {
+ "wd-homedepot-/job/PENNANT-PARK-ATLANTA---9141/Operations-Business-Analyst_Req200533": {
   "company": "Home Depot",
   "loc": "PENNANT PARK, ATLANTA - 9141",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Analyst--Fulfillment_Req198786-1": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Analyst--Space-Planning_Req182504": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Logistics-Analyst--Delivery_Req199419": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Logistics-Analyst--Transportation_Req201144": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
   "us": true,
   "years": null
  },
@@ -1741,23 +1831,23 @@
   "us": true,
   "years": null
  },
- "wd-statestreet-/job/Krakow-Poland/Cash-Services--Associate-1_R-801203-2": {
+ "wd-statestreet-/job/Quincy-Massachusetts/Recon-Conversion-Analyst---Officer_R-802527": {
   "company": "State Street",
-  "loc": "Krakow, Poland",
+  "loc": "Quincy, Massachusetts",
   "us": false,
-  "years": null
+  "years": 9
  },
- "wd-statestreet-/job/Quincy-Massachusetts/Core-Operations--Associate-2_R-800214": {
+ "wd-statestreet-/job/Quincy-Massachusetts/Recon-Conversion-Analyst---Officer_R-802528-1": {
   "company": "State Street",
   "loc": "Quincy, Massachusetts",
   "us": false,
   "years": null
  },
- "wd-statestreet-/job/Sacramento-California/Core-Operations--Associate-2_R-800216": {
+ "wd-statestreet-/job/Quincy-Massachusetts/Recon-Conversion-Analyst---Officer_R-802529": {
   "company": "State Street",
-  "loc": "Sacramento, California",
+  "loc": "Quincy, Massachusetts",
   "us": false,
-  "years": null
+  "years": 9
  },
  "wd-wf-/job/BLOOMINGTON-MN/Client-Associate_R-591828": {
   "company": "Wells Fargo",
