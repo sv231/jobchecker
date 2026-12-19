@@ -71,6 +71,12 @@
   "us": true,
   "years": null
  },
+ "agg-27f7972c-6c75-4105-bd5b-ad5e7966c324": {
+  "company": "__aggregators__",
+  "loc": "Washington, DC; Cambridge, UK",
+  "us": true,
+  "years": null
+ },
  "agg-2958c86d-fef5-4422-a0a1-7bd489bfebf1": {
   "company": "__aggregators__",
   "loc": "NYC",
@@ -218,6 +224,12 @@
  "agg-7f1252c2-2dd8-4334-9c9c-8ace10b21273": {
   "company": "__aggregators__",
   "loc": "Menlo Park, CA; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-7fceecb7-8049-4f56-b545-8ac2de8c8235": {
+  "company": "__aggregators__",
+  "loc": "Washington, DC; Cambridge, UK",
   "us": true,
   "years": null
  },
@@ -1645,43 +1657,7 @@
   "us": true,
   "years": null
  },
- "wd-blackstone-/job/Luxembourg/International-Finance--Risk-Management--Analyst_41423": {
-  "company": "Blackstone",
-  "loc": "Luxembourg",
-  "us": false,
-  "years": null
- },
- "wd-blackstone-/job/Miami/Portfolio-Management---Valuations---Analytics--Associate_43891": {
-  "company": "Blackstone",
-  "loc": "Miami",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/Miami/Private-Equity-Investor-Product-Strategy--AVP_39969-2": {
-  "company": "Blackstone",
-  "loc": "Miami",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-Jersey/Private-Equity-Valuations---Analytics--AVP_44613": {
-  "company": "Blackstone",
-  "loc": "New Jersey",
-  "us": false,
-  "years": null
- },
- "wd-blackstone-/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
  "wd-blackstone-/job/New-York/BXMA--Quantitative-Strategy--Analyst_41729": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246": {
   "company": "Blackstone",
   "loc": "New York",
   "us": true,
@@ -1693,19 +1669,13 @@
   "us": true,
   "years": null
  },
- "wd-blackstone-/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3": {
+ "wd-blackstone-/job/New-York/Desktop-Support---Executive-Support--Associate---Enterprise-Technology_45493": {
   "company": "Blackstone",
   "loc": "New York",
   "us": true,
   "years": null
  },
- "wd-blackstone-/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-York/Public-Affairs--Associate_43586": {
+ "wd-blackstone-/job/New-York/Finance---Investment-Operations---PE-Retail---Associate_45789": {
   "company": "Blackstone",
   "loc": "New York",
   "us": true,
@@ -1819,35 +1789,11 @@
   "us": false,
   "years": null
  },
- "wd-fmr-/job/Boston-MA/Real-Estate-Asset-Management-Analyst_2138695": {
-  "company": "Fidelity",
-  "loc": "Boston, MA",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Columbus-OH/Active-Trader-Service---Greater-Columbus--OH-Area--REMOTE-_2135440": {
-  "company": "Fidelity",
-  "loc": "Columbus, OH",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Merrimack-NH/Fixed-Income-Quantitative-Analyst_2133211-1": {
-  "company": "Fidelity",
-  "loc": "Merrimack, NH",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Merrimack-NH/Health-and-Welfare-Business-Analyst_2136227": {
-  "company": "Fidelity",
-  "loc": "Merrimack, NH",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Westlake-TX/Retirement-Analyst--Fidelity-Workplace-Consulting_2139079": {
+ "wd-fmr-/job/Westlake-TX/Performance-and-Attribution-Analyst_2138457": {
   "company": "Fidelity",
   "loc": "Westlake, TX",
   "us": true,
-  "years": 5
+  "years": 3
  },
  "wd-gevernova-/job/Markham/Finance-Coop---Grid-Automation_R5025772-2": {
   "company": "GE Vernova",
@@ -1999,18 +1945,6 @@
   "us": false,
   "years": null
  },
- "wd-target-/job/8400-89th-Ave-NSte-410---TCPS-410-Brooklyn-ParkMN-55445-1872/Forklift-Operator--Dayside-_R0000481471": {
-  "company": "Target",
-  "loc": "8400 89th Ave N,Ste 410   TCPS-410 Brooklyn Park,MN 55445-1872",
-  "us": true,
-  "years": null
- },
- "wd-target-/job/8400-89th-Ave-NSte-410---TCPS-410-Brooklyn-ParkMN-55445-1872/Forklift-Operator--Overnight-_R0000483785": {
-  "company": "Target",
-  "loc": "8400 89th Ave N,Ste 410   TCPS-410 Brooklyn Park,MN 55445-1872",
-  "us": true,
-  "years": null
- },
  "wd-troweprice-/job/Baltimore-MD/Biotech-Associate_84173-1": {
   "company": "T. Rowe Price",
   "loc": "Baltimore, MD",
@@ -2070,12 +2004,6 @@
   "loc": "Bengaluru, India",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/Bengaluru-India/Trade-and-Transaction-Reporting-Associate_R-592779": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/CEDAR-RAPIDS-IA/Client-Associate_R-592681": {
   "company": "Wells Fargo",
@@ -2184,12 +2112,6 @@
   "loc": "SAN FRANCISCO, CA; LOS ANGELES, CA",
   "us": true,
   "years": null
- },
- "wd-wf-/job/SAVANNAH-GA/Client-Associate_R-586762": {
-  "company": "Wells Fargo",
-  "loc": "SAVANNAH, GA",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/SIOUX-FALLS-SD/Loan-Workout-Associate_R-592578-1": {
   "company": "Wells Fargo",
