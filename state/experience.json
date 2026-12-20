@@ -1657,45 +1657,21 @@
   "us": true,
   "years": null
  },
+ "wd-blackstone-/job/London/Blackstone-Credit---Insurance----FP-A--Associate_41787": {
+  "company": "Blackstone",
+  "loc": "London",
+  "us": false,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Blackstone-Credit---Insurance---Insurance-Acquisition---Partnerships--Associate_46157": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
  "wd-blackstone-/job/Tokyo/Private-Wealth---Client-Coverage--Associate-VP_41760-2": {
   "company": "Blackstone",
   "loc": "Tokyo",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Belfast--United-Kingdom/Human-Resources---Summer-Analyst--United-Kingdom---Belfast--2027_261006361": {
-  "company": "Citi",
-  "loc": "Belfast  United Kingdom",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Budapest--Hungary/Product-Control-Analyst_25826424": {
-  "company": "Citi",
-  "loc": "Budapest  Hungary",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/London--United-Kingdom/Leveraged-Finance-Underwriting---Analyst_261014908": {
-  "company": "Citi",
-  "loc": "London  United Kingdom",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Penang-Pulau-Pinang-penang-Malaysia/Operations---Full-Time-Analyst--Penang---2026_26965965-1": {
-  "company": "Citi",
-  "loc": "Penang Pulau Pinang (penang) Malaysia",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Penang-Pulau-Pinang-penang-Malaysia/Operations---Full-Time-Analyst--Penang---2026_26972919": {
-  "company": "Citi",
-  "loc": "Penang Pulau Pinang (penang) Malaysia",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Pune-Maharashtra-India/Ops-Sup-Analyst_24811583": {
-  "company": "Citi",
-  "loc": "Pune Maharashtra India",
   "us": false,
   "years": null
  },
@@ -1704,108 +1680,6 @@
   "loc": "Westlake, TX",
   "us": true,
   "years": 3
- },
- "wd-gevernova-/job/Atlanta/Strategy-Analyst---Nuclear_R5061673-2": {
-  "company": "GE Vernova",
-  "loc": "5 Locations",
-  "us": false,
-  "years": null
- },
- "wd-gevernova-/job/Campinas/Supply-Chain-Finance-Analyst--Campinas-SP-_R5061855-1": {
-  "company": "GE Vernova",
-  "loc": "Campinas",
-  "us": false,
-  "years": null
- },
- "wd-gevernova-/job/Findlay-Township/Sourcing-Analyst_R5060486-2": {
-  "company": "GE Vernova",
-  "loc": "Findlay Township",
-  "us": false,
-  "years": null
- },
- "wd-gevernova-/job/Istanbul/Immigration-Analyst_R5058820-1": {
-  "company": "GE Vernova",
-  "loc": "Istanbul",
-  "us": false,
-  "years": null
- },
- "wd-gevernova-/job/Remote/Tooling-Digital-Operations-Analyst_26-2863": {
-  "company": "GE Vernova",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-gevernova-/job/Vadodara/Manufacturing-Finance-Analyst_R5060871-3": {
-  "company": "GE Vernova",
-  "loc": "Vadodara",
-  "us": false,
-  "years": null
- },
- "wd-gevernova-/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2": {
-  "company": "GE Vernova",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-gevernova-/job/Washington-DC/Supplier-Sustainability---Supply-Chain-Decarbonization-Analyst_R5061205-2": {
-  "company": "GE Vernova",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-homedepot-/job/GEORGIA---VIRTUAL---GA01/Analyst-FBS_Req201123": {
-  "company": "Home Depot",
-  "loc": "GEORGIA - VIRTUAL - GA01",
-  "us": false,
-  "years": null
- },
- "wd-homedepot-/job/GLOBAL-CUSTOM-COMMERCEBLINDS-OFFICE-HOUSTON---2140/Financial-Analyst_Req199902": {
-  "company": "Home Depot",
-  "loc": "GLOBAL CUSTOM COMMERCE/BLINDS OFFICE, HOUSTON - 2140",
-  "us": true,
-  "years": null
- },
- "wd-homedepot-/job/PENNANT-PARK-ATLANTA---9141/Analyst--Credit-Risk_Req195672": {
-  "company": "Home Depot",
-  "loc": "PENNANT PARK, ATLANTA - 9141",
-  "us": true,
-  "years": null
- },
- "wd-homedepot-/job/PENNANT-PARK-ATLANTA---9141/Analyst--Trade-Credit_Req195358": {
-  "company": "Home Depot",
-  "loc": "PENNANT PARK, ATLANTA - 9141",
-  "us": true,
-  "years": null
- },
- "wd-homedepot-/job/PENNANT-PARK-ATLANTA---9141/Operations-Business-Analyst_Req200533": {
-  "company": "Home Depot",
-  "loc": "PENNANT PARK, ATLANTA - 9141",
-  "us": true,
-  "years": null
- },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Analyst--Fulfillment_Req198786-1": {
-  "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
-  "us": true,
-  "years": null
- },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Analyst--Space-Planning_Req182504": {
-  "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
-  "us": true,
-  "years": null
- },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Logistics-Analyst--Delivery_Req199419": {
-  "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
-  "us": true,
-  "years": null
- },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Logistics-Analyst--Transportation_Req201144": {
-  "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
-  "us": true,
-  "years": null
  },
  "wd-ngc-/job/United-States-Florida-Melbourne/Configuration-Analyst_R10264091": {
   "company": "Northrop Grumman",
