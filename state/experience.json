@@ -1657,108 +1657,6 @@
   "us": true,
   "years": null
  },
- "wd-citi-/job/Brooklyn-New-York-United-States/Licensed-Client-Service-Associate_261008908": {
-  "company": "Citi",
-  "loc": "Brooklyn New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/Forest-Hills-New-York-United-States/Licensed-Client-Service-Associate_261003302": {
-  "company": "Citi",
-  "loc": "Forest Hills New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/Getzville-New-York-United-States/Associate-Credit-Maintenance-Analyst_25893042-1": {
-  "company": "Citi",
-  "loc": "Getzville New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/Getzville-New-York-United-States/Intermediate-Associate-Credit-Maintenance-Analyst_25898915": {
-  "company": "Citi",
-  "loc": "Getzville New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/Hong-Kong--Hong-Kong/Associate-Banker---China-Team_26934177": {
-  "company": "Citi",
-  "loc": "Hong Kong  Hong Kong",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Hong-Kong--Hong-Kong/Associate-Banker---UHNW-Taiwan-Team_23697164": {
-  "company": "Citi",
-  "loc": "Hong Kong  Hong Kong",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Miami-Florida-United-States/Client-Services-Associate---MIAMI_261016315": {
-  "company": "Citi",
-  "loc": "Miami Florida United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/New-York-New-York-United-States/Associate-Banker-SAFE-Act---C12---NEW-YORK_25835250": {
-  "company": "Citi",
-  "loc": "New York New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/New-York-New-York-United-States/Licensed-Client-Service-Associate_261010765": {
-  "company": "Citi",
-  "loc": "New York New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/New-York-New-York-United-States/Relationship-Associate---CORE-Segment_261014380": {
-  "company": "Citi",
-  "loc": "3 Locations",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/New-York-New-York-United-States/Spread-Products-Banking-Associate_261001047": {
-  "company": "Citi",
-  "loc": "New York New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/New-York-New-York-United-States/Wealth-Data-Strategy-Associate_25894141": {
-  "company": "Citi",
-  "loc": "New York New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/Ofallon-Missouri-United-States/Registered-Wealth-Service-Associate_261002452": {
-  "company": "Citi",
-  "loc": "3 Locations",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Paris--France/EGB-Trader---Associate---Paris_261008305-1": {
-  "company": "Citi",
-  "loc": "Paris  France",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/San-Antonio-Texas-United-States/Registered-Wealth-Service-Associate_261013785": {
-  "company": "Citi",
-  "loc": "3 Locations",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Sao-Paulo-Sao-Paulo-Brazil/Relationship-Support-Associate--RSA-_261009400": {
-  "company": "Citi",
-  "loc": "Sao Paulo Sao Paulo Brazil",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Shanghai-Shanghai-China/Investment-Banking-Associate--ECM_261008360": {
-  "company": "Citi",
-  "loc": "Shanghai Shanghai China",
-  "us": false,
-  "years": null
- },
  "wd-fmr-/job/Boston-MA/Analyst--Quantitative-Investment-Management_2139504": {
   "company": "Fidelity",
   "loc": "2 Locations",
@@ -1794,24 +1692,6 @@
   "loc": "United States-Remote",
   "us": true,
   "years": null
- },
- "wd-statestreet-/job/Quincy-Massachusetts/Recon-Conversion-Analyst---Officer_R-802527": {
-  "company": "State Street",
-  "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": 9
- },
- "wd-statestreet-/job/Quincy-Massachusetts/Recon-Conversion-Analyst---Officer_R-802528-1": {
-  "company": "State Street",
-  "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Quincy-Massachusetts/Recon-Conversion-Analyst---Officer_R-802529": {
-  "company": "State Street",
-  "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": 9
  },
  "wd-wf-/job/BLOOMINGTON-MN/Client-Associate_R-591828": {
   "company": "Wells Fargo",
