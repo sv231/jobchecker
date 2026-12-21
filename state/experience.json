@@ -305,12 +305,6 @@
   "us": true,
   "years": null
  },
- "agg-c8b772fa-9433-4ff4-8516-2c6249a464dd": {
-  "company": "__aggregators__",
-  "loc": "Seattle, WA; South SF; NYC",
-  "us": true,
-  "years": null
- },
  "agg-c924c806-5fa8-4f1d-9765-da6d89a05dc7": {
   "company": "__aggregators__",
   "loc": "New York, NY; San Francisco, CA",
@@ -321,12 +315,6 @@
   "company": "__aggregators__",
   "loc": "Ardmore, PA",
   "us": true,
-  "years": null
- },
- "agg-d9bb2856-f02d-4539-b7c0-81e9ade1a86b": {
-  "company": "__aggregators__",
-  "loc": "Toronto, ON, Canada",
-  "us": false,
   "years": null
  },
  "agg-dbf537c0-6832-44db-a0c1-b567faf0971d": {
@@ -368,12 +356,6 @@
  "agg-ed7434b9-376e-4899-b642-573225c9c7c9": {
   "company": "__aggregators__",
   "loc": "Albany, NY",
-  "us": true,
-  "years": null
- },
- "agg-efd12c2b-ee8c-4336-b12d-d2cfad76be41": {
-  "company": "__aggregators__",
-  "loc": "NYC",
   "us": true,
   "years": null
  },
@@ -859,6 +841,12 @@
   "us": true,
   "years": 3
  },
+ "gh-mangroup-5085926101": {
+  "company": "Man Group",
+  "loc": "Boston",
+  "us": true,
+  "years": 2
+ },
  "gh-pinterest-8138097": {
   "us": true,
   "years": null
@@ -1082,6 +1070,12 @@
  "gh-schonfeld-8185691": {
   "us": false,
   "years": 5
+ },
+ "gh-schonfeld-8203953": {
+  "company": "Schonfeld",
+  "loc": "London, England, United Kingdom",
+  "us": false,
+  "years": null
  },
  "gh-schonfeld-8226258": {
   "us": true,
@@ -1651,99 +1645,9 @@
   "us": true,
   "years": null
  },
- "wd-bah-/job/Alexandria-VA/Supply-Chain-Risk-Management-Analyst_R0251847-1": {
+ "wd-bah-/job/Charlottesville-VA/All-Source-Intelligence-Analyst_R0254484": {
   "company": "Booz Allen",
-  "loc": "Alexandria, VA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Chantilly-VA/Cyber-Data-Analyst_R0251828": {
-  "company": "Booz Allen",
-  "loc": "Chantilly, VA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Chantilly-VA/Human-Capital-Data-Analyst_R0244767": {
-  "company": "Booz Allen",
-  "loc": "Chantilly, VA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Chantilly-VA/Project-Control-Analyst_R0248532": {
-  "company": "Booz Allen",
-  "loc": "Chantilly, VA",
-  "us": true,
-  "years": 5
- },
- "wd-bah-/job/Honolulu-HI/Financial-Analyst_R0246350": {
-  "company": "Booz Allen",
-  "loc": "Honolulu, HI",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Honolulu-HI/Resource-Support-Analyst_R0246378": {
-  "company": "Booz Allen",
-  "loc": "Honolulu, HI",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Huntsville-AL/Data-Analyst--Mid_R0249741-1": {
-  "company": "Booz Allen",
-  "loc": "Huntsville, AL",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/McLean-VA/Data-Analyst_R0252346": {
-  "company": "Booz Allen",
-  "loc": "McLean, VA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Mons-Walloon-Brabant/Hybrid-Economic-Coercion-Operations-Analyst_R0255583": {
-  "company": "Booz Allen",
-  "loc": "Mons, Walloon Brabant",
-  "us": false,
-  "years": null
- },
- "wd-bah-/job/San-Diego-CA/FMS-Financial-Analyst_R0251652": {
-  "company": "Booz Allen",
-  "loc": "San Diego, CA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Washington-DC/Budget-Analyst_R0251175": {
-  "company": "Booz Allen",
-  "loc": "Washington, DC",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Washington-DC/Data-Analyst_R0249069": {
-  "company": "Booz Allen",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-bah-/job/Washington-DC/Data-Analyst_R0250817": {
-  "company": "Booz Allen",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-bah-/job/Washington-DC/Financial-Management-Analyst_R0251333": {
-  "company": "Booz Allen",
-  "loc": "Washington, DC",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Washington-DC/Financial-Management-Analyst_R0252311": {
-  "company": "Booz Allen",
-  "loc": "Washington, DC",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Wharton-NJ/Financial-Analyst--Mid_R0252044": {
-  "company": "Booz Allen",
-  "loc": "Wharton, NJ",
+  "loc": "Charlottesville, VA",
   "us": true,
   "years": null
  },
@@ -1757,6 +1661,18 @@
   "company": "Fidelity",
   "loc": "2 Locations",
   "us": false,
+  "years": null
+ },
+ "wd-fmr-/job/Merrimack-NH/Business-Analyst--FFIO-Portfolio-Strategy---Planning_2137997": {
+  "company": "Fidelity",
+  "loc": "Merrimack, NH",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Westlake-TX/Associate-Analyst--International-Settlements-Brokerage-Operations_2138936": {
+  "company": "Fidelity",
+  "loc": "Westlake, TX",
+  "us": true,
   "years": null
  },
  "wd-ngc-/job/United-States-Maryland-Elkton/XMLNAME-2027-Associate-Program-Cost-and-Schedule-Control-Analyst---Elkton-MD_R10264836": {
@@ -1789,7 +1705,79 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/Bengaluru-India/Associate-Operations-Processor_R-588306-1": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Associate-Operations-Processor_R-588317": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
  "wd-wf-/job/Bengaluru-India/Credit-Portfolio-Associate_R-591944": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-584632": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": 5
+ },
+ "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-592077": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Specialist_R-591939": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/Bengaluru-India/Retail-Investment-Research-Analyst_R-593036": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate---Trade-Settlement_R-585164": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Trade-Settlement_R-582937": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-587983": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-589934": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Sourcing-Associate--CSI--GLBA-_R-588248": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Systems-Quality-Assurance-Analyst_R-588487": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
@@ -1805,6 +1793,12 @@
   "company": "Wells Fargo",
   "loc": "CENTRAL SINGAPORE,",
   "us": false,
+  "years": 2
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Associate--Investment-Banking---Fund-Solutions_R-594071": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
   "years": 2
  },
  "wd-wf-/job/CHARLOTTE-NC/Customer-Service-Associate-Licensed_R-591901": {
@@ -1825,23 +1819,11 @@
   "us": true,
   "years": 1
  },
- "wd-wf-/job/GRASS-VALLEY-CA/Associate-Personal-Banker-Grass-Valley_R-592653": {
-  "company": "Wells Fargo",
-  "loc": "GRASS VALLEY, CA",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/Hong-Kong-Hong-Kong/Analyst--Treasury-Management-Sales-Support_R-579692": {
   "company": "Wells Fargo",
   "loc": "Hong Kong, Hong Kong",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-572328": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": 0
  },
  "wd-wf-/job/Hyderabad-India/Securities-Research-Analyst---Corporate-Banking-Underwriting_R-585868": {
   "company": "Wells Fargo",
@@ -1861,11 +1843,17 @@
   "us": true,
   "years": 1
  },
- "wd-wf-/job/MOSCOW-ID/Associate-Personal-Banker--SAFE----Moscow_R-592633": {
+ "wd-wf-/job/NEW-BERN-NC/Registered-Client-Associate_R-592570": {
   "company": "Wells Fargo",
-  "loc": "MOSCOW, ID",
+  "loc": "NEW BERN, NC",
   "us": true,
-  "years": null
+  "years": 1
+ },
+ "wd-wf-/job/NEW-YORK-NY/Associate--Investment-Banking---Fund-Solutions_R-581205": {
+  "company": "Wells Fargo",
+  "loc": "NEW YORK, NY",
+  "us": true,
+  "years": 2
  },
  "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
   "company": "Wells Fargo",
@@ -1902,12 +1890,6 @@
   "loc": "TAGUIG CITY, 00",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor-for-Lockbox_R-593029": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor_R-587187-1": {
   "company": "Wells Fargo",
