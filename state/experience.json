@@ -125,6 +125,12 @@
   "us": true,
   "years": null
  },
+ "agg-441bed2a-c5c1-476e-8af7-39277ff0da39": {
+  "company": "__aggregators__",
+  "loc": "Greenwich, CT",
+  "us": true,
+  "years": null
+ },
  "agg-44352150-beb1-4841-b767-18cd1d30802a": {
   "company": "__aggregators__",
   "loc": "San Antonio, TX",
@@ -503,6 +509,12 @@
   "us": true,
   "years": 2
  },
+ "amz-10634699": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
+  "us": true,
+  "years": 4
+ },
  "ef-netflix.com-790320198561": {
   "company": "Netflix",
   "loc": "Los Angeles,California,United States of America",
@@ -512,6 +524,12 @@
  "gh-aqr-7558085": {
   "us": true,
   "years": 1
+ },
+ "gh-aqr-7995183": {
+  "company": "AQR",
+  "loc": "Greenwich, CT",
+  "us": true,
+  "years": 0
  },
  "gh-aqr-8013990": {
   "us": false,
@@ -1765,23 +1783,11 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-589934": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/Bengaluru-India/Sourcing-Associate--CSI--GLBA-_R-588248": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
   "years": null
- },
- "wd-wf-/job/Bengaluru-India/Systems-Quality-Assurance-Analyst_R-588487": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": 2
  },
  "wd-wf-/job/CEDAR-RAPIDS-IA/Client-Associate_R-592681": {
   "company": "Wells Fargo",
@@ -1812,12 +1818,6 @@
   "loc": "EL MONTE, CA",
   "us": true,
   "years": null
- },
- "wd-wf-/job/FORT-LAUDERDALE-FL/Brokerage-Client-Assistant_R-592689-1": {
-  "company": "Wells Fargo",
-  "loc": "FORT LAUDERDALE, FL",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/Hong-Kong-Hong-Kong/Analyst--Treasury-Management-Sales-Support_R-579692": {
   "company": "Wells Fargo",
@@ -1861,6 +1861,12 @@
   "us": true,
   "years": null
  },
+ "wd-wf-/job/PEACHTREE-CITY-GA/Associate-Personal-Banker--SAFE-_R-593214": {
+  "company": "Wells Fargo",
+  "loc": "PEACHTREE CITY, GA",
+  "us": true,
+  "years": null
+ },
  "wd-wf-/job/PITTSBURGH-PA/Client-Associate_R-592092-1": {
   "company": "Wells Fargo",
   "loc": "PITTSBURGH, PA",
@@ -1872,6 +1878,12 @@
   "loc": "ROCKFORD, IL",
   "us": true,
   "years": 1
+ },
+ "wd-wf-/job/SAINT-LOUIS-MO/Retail-Fixed-Income-Trader_R-593832": {
+  "company": "Wells Fargo",
+  "loc": "SAINT LOUIS, MO",
+  "us": true,
+  "years": 2
  },
  "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587": {
   "company": "Wells Fargo",
@@ -1950,12 +1962,6 @@
   "loc": "WASHINGTON DC; CHICAGO, IL",
   "us": true,
   "years": null
- },
- "wd-wf-/job/WEST-DES-MOINES-IA/Business-Execution-Associate_R-590089": {
-  "company": "Wells Fargo",
-  "loc": "WEST DES MOINES, IA",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/WESTON-FL/Credit-Product-Portfolio-Specialist-Bilingual_R-584215": {
   "company": "Wells Fargo",
