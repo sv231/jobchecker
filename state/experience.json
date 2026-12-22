@@ -461,12 +461,6 @@
   "us": true,
   "years": 2
  },
- "amz-10616006": {
-  "company": "Amazon",
-  "loc": "US, WA, Seattle",
-  "us": true,
-  "years": null
- },
  "amz-10620345": {
   "company": "Amazon",
   "loc": "US, NY, New York",
@@ -484,6 +478,12 @@
   "loc": "US, TX, Austin",
   "us": true,
   "years": null
+ },
+ "amz-10627216": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
+  "us": true,
+  "years": 1
  },
  "amz-10629830": {
   "company": "Amazon",
@@ -1945,10 +1945,76 @@
   "us": true,
   "years": null
  },
+ "wd-bah-/job/Aurora-CO/Data-Scientist_R0248952": {
+  "company": "Booz Allen",
+  "loc": "Aurora, CO",
+  "us": true,
+  "years": null
+ },
+ "wd-bah-/job/Chantilly-VA/Data-Scientist_R0246129-1": {
+  "company": "Booz Allen",
+  "loc": "Chantilly, VA",
+  "us": true,
+  "years": 3
+ },
+ "wd-bah-/job/Chantilly-VA/Data-Scientist_R0249049": {
+  "company": "Booz Allen",
+  "loc": "Chantilly, VA",
+  "us": true,
+  "years": 2
+ },
+ "wd-bah-/job/Fort-Meade-MD/Data-Scientist_R0248776": {
+  "company": "Booz Allen",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-bah-/job/Fort-Meade-MD/Data-Scientist_R0248785": {
+  "company": "Booz Allen",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-bah-/job/Honolulu-HI/Data-Scientist_R0250815": {
+  "company": "Booz Allen",
+  "loc": "Honolulu, HI",
+  "us": true,
+  "years": null
+ },
+ "wd-bah-/job/McLean-VA/Data-Scientist_R0229815-1": {
+  "company": "Booz Allen",
+  "loc": "McLean, VA",
+  "us": true,
+  "years": 3
+ },
+ "wd-bah-/job/McLean-VA/Data-Scientist_R0229817": {
+  "company": "Booz Allen",
+  "loc": "McLean, VA",
+  "us": true,
+  "years": null
+ },
+ "wd-bah-/job/Stuttgart-Baden-Wurttemberg/Data-Scientist_R0249763": {
+  "company": "Booz Allen",
+  "loc": "Stuttgart, Baden-Wurttemberg",
+  "us": false,
+  "years": null
+ },
+ "wd-bah-/job/Washington-DC/Data-Scientist_R0251608": {
+  "company": "Booz Allen",
+  "loc": "Washington, DC",
+  "us": true,
+  "years": null
+ },
  "wd-blackstone-/job/Tokyo/Blackstone-Credit---Insurance--BXCI----Analyst_46895": {
   "company": "Blackstone",
   "loc": "Tokyo",
   "us": false,
+  "years": null
+ },
+ "wd-citi-/job/New-York-New-York-United-States/Grants-Analyst_261017945": {
+  "company": "Citi",
+  "loc": "New York New York United States",
+  "us": true,
   "years": null
  },
  "wd-fmr-/job/Boston-MA/Analyst--Quantitative-Investment-Management_2139504": {
@@ -1969,10 +2035,22 @@
   "us": true,
   "years": null
  },
- "wd-ngc-/job/United-States-Maryland-Elkton/XMLNAME-2027-Associate-Program-Cost-and-Schedule-Control-Analyst---Elkton-MD_R10264836": {
-  "company": "Northrop Grumman",
-  "loc": "United States-Maryland-Elkton",
+ "wd-pru-/job/Letterkenny-Ireland/Billing-Case-Associate---PGIM-Ireland_R-125635-1": {
+  "company": "PGIM",
+  "loc": "Letterkenny, Ireland",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/New-York-2-Manhattan-West/PGIM-Real-Estate-Investment-Associate_R-125658-3": {
+  "company": "PGIM",
+  "loc": "New York 2 Manhattan West",
   "us": true,
+  "years": null
+ },
+ "wd-statestreet-/job/Hyderabad-India/Primary-Systems-Analyst--Officer_R-801499": {
+  "company": "State Street",
+  "loc": "Hyderabad, India",
+  "us": false,
   "years": null
  },
  "wd-target-/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Data-Analyst---ECommerce-Product-Analytics--experimentation--ML--Math-Stats-_R0000442291": {
@@ -2005,12 +2083,6 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/Bengaluru-India/Credit-Portfolio-Associate_R-591944": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": 2
- },
  "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-584632": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
@@ -2036,6 +2108,12 @@
   "years": 2
  },
  "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Trade-Settlement_R-582937": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-590285": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
@@ -2080,12 +2158,6 @@
  "wd-wf-/job/Hong-Kong-Hong-Kong/Analyst--Treasury-Management-Sales-Support_R-579692": {
   "company": "Wells Fargo",
   "loc": "Hong Kong, Hong Kong",
-  "us": false,
-  "years": 2
- },
- "wd-wf-/job/Hyderabad-India/Systems-Quality-Assurance-Analyst_R-588472": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
   "us": false,
   "years": 2
  },
