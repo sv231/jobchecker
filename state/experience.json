@@ -2011,27 +2011,15 @@
   "us": false,
   "years": null
  },
- "wd-citi-/job/New-York-New-York-United-States/Grants-Analyst_261017945": {
+ "wd-citi-/job/Paris--France/Markets---Sales-and-Trading--Full-Time-Analyst--Paris---France--2027_26991740": {
   "company": "Citi",
-  "loc": "New York New York United States",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Boston-MA/Analyst--Quantitative-Investment-Management_2139504": {
-  "company": "Fidelity",
-  "loc": "2 Locations",
+  "loc": "Paris  France",
   "us": false,
   "years": null
  },
- "wd-fmr-/job/Merrimack-NH/Business-Analyst--FFIO-Portfolio-Strategy---Planning_2137997": {
+ "wd-fmr-/job/New-York-NY/Associate_2133540-1": {
   "company": "Fidelity",
-  "loc": "Merrimack, NH",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Westlake-TX/Associate-Analyst--International-Settlements-Brokerage-Operations_2138936": {
-  "company": "Fidelity",
-  "loc": "Westlake, TX",
+  "loc": "New York, NY",
   "us": true,
   "years": null
  },
@@ -2065,12 +2053,6 @@
   "us": true,
   "years": null
  },
- "wd-troweprice-/job/Colorado-Springs-CO/Regional-Sales-Specialist---Model-Portfolio-Distribution_83183": {
-  "company": "T. Rowe Price",
-  "loc": "Colorado Springs, CO",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/BLOOMINGTON-MN/Client-Associate_R-591828": {
   "company": "Wells Fargo",
   "loc": "BLOOMINGTON, MN",
@@ -2088,12 +2070,6 @@
   "loc": "Bengaluru, India",
   "us": false,
   "years": 5
- },
- "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-592077": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Specialist_R-591939": {
   "company": "Wells Fargo",
@@ -2152,6 +2128,12 @@
  "wd-wf-/job/EL-MONTE-CA/Business-Relationship-Support-Associate---GPL-Dedicated-Team_R-592381": {
   "company": "Wells Fargo",
   "loc": "EL MONTE, CA",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/HELENA-MT/Associate-Personal-Banker--SAFE-_R-594244": {
+  "company": "Wells Fargo",
+  "loc": "HELENA, MT",
   "us": true,
   "years": null
  },
@@ -2248,12 +2230,6 @@
  "wd-wf-/job/TAGUIG-CITY-00/Customer-Service-Associate-Licensed_R-585165": {
   "company": "Wells Fargo",
   "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/Taguig-City-Philippines/Associate-Customer-Service-Representative---Spanish_R-581156-4": {
-  "company": "Wells Fargo",
-  "loc": "Taguig City, Philippines",
   "us": false,
   "years": null
  },
