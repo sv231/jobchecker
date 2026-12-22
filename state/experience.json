@@ -521,6 +521,12 @@
   "us": true,
   "years": 3
  },
+ "ef-netflix.com-790320272906": {
+  "company": "Netflix",
+  "loc": "Sao Paulo,Brazil",
+  "us": false,
+  "years": 4
+ },
  "gh-aqr-7558085": {
   "us": true,
   "years": 1
@@ -1939,12 +1945,6 @@
   "us": true,
   "years": null
  },
- "wd-bah-/job/Charlottesville-VA/All-Source-Intelligence-Analyst_R0254484": {
-  "company": "Booz Allen",
-  "loc": "Charlottesville, VA",
-  "us": true,
-  "years": null
- },
  "wd-blackstone-/job/Tokyo/Blackstone-Credit---Insurance--BXCI----Analyst_46895": {
   "company": "Blackstone",
   "loc": "Tokyo",
@@ -2005,12 +2005,6 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/Bengaluru-India/Associate-Operations-Processor_R-588317": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/Bengaluru-India/Credit-Portfolio-Associate_R-591944": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
@@ -2041,19 +2035,7 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate---Trade-Settlement_R-585164": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Trade-Settlement_R-582937": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-587983": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
@@ -2101,11 +2083,11 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Hyderabad-India/Securities-Research-Analyst---Corporate-Banking-Underwriting_R-585868": {
+ "wd-wf-/job/Hyderabad-India/Systems-Quality-Assurance-Analyst_R-588472": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
-  "years": null
+  "years": 2
  },
  "wd-wf-/job/IRVING-TX/Trade-Services-Associate_R-592257": {
   "company": "Wells Fargo",
@@ -2236,12 +2218,6 @@
  "wd-wf-/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1": {
   "company": "Wells Fargo",
   "loc": "WASHINGTON DC; CHICAGO, IL",
-  "us": true,
-  "years": null
- },
- "wd-wf-/job/WESTON-FL/Credit-Product-Portfolio-Specialist-Bilingual_R-584215": {
-  "company": "Wells Fargo",
-  "loc": "WESTON, FL",
   "us": true,
   "years": null
  },
