@@ -1669,168 +1669,6 @@
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Bengaluru/Business-Analyst_ATCI-5482850-S2003021-1": {
-  "company": "Accenture",
-  "loc": "Bengaluru",
-  "us": false,
-  "years": 5
- },
- "wd-accenture-/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01679875-1": {
-  "company": "Accenture",
-  "loc": "Bengaluru",
-  "us": false,
-  "years": 3
- },
- "wd-accenture-/job/Bengaluru/Capital-Markets-Operations-New-Associate_AIOC-S01679594-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Bengaluru/XMLNAME--ACN-GN-Industry-Financial-Services-Japan-Bilingual-Manager_R00307015-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Chennai/Business-Analyst_ATCI-5850390-S2074751-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Chennai/Business-Analyst_ATCI-5850391-S2074752-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Chennai/Capital-Markets-Operations-Analyst_AIOC-S01679876-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Mumbai/Capital-Markets-Operations-Analyst_AIOC-S01679877-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01650998-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651006-1": {
-  "company": "Accenture",
-  "loc": "Navi Mumbai",
-  "us": false,
-  "years": 3
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651008-1": {
-  "company": "Accenture",
-  "loc": "Navi Mumbai",
-  "us": false,
-  "years": 3
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651016-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651018-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651021-1": {
-  "company": "Accenture",
-  "loc": "Navi Mumbai",
-  "us": false,
-  "years": 3
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651023-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651024-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651025-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651026-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651028-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651036-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651037-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651038-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651044-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651049-1": {
-  "company": "Accenture",
-  "loc": "Navi Mumbai",
-  "us": false,
-  "years": 3
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651051-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651064-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651134-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
  "wd-bah-/job/Belcamp-MD/Market-Intelligence-Analyst_R0252941": {
   "company": "Booz Allen",
   "loc": "2 Locations",
@@ -2077,6 +1915,12 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/Bengaluru-India/Associate-Operations-Processor_R-587655-1": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
  "wd-wf-/job/Bengaluru-India/Associate-Operations-Processor_R-588306-1": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
@@ -2119,12 +1963,6 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/CEDAR-RAPIDS-IA/Client-Associate_R-592681": {
-  "company": "Wells Fargo",
-  "loc": "CEDAR RAPIDS, IA",
-  "us": true,
-  "years": 1
- },
  "wd-wf-/job/CENTRAL-SINGAPORE/Analyst--Treasury-Management-Sales-Support_R-579689": {
   "company": "Wells Fargo",
   "loc": "CENTRAL SINGAPORE,",
@@ -2160,6 +1998,18 @@
   "loc": "Hong Kong, Hong Kong",
   "us": false,
   "years": 2
+ },
+ "wd-wf-/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-593788": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Hyderabad-India/Sourcing-Associate_R-587757": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": null
  },
  "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
   "company": "Wells Fargo",
@@ -2215,12 +2065,6 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/SIOUX-FALLS-SD/Loan-Workout-Associate_R-592578-1": {
-  "company": "Wells Fargo",
-  "loc": "SIOUX FALLS, SD",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/TAGUIG-CITY-00/Associate-Fiduciary-Specialist---International_R-576278": {
   "company": "Wells Fargo",
   "loc": "TAGUIG CITY, 00",
@@ -2242,12 +2086,6 @@
  "wd-wf-/job/TAGUIG-CITY-00/Customer-Service-Associate-Licensed_R-585165": {
   "company": "Wells Fargo",
   "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative--Pampanga-Job-Fair-_R-587310": {
-  "company": "Wells Fargo",
-  "loc": "Taguig City, Philippines",
   "us": false,
   "years": null
  },
