@@ -185,12 +185,6 @@
   "us": true,
   "years": null
  },
- "agg-6211047e-7c2b-4b17-a41f-8ece45208ed1": {
-  "company": "__aggregators__",
-  "loc": "Annapolis Junction, MD; Fort Meade, MD",
-  "us": true,
-  "years": null
- },
  "agg-629fac72-4880-42e9-b648-cdfa036a00ac": {
   "company": "__aggregators__",
   "loc": "NYC",
@@ -1711,10 +1705,10 @@
   "us": false,
   "years": null
  },
- "wd-fmr-/job/Dublin-Ireland/Investment-Data-Operations-Analyst_2136754-1": {
+ "wd-fmr-/job/Merrimack-NH/Analyst--Loan-Operations_2138009-1": {
   "company": "Fidelity",
-  "loc": "Dublin, Ireland",
-  "us": false,
+  "loc": "Merrimack, NH",
+  "us": true,
   "years": null
  },
  "wd-fmr-/job/New-York-NY/Associate_2133540-1": {
@@ -1723,33 +1717,15 @@
   "us": true,
   "years": null
  },
- "wd-fmr-/job/Smithfield-RI/Analyst--TA-Operations_2139042": {
-  "company": "Fidelity",
-  "loc": "Smithfield, RI",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Smithfield-RI/Associate--Quality-Control_2138913-1": {
-  "company": "Fidelity",
-  "loc": "Smithfield, RI",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/Smithfield-RI/Associate--Quality-Control_2138914": {
-  "company": "Fidelity",
-  "loc": "Smithfield, RI",
-  "us": true,
-  "years": null
- },
- "wd-gevernova-/job/Madrid/Process---AI-Analyst_R5052909-1": {
+ "wd-gevernova-/job/Monterrey/Finance-Intern_R5062143": {
   "company": "GE Vernova",
-  "loc": "2 Locations",
+  "loc": "Monterrey",
   "us": false,
   "years": null
  },
- "wd-gevernova-/job/Remote/Accounts-Payable-Process-Analyst_R5062903-1": {
-  "company": "GE Vernova",
-  "loc": "Remote",
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
   "us": true,
   "years": null
  },
@@ -1783,59 +1759,41 @@
   "us": true,
   "years": 1
  },
- "wd-statestreet-/job/Bangalore-India/Workforce-Planning-Specialist---Senior-Associate_R-789102-1": {
+ "wd-statestreet-/job/Quincy-Massachusetts/Collateral-Management--Associate-2_R-801387": {
   "company": "State Street",
-  "loc": "Bangalore, India",
+  "loc": "Quincy, Massachusetts",
   "us": false,
   "years": null
  },
- "wd-statestreet-/job/Boston-Massachusetts/Strategic-Workforce-Planning--Vice-President_R-797608-1": {
+ "wd-statestreet-/job/Quincy-Massachusetts/Transfer-Agency---Associate-2_R-801628": {
   "company": "State Street",
-  "loc": "Boston, Massachusetts",
-  "us": true,
+  "loc": "Quincy, Massachusetts",
+  "us": false,
   "years": null
  },
- "wd-target-/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Data-Analyst---ECommerce-Product-Analytics--experimentation--ML--Math-Stats-_R0000442291": {
+ "wd-target-/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Associate-Buyer---Laundry--Air-Care--Hand-and-Dish-Soap_R0000484343": {
   "company": "Target",
   "loc": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
   "us": true,
   "years": null
  },
- "wd-target-/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Inventory-Analyst-Intern---Minneapolis--MN--Starting-Summer--2027-_R0000450965": {
+ "wd-target-/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Associate-Buyer--Women-s-Health--Pain---Eye-Care_R0000484189": {
   "company": "Target",
   "loc": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
   "us": true,
   "years": null
  },
- "wd-wf-/job/BLOOMINGTON-MN/Client-Associate_R-591828": {
-  "company": "Wells Fargo",
-  "loc": "BLOOMINGTON, MN",
-  "us": true,
-  "years": 1
- },
- "wd-wf-/job/Bengaluru-India/Associate-Operations-Processor_R-587655-1": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
+ "wd-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Associate-Planner-PIM_R0000481909": {
+  "company": "Target",
+  "loc": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
   "us": false,
   "years": null
- },
- "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-584632": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": 5
  },
  "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Representative_R-581861": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
   "years": 1
- },
- "wd-wf-/job/Bengaluru-India/Retail-Investment-Research-Analyst_R-593036": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": 2
  },
  "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Trade-Settlement_R-582937": {
   "company": "Wells Fargo",
@@ -1860,6 +1818,12 @@
   "loc": "CENTRAL SINGAPORE,",
   "us": false,
   "years": 2
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Analyst--Investment-Banking---Investment-Grade-Syndicated-Loans---Acquisition-Finance_R-593562": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": null
  },
  "wd-wf-/job/CHARLOTTE-NC/Associate--Investment-Banking---Fund-Solutions_R-594071": {
   "company": "Wells Fargo",
@@ -1903,6 +1867,12 @@
   "us": false,
   "years": null
  },
+ "wd-wf-/job/Hyderabad-India/associate-loan-servicing-representative_R-593682": {
+  "company": "Wells Fargo",
+  "loc": "Hyderabad, India",
+  "us": false,
+  "years": null
+ },
  "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
   "company": "Wells Fargo",
   "loc": "LINWOOD, NJ",
@@ -1933,6 +1903,12 @@
   "us": true,
   "years": null
  },
+ "wd-wf-/job/PHILADELPHIA-PA/Client-Associate_R-593316-1": {
+  "company": "Wells Fargo",
+  "loc": "PHILADELPHIA, PA",
+  "us": true,
+  "years": 1
+ },
  "wd-wf-/job/PITTSBURGH-PA/Client-Associate_R-592092-1": {
   "company": "Wells Fargo",
   "loc": "PITTSBURGH, PA",
@@ -1962,12 +1938,6 @@
   "loc": "TAGUIG CITY, 00",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/TAGUIG-CITY-00/Associate-Operations-Processor_R-587187-1": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/TAGUIG-CITY-00/Customer-Service-Associate-Licensed_R-569253": {
   "company": "Wells Fargo",
