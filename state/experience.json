@@ -1669,91 +1669,49 @@
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Bengaluru/PPSM-Associate_AIOC-S01671627-1": {
+ "wd-accenture-/job/Bengaluru/Business-Analyst_ATCI-5482850-S2003021-1": {
+  "company": "Accenture",
+  "loc": "Bengaluru",
+  "us": false,
+  "years": 5
+ },
+ "wd-accenture-/job/Bengaluru/Capital-Markets-Operations-Analyst_AIOC-S01679875-1": {
+  "company": "Accenture",
+  "loc": "Bengaluru",
+  "us": false,
+  "years": 3
+ },
+ "wd-accenture-/job/Bengaluru/Capital-Markets-Operations-New-Associate_AIOC-S01679594-1": {
   "company": "Accenture",
   "loc": "",
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Bengaluru/Total-Rewards-Associate_AIOC-S01636002-1": {
+ "wd-accenture-/job/Bengaluru/XMLNAME--ACN-GN-Industry-Financial-Services-Japan-Bilingual-Manager_R00307015-1": {
   "company": "Accenture",
   "loc": "",
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Chennai/Banking-Advisory-Associate_AIOC-S01636249-1": {
+ "wd-accenture-/job/Chennai/Business-Analyst_ATCI-5850390-S2074751-1": {
   "company": "Accenture",
   "loc": "",
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Mumbai/Controllership-Associate_AIOC-S01673527-1": {
+ "wd-accenture-/job/Chennai/Business-Analyst_ATCI-5850391-S2074752-1": {
   "company": "Accenture",
   "loc": "",
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674264-1": {
+ "wd-accenture-/job/Chennai/Capital-Markets-Operations-Analyst_AIOC-S01679876-1": {
   "company": "Accenture",
   "loc": "",
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674265-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674266-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674267-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674274-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674276-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674281-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674282-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Senior-Analyst_AIOC-S01674312-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Senior-Analyst_AIOC-S01674319-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Health-Operations-Associate_AIOC-S01643001-1": {
+ "wd-accenture-/job/Mumbai/Capital-Markets-Operations-Analyst_AIOC-S01679877-1": {
   "company": "Accenture",
   "loc": "",
   "us": true,
@@ -1784,18 +1742,6 @@
   "years": null
  },
  "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651018-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651019-1": {
-  "company": "Accenture",
-  "loc": "Navi Mumbai",
-  "us": false,
-  "years": 3
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651020-1": {
   "company": "Accenture",
   "loc": "",
   "us": true,
@@ -1837,12 +1783,6 @@
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651034-1": {
-  "company": "Accenture",
-  "loc": "Navi Mumbai",
-  "us": false,
-  "years": 3
- },
  "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651036-1": {
   "company": "Accenture",
   "loc": "",
@@ -1856,12 +1796,6 @@
   "years": null
  },
  "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651038-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651041-1": {
   "company": "Accenture",
   "loc": "",
   "us": true,
@@ -1891,117 +1825,117 @@
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651115-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651127-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651129-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651131-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
  "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651134-1": {
   "company": "Accenture",
   "loc": "",
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01651135-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01660945-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01660946-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/New-Delhi/IMU-Associate_R00348798": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Aurora-CO/Data-Scientist_R0248952": {
-  "company": "Booz Allen",
-  "loc": "Aurora, CO",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Chantilly-VA/Data-Scientist_R0246129-1": {
-  "company": "Booz Allen",
-  "loc": "Chantilly, VA",
-  "us": true,
-  "years": 3
- },
- "wd-bah-/job/Chantilly-VA/Data-Scientist_R0249049": {
-  "company": "Booz Allen",
-  "loc": "Chantilly, VA",
-  "us": true,
-  "years": 2
- },
- "wd-bah-/job/Fort-Meade-MD/Data-Scientist_R0248776": {
+ "wd-bah-/job/Belcamp-MD/Market-Intelligence-Analyst_R0252941": {
   "company": "Booz Allen",
   "loc": "2 Locations",
   "us": false,
   "years": null
  },
- "wd-bah-/job/Fort-Meade-MD/Data-Scientist_R0248785": {
+ "wd-bah-/job/Camp-Lejeune-NC/Logistics-Data-Analyst_R0254542": {
   "company": "Booz Allen",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-bah-/job/Honolulu-HI/Data-Scientist_R0250815": {
-  "company": "Booz Allen",
-  "loc": "Honolulu, HI",
+  "loc": "Camp Lejeune, NC",
   "us": true,
   "years": null
  },
- "wd-bah-/job/McLean-VA/Data-Scientist_R0229815-1": {
+ "wd-bah-/job/Camp-Pendleton-CA/Data-Analyst_R0253330": {
+  "company": "Booz Allen",
+  "loc": "Camp Pendleton, CA",
+  "us": true,
+  "years": null
+ },
+ "wd-bah-/job/Chantilly-VA/Intelligence-Data-Analyst_R0253449": {
+  "company": "Booz Allen",
+  "loc": "Chantilly, VA",
+  "us": true,
+  "years": null
+ },
+ "wd-bah-/job/Houston-TX/Data-Analyst--Mid_R0254761": {
+  "company": "Booz Allen",
+  "loc": "Houston, TX",
+  "us": true,
+  "years": null
+ },
+ "wd-bah-/job/McLean-VA/Data-Analyst_R0253762-1": {
   "company": "Booz Allen",
   "loc": "McLean, VA",
   "us": true,
-  "years": 3
+  "years": null
  },
- "wd-bah-/job/McLean-VA/Data-Scientist_R0229817": {
+ "wd-bah-/job/McLean-VA/Program-Performance-and-Quality-Analyst_R0253969": {
   "company": "Booz Allen",
   "loc": "McLean, VA",
   "us": true,
   "years": null
  },
- "wd-bah-/job/Stuttgart-Baden-Wurttemberg/Data-Scientist_R0249763": {
+ "wd-bah-/job/Norfolk-VA/Aviation-Analyst_R0252805": {
   "company": "Booz Allen",
-  "loc": "Stuttgart, Baden-Wurttemberg",
-  "us": false,
+  "loc": "Norfolk, VA",
+  "us": true,
   "years": null
  },
- "wd-bah-/job/Washington-DC/Data-Scientist_R0251608": {
+ "wd-bah-/job/Warner-Robins-GA/Financial-and-Operational-Data-Analyst_R0253998": {
+  "company": "Booz Allen",
+  "loc": "Warner Robins, GA",
+  "us": true,
+  "years": null
+ },
+ "wd-bah-/job/Washington-DC/Financial-Analyst_R0254022-1": {
   "company": "Booz Allen",
   "loc": "Washington, DC",
+  "us": true,
+  "years": null
+ },
+ "wd-bah-/job/Washington-DC/Industrial-Base-Data-Analyst_R0254298": {
+  "company": "Booz Allen",
+  "loc": "Washington, DC",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/Miami/Private-Equity-Investor-Product-Strategy--Associate_39970": {
+  "company": "Blackstone",
+  "loc": "Miami",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-Jersey/Blackstone-Credit---Insurance-BXCI----Expense-Team---Associate_46125": {
+  "company": "Blackstone",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Blackstone-Credit---Insurance---CIO---Sustainability--Associate_45235-2": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Blackstone-Credit---Insurance---Chief-Investment-Office--Portfolio-Management--Associate_47010": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Blackstone-Credit---Insurance--ABF-Associate_46533-1": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/New-York/Blackstone-Infrastructure-Partners---Institutional-Client-Solutions--ICS----Product-Specialist---Analyst_47011-1": {
+  "company": "Blackstone",
+  "loc": "New York",
+  "us": true,
+  "years": null
+ },
+ "wd-blackstone-/job/San-Francisco/Blackstone-Private-Wealth---Internal-Sales--Associate--San-Francisco-_38854": {
+  "company": "Blackstone",
+  "loc": "San Francisco",
   "us": true,
   "years": null
  },
@@ -2017,10 +1951,58 @@
   "us": false,
   "years": null
  },
+ "wd-fmr-/job/Dublin-Ireland/Investment-Data-Operations-Analyst_2136754-1": {
+  "company": "Fidelity",
+  "loc": "Dublin, Ireland",
+  "us": false,
+  "years": null
+ },
  "wd-fmr-/job/New-York-NY/Associate_2133540-1": {
   "company": "Fidelity",
   "loc": "New York, NY",
   "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Smithfield-RI/Analyst--TA-Operations_2139042": {
+  "company": "Fidelity",
+  "loc": "Smithfield, RI",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Smithfield-RI/Associate--Quality-Control_2138913-1": {
+  "company": "Fidelity",
+  "loc": "Smithfield, RI",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Smithfield-RI/Associate--Quality-Control_2138914": {
+  "company": "Fidelity",
+  "loc": "Smithfield, RI",
+  "us": true,
+  "years": null
+ },
+ "wd-mastercard-/job/Bogota-Colombia/Analyst--Billing-Operations_R-293007": {
+  "company": "Mastercard",
+  "loc": "Bogota, Colombia",
+  "us": false,
+  "years": null
+ },
+ "wd-mastercard-/job/Dubai-United-Arab-Emirates/Global-Markets-Summer-Internship-2027---Product-Management-intern---Sales-Analyst-Intern---Dubai--UAE--UAE-Nationals-Preferred-_R-287598-2": {
+  "company": "Mastercard",
+  "loc": "Dubai, United Arab Emirates",
+  "us": false,
+  "years": null
+ },
+ "wd-mastercard-/job/Mexico-City-Mexico/Associate-Analyst--Corporate-Treasury_R-282183": {
+  "company": "Mastercard",
+  "loc": "Mexico City, Mexico",
+  "us": false,
+  "years": null
+ },
+ "wd-mastercard-/job/Riyadh-Saudi-Arabia/Product-Management-Intern--Summer-2027---Saudi-Arabia_R-287595-1": {
+  "company": "Mastercard",
+  "loc": "Riyadh, Saudi Arabia",
+  "us": false,
   "years": null
  },
  "wd-pru-/job/Letterkenny-Ireland/Billing-Case-Associate---PGIM-Ireland_R-125635-1": {
@@ -2035,9 +2017,45 @@
   "us": true,
   "years": null
  },
+ "wd-statestreet-/job/Bangalore-India/Investments-Support-Analyst---SME-IC_R-802549": {
+  "company": "State Street",
+  "loc": "Bangalore, India",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Boston-Massachusetts/Alpha-Product-Business-Analyst_R-800489": {
+  "company": "State Street",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Dublin-2-Ireland/Systems-Analyst--SaaS-Operations-Onboarding_R-800812": {
+  "company": "State Street",
+  "loc": "Dublin 2, Ireland",
+  "us": false,
+  "years": null
+ },
  "wd-statestreet-/job/Hyderabad-India/Primary-Systems-Analyst--Officer_R-801499": {
   "company": "State Street",
   "loc": "Hyderabad, India",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Quincy-Massachusetts/Alpha-Data-Services-Business-Analyst_R-801164": {
+  "company": "State Street",
+  "loc": "Quincy, Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Quincy-Massachusetts/Payment-Anomaly-Detection-Business-Analyst---Officer_R-799516-1": {
+  "company": "State Street",
+  "loc": "Quincy, Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Sydney-Australia/Transfer-Agency-Business-Analyst--Officer_R-802187": {
+  "company": "State Street",
+  "loc": "Sydney, Australia",
   "us": false,
   "years": null
  },
@@ -2142,12 +2160,6 @@
   "loc": "Hong Kong, Hong Kong",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/IRVING-TX/Trade-Services-Associate_R-592257": {
-  "company": "Wells Fargo",
-  "loc": "IRVING, TX",
-  "us": true,
-  "years": null
  },
  "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
   "company": "Wells Fargo",
