@@ -521,12 +521,6 @@
   "us": true,
   "years": 3
  },
- "ef-netflix.com-790320272906": {
-  "company": "Netflix",
-  "loc": "Sao Paulo,Brazil",
-  "us": false,
-  "years": 4
- },
  "gh-aqr-7558085": {
   "us": true,
   "years": 1
@@ -1095,12 +1089,6 @@
   "us": false,
   "years": 5
  },
- "gh-schonfeld-8203953": {
-  "company": "Schonfeld",
-  "loc": "London, England, United Kingdom",
-  "us": false,
-  "years": null
- },
  "gh-schonfeld-8226258": {
   "us": true,
   "years": 3
@@ -1152,6 +1140,30 @@
   "loc": "Greenwich, Connecticut, United States",
   "us": true,
   "years": null
+ },
+ "gh-schonfeld-8511389": {
+  "company": "Schonfeld",
+  "loc": "London, England, United Kingdom",
+  "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8511403": {
+  "company": "Schonfeld",
+  "loc": "New York, New York, United States",
+  "us": true,
+  "years": null
+ },
+ "gh-schonfeld-8511405": {
+  "company": "Schonfeld",
+  "loc": "London, England, United Kingdom",
+  "us": false,
+  "years": 2
+ },
+ "gh-schonfeld-8511406": {
+  "company": "Schonfeld",
+  "loc": "New York, New York, United States",
+  "us": true,
+  "years": 2
  },
  "gh-stripe-5416444": {
   "us": false,
@@ -1669,85 +1681,7 @@
   "us": true,
   "years": null
  },
- "wd-bah-/job/Belcamp-MD/Market-Intelligence-Analyst_R0252941": {
-  "company": "Booz Allen",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-bah-/job/Camp-Lejeune-NC/Logistics-Data-Analyst_R0254542": {
-  "company": "Booz Allen",
-  "loc": "Camp Lejeune, NC",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Camp-Pendleton-CA/Data-Analyst_R0253330": {
-  "company": "Booz Allen",
-  "loc": "Camp Pendleton, CA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Chantilly-VA/Intelligence-Data-Analyst_R0253449": {
-  "company": "Booz Allen",
-  "loc": "Chantilly, VA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Houston-TX/Data-Analyst--Mid_R0254761": {
-  "company": "Booz Allen",
-  "loc": "Houston, TX",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/McLean-VA/Data-Analyst_R0253762-1": {
-  "company": "Booz Allen",
-  "loc": "McLean, VA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/McLean-VA/Program-Performance-and-Quality-Analyst_R0253969": {
-  "company": "Booz Allen",
-  "loc": "McLean, VA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Norfolk-VA/Aviation-Analyst_R0252805": {
-  "company": "Booz Allen",
-  "loc": "Norfolk, VA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Warner-Robins-GA/Financial-and-Operational-Data-Analyst_R0253998": {
-  "company": "Booz Allen",
-  "loc": "Warner Robins, GA",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Washington-DC/Financial-Analyst_R0254022-1": {
-  "company": "Booz Allen",
-  "loc": "Washington, DC",
-  "us": true,
-  "years": null
- },
- "wd-bah-/job/Washington-DC/Industrial-Base-Data-Analyst_R0254298": {
-  "company": "Booz Allen",
-  "loc": "Washington, DC",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/Miami/Private-Equity-Investor-Product-Strategy--Associate_39970": {
-  "company": "Blackstone",
-  "loc": "Miami",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-Jersey/Blackstone-Credit---Insurance-BXCI----Expense-Team---Associate_46125": {
-  "company": "Blackstone",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-blackstone-/job/New-York/Blackstone-Credit---Insurance---CIO---Sustainability--Associate_45235-2": {
+ "wd-blackstone-/job/New-York/BXMA---Multi-Strategy-Investing---Structured-Capital_47015": {
   "company": "Blackstone",
   "loc": "New York",
   "us": true,
@@ -1771,21 +1705,9 @@
   "us": true,
   "years": null
  },
- "wd-blackstone-/job/San-Francisco/Blackstone-Private-Wealth---Internal-Sales--Associate--San-Francisco-_38854": {
-  "company": "Blackstone",
-  "loc": "San Francisco",
-  "us": true,
-  "years": null
- },
  "wd-blackstone-/job/Tokyo/Blackstone-Credit---Insurance--BXCI----Analyst_46895": {
   "company": "Blackstone",
   "loc": "Tokyo",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Paris--France/Markets---Sales-and-Trading--Full-Time-Analyst--Paris---France--2027_26991740": {
-  "company": "Citi",
-  "loc": "Paris  France",
   "us": false,
   "years": null
  },
@@ -1819,27 +1741,21 @@
   "us": true,
   "years": null
  },
- "wd-mastercard-/job/Bogota-Colombia/Analyst--Billing-Operations_R-293007": {
-  "company": "Mastercard",
-  "loc": "Bogota, Colombia",
+ "wd-gevernova-/job/Madrid/Process---AI-Analyst_R5052909-1": {
+  "company": "GE Vernova",
+  "loc": "2 Locations",
   "us": false,
   "years": null
  },
- "wd-mastercard-/job/Dubai-United-Arab-Emirates/Global-Markets-Summer-Internship-2027---Product-Management-intern---Sales-Analyst-Intern---Dubai--UAE--UAE-Nationals-Preferred-_R-287598-2": {
-  "company": "Mastercard",
-  "loc": "Dubai, United Arab Emirates",
-  "us": false,
+ "wd-gevernova-/job/Remote/Accounts-Payable-Process-Analyst_R5062903-1": {
+  "company": "GE Vernova",
+  "loc": "Remote",
+  "us": true,
   "years": null
  },
- "wd-mastercard-/job/Mexico-City-Mexico/Associate-Analyst--Corporate-Treasury_R-282183": {
-  "company": "Mastercard",
-  "loc": "Mexico City, Mexico",
-  "us": false,
-  "years": null
- },
- "wd-mastercard-/job/Riyadh-Saudi-Arabia/Product-Management-Intern--Summer-2027---Saudi-Arabia_R-287595-1": {
-  "company": "Mastercard",
-  "loc": "Riyadh, Saudi Arabia",
+ "wd-pru-/job/Frankfurt-Germany/Investment-Analyst---PGIM--m-f-d-_R-125687-2": {
+  "company": "PGIM",
+  "loc": "Frankfurt, Germany",
   "us": false,
   "years": null
  },
@@ -1849,52 +1765,34 @@
   "us": false,
   "years": null
  },
- "wd-pru-/job/New-York-2-Manhattan-West/PGIM-Real-Estate-Investment-Associate_R-125658-3": {
+ "wd-pru-/job/Letterkenny-Ireland/Trainer---Quality-Analyst---Billing---PGIM-Ireland_R-125634": {
   "company": "PGIM",
-  "loc": "New York 2 Manhattan West",
-  "us": true,
+  "loc": "Letterkenny, Ireland",
+  "us": false,
   "years": null
  },
- "wd-statestreet-/job/Bangalore-India/Investments-Support-Analyst---SME-IC_R-802549": {
+ "wd-pru-/job/New-York-NY-USA/PGIM-Real-Estate-Investment-Associate_R-125658-3": {
+  "company": "PGIM",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-pru-/job/Newark-NJ-USA/PGIM---Investment-Analyst-Program--Portfolio-Analysis-Group_R-125688-2": {
+  "company": "PGIM",
+  "loc": "Newark, NJ, USA",
+  "us": true,
+  "years": 1
+ },
+ "wd-statestreet-/job/Bangalore-India/Workforce-Planning-Specialist---Senior-Associate_R-789102-1": {
   "company": "State Street",
   "loc": "Bangalore, India",
   "us": false,
   "years": null
  },
- "wd-statestreet-/job/Boston-Massachusetts/Alpha-Product-Business-Analyst_R-800489": {
+ "wd-statestreet-/job/Boston-Massachusetts/Strategic-Workforce-Planning--Vice-President_R-797608-1": {
   "company": "State Street",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Dublin-2-Ireland/Systems-Analyst--SaaS-Operations-Onboarding_R-800812": {
-  "company": "State Street",
-  "loc": "Dublin 2, Ireland",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Hyderabad-India/Primary-Systems-Analyst--Officer_R-801499": {
-  "company": "State Street",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Quincy-Massachusetts/Alpha-Data-Services-Business-Analyst_R-801164": {
-  "company": "State Street",
-  "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Quincy-Massachusetts/Payment-Anomaly-Detection-Business-Analyst---Officer_R-799516-1": {
-  "company": "State Street",
-  "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Sydney-Australia/Transfer-Agency-Business-Analyst--Officer_R-802187": {
-  "company": "State Street",
-  "loc": "Sydney, Australia",
-  "us": false,
+  "loc": "Boston, Massachusetts",
+  "us": true,
   "years": null
  },
  "wd-target-/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Data-Analyst---ECommerce-Product-Analytics--experimentation--ML--Math-Stats-_R0000442291": {
@@ -1921,23 +1819,17 @@
   "us": false,
   "years": null
  },
- "wd-wf-/job/Bengaluru-India/Associate-Operations-Processor_R-588306-1": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-584632": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
   "years": 5
  },
- "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Specialist_R-591939": {
+ "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Representative_R-581861": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
-  "years": 2
+  "years": 1
  },
  "wd-wf-/job/Bengaluru-India/Retail-Investment-Research-Analyst_R-593036": {
   "company": "Wells Fargo",
@@ -1999,7 +1891,7 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-593788": {
+ "wd-wf-/job/Hyderabad-India/Associate-Loan-servicing-representative_R-593034": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
