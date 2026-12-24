@@ -83,12 +83,6 @@
   "us": true,
   "years": null
  },
- "agg-2dcc58d5-e980-425f-8373-76d26b5546c2": {
-  "company": "__aggregators__",
-  "loc": "Bellevue, WA",
-  "us": true,
-  "years": null
- },
  "agg-3197c0fa-efa1-4efc-9c3a-37fd84829e4a": {
   "company": "__aggregators__",
   "loc": "Dallas, TX",
@@ -412,12 +406,6 @@
   "loc": "US, CA, San Francisco",
   "us": true,
   "years": 1
- },
- "amz-10598770": {
-  "company": "Amazon",
-  "loc": "US, WA, Redmond",
-  "us": true,
-  "years": 2
  },
  "amz-10606720": {
   "company": "Amazon",
@@ -1669,6 +1657,24 @@
   "us": true,
   "years": null
  },
+ "wd-accenture-/job/Chennai/Health-Operations-Associate_AIOC-S01645417-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
+ "wd-accenture-/job/Chennai/Health-Operations-Associate_AIOC-S01648159-1": {
+  "company": "Accenture",
+  "loc": "Chennai",
+  "us": false,
+  "years": 1
+ },
+ "wd-accenture-/job/Navi-Mumbai/Health-Operations-Associate_AIOC-S01642996-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
  "wd-blackstone-/job/New-York/BXMA---Multi-Strategy-Investing---Structured-Capital_47015": {
   "company": "Blackstone",
   "loc": "New York",
@@ -1914,12 +1920,6 @@
   "loc": "PEACHTREE CITY, GA",
   "us": true,
   "years": null
- },
- "wd-wf-/job/PHILADELPHIA-PA/Client-Associate_R-593316-1": {
-  "company": "Wells Fargo",
-  "loc": "PHILADELPHIA, PA",
-  "us": true,
-  "years": 1
  },
  "wd-wf-/job/PITTSBURGH-PA/Client-Associate_R-592092-1": {
   "company": "Wells Fargo",
