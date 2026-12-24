@@ -835,6 +835,12 @@
   "us": true,
   "years": 3
  },
+ "gh-mangroup-5083935101": {
+  "company": "Man Group",
+  "loc": "China",
+  "us": false,
+  "years": 3
+ },
  "gh-mangroup-5085926101": {
   "company": "Man Group",
   "loc": "Boston",
@@ -1723,16 +1729,10 @@
   "us": true,
   "years": null
  },
- "wd-gevernova-/job/Monterrey/Finance-Intern_R5062143": {
+ "wd-gevernova-/job/Bengaluru/Data-Analyst_R5053110-2": {
   "company": "GE Vernova",
-  "loc": "Monterrey",
+  "loc": "Bengaluru",
   "us": false,
-  "years": null
- },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968": {
-  "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
-  "us": true,
   "years": null
  },
  "wd-ngc-/job/United-States-Illinois-Rolling-Meadows/Program-Planning-and-Scheduling-Analyst---Level-5_R10265166": {
@@ -1800,6 +1800,12 @@
   "loc": "Quincy, Massachusetts",
   "us": false,
   "years": null
+ },
+ "wd-wf-/job/ATLANTA-GA/Registered-Client-Associate_R-594120": {
+  "company": "Wells Fargo",
+  "loc": "ATLANTA, GA",
+  "us": true,
+  "years": 1
  },
  "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Representative_R-581861": {
   "company": "Wells Fargo",
