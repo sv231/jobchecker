@@ -871,6 +871,18 @@
   "us": true,
   "years": 1
  },
+ "gh-point72-8005710002": {
+  "company": "Point72",
+  "loc": "Singapore",
+  "us": false,
+  "years": 3
+ },
+ "gh-point72-8033188002": {
+  "company": "Point72",
+  "loc": "Hong Kong",
+  "us": false,
+  "years": 3
+ },
  "gh-point72-8056172002": {
   "us": false,
   "years": 5
@@ -1711,9 +1723,15 @@
   "us": false,
   "years": null
  },
- "wd-citi-/job/248-UDYOG-VIHAR-PHASE-4--GURUGRAM/Data-Science--C11--Gurgaon_25883813-7": {
+ "wd-citi-/job/Geneva--Switzerland/Client-Associate_261018395-1": {
   "company": "Citi",
-  "loc": "248, UDYOG VIHAR, PHASE 4  GURUGRAM",
+  "loc": "Geneva  Switzerland",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/London--United-Kingdom/MT-F-In-Business-Market-Risk-Analyst_261015869": {
+  "company": "Citi",
+  "loc": "London  United Kingdom",
   "us": false,
   "years": null
  },
@@ -1729,43 +1747,7 @@
   "us": true,
   "years": null
  },
- "wd-gevernova-/job/Bengaluru/Data-Analyst_R5053110-2": {
-  "company": "GE Vernova",
-  "loc": "Bengaluru",
-  "us": false,
-  "years": null
- },
- "wd-ngc-/job/United-States-Illinois-Rolling-Meadows/Program-Planning-and-Scheduling-Analyst---Level-5_R10265166": {
-  "company": "Northrop Grumman",
-  "loc": "United States-Illinois-Rolling Meadows",
-  "us": true,
-  "years": null
- },
- "wd-ngc-/job/United-States-Utah-Corinne/Program-Cost-Schedule-Control-Finance-Analyst---Level-2-or-3_R10265236": {
-  "company": "Northrop Grumman",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-ngc-/job/United-States-Utah-Roy/Sentinel----Certifications-Analyst---Software-Systems-Integrator--T3-4----20551_R10265213": {
-  "company": "Northrop Grumman",
-  "loc": "United States-Utah-Roy",
-  "us": true,
-  "years": null
- },
  "wd-ngc-/job/United-States-Utah-Roy/Sentinel---Certifications-Analyst---Cyber-Systems-Integrator--T3-4---20552_R10265214": {
-  "company": "Northrop Grumman",
-  "loc": "United States-Utah-Roy",
-  "us": true,
-  "years": null
- },
- "wd-ngc-/job/United-States-Utah-Roy/Sentinel---Program-Planning-and-Scheduling-Analyst--2-or-3--14636-1_R10242173": {
-  "company": "Northrop Grumman",
-  "loc": "United States-Utah-Roy",
-  "us": true,
-  "years": null
- },
- "wd-ngc-/job/United-States-Utah-Roy/Sentinel---Program-Planning-and-Scheduling-Analyst--2-or-3--20705_R10260506": {
   "company": "Northrop Grumman",
   "loc": "United States-Utah-Roy",
   "us": true,
@@ -1789,18 +1771,6 @@
   "us": true,
   "years": 1
  },
- "wd-statestreet-/job/Quincy-Massachusetts/Collateral-Management--Associate-2_R-801387": {
-  "company": "State Street",
-  "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Quincy-Massachusetts/Transfer-Agency---Associate-2_R-801628": {
-  "company": "State Street",
-  "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/ATLANTA-GA/Registered-Client-Associate_R-594120": {
   "company": "Wells Fargo",
   "loc": "ATLANTA, GA",
@@ -1814,12 +1784,6 @@
   "years": 1
  },
  "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Trade-Settlement_R-582937": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-590285": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
@@ -1873,12 +1837,6 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Hyderabad-India/Associate-Loan-servicing-representative_R-593034": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/Hyderabad-India/Sourcing-Associate_R-587757": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
@@ -1908,12 +1866,6 @@
   "loc": "NEW YORK, NY",
   "us": true,
   "years": 2
- },
- "wd-wf-/job/NEW-YORK-NY/Securities-Trading-Program-Analyst---Cash-Equities-Trading_R-593799": {
-  "company": "Wells Fargo",
-  "loc": "NEW YORK, NY",
-  "us": true,
-  "years": null
  },
  "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
   "company": "Wells Fargo",
