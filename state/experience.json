@@ -371,12 +371,6 @@
   "us": true,
   "years": null
  },
- "agg-fc37e578-b9e2-475c-8b6a-2fcf313f6d7c": {
-  "company": "__aggregators__",
-  "loc": "NYC",
-  "us": true,
-  "years": null
- },
  "amz-10494815": {
   "company": "Amazon",
   "loc": "US, WA, Bellevue",
@@ -1705,6 +1699,12 @@
   "us": false,
   "years": null
  },
+ "wd-citi-/job/248-UDYOG-VIHAR-PHASE-4--GURUGRAM/Data-Science--C11--Gurgaon_25883813-7": {
+  "company": "Citi",
+  "loc": "248, UDYOG VIHAR, PHASE 4  GURUGRAM",
+  "us": false,
+  "years": null
+ },
  "wd-fmr-/job/Merrimack-NH/Analyst--Loan-Operations_2138009-1": {
   "company": "Fidelity",
   "loc": "Merrimack, NH",
@@ -1729,27 +1729,51 @@
   "us": true,
   "years": null
  },
+ "wd-ngc-/job/United-States-Illinois-Rolling-Meadows/Program-Planning-and-Scheduling-Analyst---Level-5_R10265166": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Illinois-Rolling Meadows",
+  "us": true,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-Utah-Corinne/Program-Cost-Schedule-Control-Finance-Analyst---Level-2-or-3_R10265236": {
+  "company": "Northrop Grumman",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-Utah-Roy/Sentinel----Certifications-Analyst---Software-Systems-Integrator--T3-4----20551_R10265213": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Utah-Roy",
+  "us": true,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-Utah-Roy/Sentinel---Certifications-Analyst---Cyber-Systems-Integrator--T3-4---20552_R10265214": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Utah-Roy",
+  "us": true,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-Utah-Roy/Sentinel---Program-Planning-and-Scheduling-Analyst--2-or-3--14636-1_R10242173": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Utah-Roy",
+  "us": true,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-Utah-Roy/Sentinel---Program-Planning-and-Scheduling-Analyst--2-or-3--20705_R10260506": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Utah-Roy",
+  "us": true,
+  "years": null
+ },
  "wd-pru-/job/Frankfurt-Germany/Investment-Analyst---PGIM--m-f-d-_R-125687-2": {
   "company": "PGIM",
   "loc": "Frankfurt, Germany",
   "us": false,
   "years": null
  },
- "wd-pru-/job/Letterkenny-Ireland/Billing-Case-Associate---PGIM-Ireland_R-125635-1": {
-  "company": "PGIM",
-  "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
- },
  "wd-pru-/job/Letterkenny-Ireland/Trainer---Quality-Analyst---Billing---PGIM-Ireland_R-125634": {
   "company": "PGIM",
   "loc": "Letterkenny, Ireland",
-  "us": false,
-  "years": null
- },
- "wd-pru-/job/New-York-NY-USA/PGIM-Real-Estate-Investment-Associate_R-125658-3": {
-  "company": "PGIM",
-  "loc": "2 Locations",
   "us": false,
   "years": null
  },
@@ -1768,24 +1792,6 @@
  "wd-statestreet-/job/Quincy-Massachusetts/Transfer-Agency---Associate-2_R-801628": {
   "company": "State Street",
   "loc": "Quincy, Massachusetts",
-  "us": false,
-  "years": null
- },
- "wd-target-/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Associate-Buyer---Laundry--Air-Care--Hand-and-Dish-Soap_R0000484343": {
-  "company": "Target",
-  "loc": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
-  "us": true,
-  "years": null
- },
- "wd-target-/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Associate-Buyer--Women-s-Health--Pain---Eye-Care_R0000484189": {
-  "company": "Target",
-  "loc": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
-  "us": true,
-  "years": null
- },
- "wd-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Associate-Planner-PIM_R0000481909": {
-  "company": "Target",
-  "loc": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
   "us": false,
   "years": null
  },
@@ -1890,6 +1896,12 @@
   "loc": "NEW YORK, NY",
   "us": true,
   "years": 2
+ },
+ "wd-wf-/job/NEW-YORK-NY/Securities-Trading-Program-Analyst---Cash-Equities-Trading_R-593799": {
+  "company": "Wells Fargo",
+  "loc": "NEW YORK, NY",
+  "us": true,
+  "years": null
  },
  "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
   "company": "Wells Fargo",
