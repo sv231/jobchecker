@@ -47,6 +47,12 @@
   "us": true,
   "years": null
  },
+ "agg-1b52a9ce-ac6b-4155-84d0-a68c56231cea": {
+  "company": "__aggregators__",
+  "loc": "Gardena, CA",
+  "us": true,
+  "years": null
+ },
  "agg-1e522b83-c1fe-4341-840b-cfe5d4b04790": {
   "company": "__aggregators__",
   "loc": "Honolulu, HI; Annapolis Junction, MD; Colorado Springs, CO; McLean, VA; Rome, NY; Panama City, FL; Charleston, SC; Atlanta, GA; Huntsville, AL; San Diego, CA; El Segundo, CA",
@@ -207,6 +213,12 @@
   "company": "__aggregators__",
   "loc": "NYC",
   "us": true,
+  "years": null
+ },
+ "agg-7d6e9110-7cf6-4f30-816b-44dfca432e34": {
+  "company": "__aggregators__",
+  "loc": "Toronto, ON, Canada",
+  "us": false,
   "years": null
  },
  "agg-7d874436-67c5-40ed-8216-4b14737913b9": {
@@ -1663,23 +1675,11 @@
   "us": true,
   "years": null
  },
- "wd-citi-/job/Budapest--Hungary/Financial-Reporting-Analyst_25885645": {
+ "wd-citi-/job/Chiyoda-ku-Tokyo-Japan/Associate--Equity-Trader--Markets_26999968-1": {
   "company": "Citi",
-  "loc": "Budapest  Hungary",
+  "loc": "Chiyoda-ku Tokyo Japan",
   "us": false,
-  "years": null
- },
- "wd-citi-/job/Budapest--Hungary/Product-Control-Analyst_25853546": {
-  "company": "Citi",
-  "loc": "Budapest  Hungary",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Budapest--Hungary/Valuation-Control-Analyst_25924976": {
-  "company": "Citi",
-  "loc": "Budapest  Hungary",
-  "us": false,
-  "years": null
+  "years": 5
  },
  "wd-citi-/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-IT-Project-Intmd-Analyst---C11---CIUDAD-DE-MEXICO_261016312-1": {
   "company": "Citi",
@@ -1687,88 +1687,52 @@
   "us": false,
   "years": 2
  },
- "wd-citi-/job/Kowloon--Hong-Kong/Officer--Credit-Analyst_25868186": {
+ "wd-citi-/job/London--United-Kingdom/High-Yield-Credit-Sector-Specialist_261016713-1": {
   "company": "Citi",
-  "loc": "Kowloon  Hong Kong",
+  "loc": "London  United Kingdom",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Kowloon--Hong-Kong/Officer--Credit-Analyst_25874093": {
+ "wd-citi-/job/London--United-Kingdom/Private-Markets-Sales-Analyst_261017697-1": {
   "company": "Citi",
-  "loc": "Kowloon  Hong Kong",
+  "loc": "London  United Kingdom",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Mumbai-Maharashtra-India/KYC-Modernization-Analyst_25895421": {
+ "wd-citi-/job/London--United-Kingdom/Systematic-Credit-Trader_26998633": {
   "company": "Citi",
-  "loc": "Mumbai Maharashtra India",
+  "loc": "London  United Kingdom",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Mumbai-Maharashtra-India/KYC-Operations-Analyst-1---Mumbai_25883645-1": {
+ "wd-citi-/job/London--United-Kingdom/XVA-Trader--Cross-Asset_261017058-1": {
   "company": "Citi",
-  "loc": "Mumbai Maharashtra India",
+  "loc": "London  United Kingdom",
   "us": false,
   "years": null
  },
- "wd-citi-/job/Singapore--Singapore/Digital-Service-Analyst_25900884": {
+ "wd-citi-/job/New-York-New-York-United-States/FX-Options-Correlation-Trader_261000259-1": {
   "company": "Citi",
-  "loc": "Singapore  Singapore",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Singapore--Singapore/Digital-Service-Analyst_25900885": {
-  "company": "Citi",
-  "loc": "Singapore  Singapore",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Singapore--Singapore/Markets---Quantitative-Analyst_25837086": {
-  "company": "Citi",
-  "loc": "Singapore  Singapore",
-  "us": false,
-  "years": 6
- },
- "wd-citi-/job/Taipei-Taipei-City-Taiwan/Finance-Reporting-Analyst_25860573": {
-  "company": "Citi",
-  "loc": "Taipei Taipei City Taiwan",
-  "us": false,
-  "years": 2
- },
- "wd-citi-/job/Warsaw--Poland/Transaction-Capture-Analyst_25850631": {
-  "company": "Citi",
-  "loc": "Warsaw  Poland",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Warsaw--Poland/Transaction-Capture-Analyst_25860646": {
-  "company": "Citi",
-  "loc": "Warsaw  Poland",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Warsaw--Poland/Transaction-Capture-Senior-Analyst_25859684-1": {
-  "company": "Citi",
-  "loc": "Warsaw  Poland",
-  "us": false,
-  "years": null
- },
- "wd-fmr-/job/100-New-Millennium-Way-Bldg-2-Durham-NC/Active-Trader-Services---Durham--NC_2139295": {
-  "company": "Fidelity",
-  "loc": "100 New Millennium Way, Bldg 2, Durham NC",
+  "loc": "New York New York United States",
   "us": true,
   "years": null
  },
- "wd-fmr-/job/200-Seaport-Blvd-Boston-MA/Sustainability-Analyst_2139187": {
-  "company": "Fidelity",
-  "loc": "200 Seaport Blvd, Boston MA",
+ "wd-citi-/job/New-York-New-York-United-States/IFT-NAM-Trading-Desk-Head--Equities_261007177": {
+  "company": "Citi",
+  "loc": "New York New York United States",
   "us": true,
   "years": null
  },
- "wd-fmr-/job/200-Seaport-Blvd-Boston-MA/Trader---PSG_2138038-1": {
-  "company": "Fidelity",
-  "loc": "200 Seaport Blvd, Boston MA",
-  "us": true,
+ "wd-citi-/job/Paris--France/XVA-Trader--Cross-Asset_261017063-1": {
+  "company": "Citi",
+  "loc": "Paris  France",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Shanghai-Shanghai-China/Market-Analyst---Equity-Trading_261010406": {
+  "company": "Citi",
+  "loc": "Shanghai Shanghai China",
+  "us": false,
   "years": null
  },
  "wd-fmr-/job/Columbus-OH/Trading-Specialist--Greater-Columbus--OH-Area--REMOTE-_2134677": {

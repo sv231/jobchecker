@@ -2,7 +2,7 @@ Company | System | Board | Jobs read last time
 2K | greenhouse | 2k | 68
 AMD | not found | - | -
 AQR | greenhouse | aqr | 42
-Accenture | workday | accenture.wd103.myworkdayjobs.com|accenture|AccentureCareers | 40
+Accenture | workday | accenture.wd103.myworkdayjobs.com|accenture|AccentureCareers | -
 Activision | not found | - | -
 Amazon | amazon | us | 339
 Apple | not found | - | -
@@ -12,7 +12,7 @@ Brex | greenhouse | brex | 283
 Bridgewater | not found | - | -
 Carnival | not found | - | -
 Citadel | not found | - | -
-Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | -
+Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | 59
 Coinbase | greenhouse | coinbase | 214
 D. E. Shaw | not found | - | -
 Deloitte | not found | - | -
@@ -20,12 +20,12 @@ Discord | greenhouse | discord | 27
 EY-Parthenon | not found | - | -
 FT Partners | not found | - | -
 FanDuel | greenhouse | fanduel | 102
-Fidelity | workday | fmr.wd1.myworkdayjobs.com|fmr|FidelityCareers | -
+Fidelity | workday | fmr.wd1.myworkdayjobs.com|fmr|FidelityCareers | 20
 Figma | greenhouse | figma | 152
-GE Vernova | workday | gevernova.wd5.myworkdayjobs.com|gevernova|Vernova_ExternalSite | 20
+GE Vernova | workday | gevernova.wd5.myworkdayjobs.com|gevernova|Vernova_ExternalSite | 44
 Goldman Sachs | not found | - | -
 Google | not found | - | -
-Home Depot | workday | homedepot.wd5.myworkdayjobs.com|homedepot|CareerDepot | -
+Home Depot | workday | homedepot.wd5.myworkdayjobs.com|homedepot|CareerDepot | 40
 Hudson River Trading | greenhouse | wehrtyou | 80
 Interactive Brokers | not found | - | -
 Intuit | not found | - | -
@@ -33,11 +33,11 @@ JPMorgan | not found | - | -
 Liberty Mutual | not found | - | -
 Lowe's | not found | - | -
 Man Group | greenhouse | mangroup | 55
-Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers | -
+Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers | 2
 Meta | not found | - | -
 Microsoft | not found | - | -
-Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | 0
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 180
+Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | -
 Nintendo of America | greenhouse | nintendo | 59
 Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | -
 PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
@@ -49,16 +49,16 @@ Rippling | not found | - | -
 Schonfeld | greenhouse | schonfeld | 60
 Southwest | not found | - | -
 Starbucks | not found | - | -
-State Street | workday | statestreet.wd1.myworkdayjobs.com|statestreet|Global | 20
+State Street | workday | statestreet.wd1.myworkdayjobs.com|statestreet|Global | -
 Stripe | greenhouse | stripe | 721
 Susquehanna | not found | - | -
-T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | -
-Target | workday | target.wd5.myworkdayjobs.com|target|targetcareers | -
+T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | 58
+Target | workday | target.wd5.myworkdayjobs.com|target|targetcareers | 20
 Two Sigma | not found | - | -
 Uber | not found | - | -
 United Airlines | not found | - | -
 UnitedHealth Group | not found | - | -
 Virtu | greenhouse | virtu | 41
 Visa | not found | - | -
-Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 151
+Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 150
 Wolverine | not found | - | -
