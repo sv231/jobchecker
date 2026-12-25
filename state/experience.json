@@ -449,12 +449,6 @@
   "us": true,
   "years": 1
  },
- "amz-10626316": {
-  "company": "Amazon",
-  "loc": "US, TX, Austin",
-  "us": true,
-  "years": null
- },
  "amz-10627216": {
   "company": "Amazon",
   "loc": "US, WA, Seattle",
@@ -1675,75 +1669,39 @@
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Chennai/Health-Operations-Associate_AIOC-S01645417-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-accenture-/job/Chennai/Health-Operations-Associate_AIOC-S01648159-1": {
-  "company": "Accenture",
-  "loc": "Chennai",
-  "us": false,
-  "years": 1
- },
- "wd-accenture-/job/Navi-Mumbai/Health-Operations-Associate_AIOC-S01642996-1": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-York/BXMA---Multi-Strategy-Investing---Structured-Capital_47015": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-York/Blackstone-Credit---Insurance---Chief-Investment-Office--Portfolio-Management--Associate_47010": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-York/Blackstone-Credit---Insurance--ABF-Associate_46533-1": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/New-York/Blackstone-Infrastructure-Partners---Institutional-Client-Solutions--ICS----Product-Specialist---Analyst_47011-1": {
-  "company": "Blackstone",
-  "loc": "New York",
-  "us": true,
-  "years": null
- },
- "wd-blackstone-/job/Tokyo/Blackstone-Credit---Insurance--BXCI----Analyst_46895": {
-  "company": "Blackstone",
-  "loc": "Tokyo",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Geneva--Switzerland/Client-Associate_261018395-1": {
+ "wd-citi-/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-IT-Project-Intmd-Analyst---C11---CIUDAD-DE-MEXICO_261016312-1": {
   "company": "Citi",
-  "loc": "Geneva  Switzerland",
+  "loc": "Ciudad De Mexico Distrito Federal Mexico",
   "us": false,
+  "years": 2
+ },
+ "wd-fmr-/job/100-New-Millennium-Way-Bldg-2-Durham-NC/Active-Trader-Services---Durham--NC_2139295": {
+  "company": "Fidelity",
+  "loc": "100 New Millennium Way, Bldg 2, Durham NC",
+  "us": true,
   "years": null
  },
- "wd-citi-/job/London--United-Kingdom/MT-F-In-Business-Market-Risk-Analyst_261015869": {
-  "company": "Citi",
-  "loc": "London  United Kingdom",
-  "us": false,
+ "wd-fmr-/job/200-Seaport-Blvd-Boston-MA/Sustainability-Analyst_2139187": {
+  "company": "Fidelity",
+  "loc": "200 Seaport Blvd, Boston MA",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/200-Seaport-Blvd-Boston-MA/Trader---PSG_2138038-1": {
+  "company": "Fidelity",
+  "loc": "200 Seaport Blvd, Boston MA",
+  "us": true,
+  "years": null
+ },
+ "wd-fmr-/job/Columbus-OH/Trading-Specialist--Greater-Columbus--OH-Area--REMOTE-_2134677": {
+  "company": "Fidelity",
+  "loc": "Columbus, OH",
+  "us": true,
   "years": null
  },
  "wd-fmr-/job/Merrimack-NH/Analyst--Loan-Operations_2138009-1": {
   "company": "Fidelity",
   "loc": "Merrimack, NH",
-  "us": true,
-  "years": null
- },
- "wd-fmr-/job/New-York-NY/Associate_2133540-1": {
-  "company": "Fidelity",
-  "loc": "New York, NY",
   "us": true,
   "years": null
  },
