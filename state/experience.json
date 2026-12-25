@@ -1373,12 +1373,6 @@
   "us": true,
   "years": 7
  },
- "gh-stripe-8387814": {
-  "company": "Stripe",
-  "loc": "US Remote",
-  "us": true,
-  "years": 6
- },
  "gh-stripe-8387820": {
   "us": true,
   "years": 5
@@ -1669,11 +1663,95 @@
   "us": true,
   "years": null
  },
+ "wd-citi-/job/Budapest--Hungary/Financial-Reporting-Analyst_25885645": {
+  "company": "Citi",
+  "loc": "Budapest  Hungary",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Budapest--Hungary/Product-Control-Analyst_25853546": {
+  "company": "Citi",
+  "loc": "Budapest  Hungary",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Budapest--Hungary/Valuation-Control-Analyst_25924976": {
+  "company": "Citi",
+  "loc": "Budapest  Hungary",
+  "us": false,
+  "years": null
+ },
  "wd-citi-/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-IT-Project-Intmd-Analyst---C11---CIUDAD-DE-MEXICO_261016312-1": {
   "company": "Citi",
   "loc": "Ciudad De Mexico Distrito Federal Mexico",
   "us": false,
   "years": 2
+ },
+ "wd-citi-/job/Kowloon--Hong-Kong/Officer--Credit-Analyst_25868186": {
+  "company": "Citi",
+  "loc": "Kowloon  Hong Kong",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Kowloon--Hong-Kong/Officer--Credit-Analyst_25874093": {
+  "company": "Citi",
+  "loc": "Kowloon  Hong Kong",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Mumbai-Maharashtra-India/KYC-Modernization-Analyst_25895421": {
+  "company": "Citi",
+  "loc": "Mumbai Maharashtra India",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Mumbai-Maharashtra-India/KYC-Operations-Analyst-1---Mumbai_25883645-1": {
+  "company": "Citi",
+  "loc": "Mumbai Maharashtra India",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Singapore--Singapore/Digital-Service-Analyst_25900884": {
+  "company": "Citi",
+  "loc": "Singapore  Singapore",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Singapore--Singapore/Digital-Service-Analyst_25900885": {
+  "company": "Citi",
+  "loc": "Singapore  Singapore",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Singapore--Singapore/Markets---Quantitative-Analyst_25837086": {
+  "company": "Citi",
+  "loc": "Singapore  Singapore",
+  "us": false,
+  "years": 6
+ },
+ "wd-citi-/job/Taipei-Taipei-City-Taiwan/Finance-Reporting-Analyst_25860573": {
+  "company": "Citi",
+  "loc": "Taipei Taipei City Taiwan",
+  "us": false,
+  "years": 2
+ },
+ "wd-citi-/job/Warsaw--Poland/Transaction-Capture-Analyst_25850631": {
+  "company": "Citi",
+  "loc": "Warsaw  Poland",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Warsaw--Poland/Transaction-Capture-Analyst_25860646": {
+  "company": "Citi",
+  "loc": "Warsaw  Poland",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Warsaw--Poland/Transaction-Capture-Senior-Analyst_25859684-1": {
+  "company": "Citi",
+  "loc": "Warsaw  Poland",
+  "us": false,
+  "years": null
  },
  "wd-fmr-/job/100-New-Millennium-Way-Bldg-2-Durham-NC/Active-Trader-Services---Durham--NC_2139295": {
   "company": "Fidelity",
@@ -1705,16 +1783,16 @@
   "us": true,
   "years": null
  },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Analyst--Dropship_Req186058": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+  "us": true,
+  "years": null
+ },
  "wd-ngc-/job/United-States-Utah-Roy/Sentinel---Certifications-Analyst---Cyber-Systems-Integrator--T3-4---20552_R10265214": {
   "company": "Northrop Grumman",
   "loc": "United States-Utah-Roy",
   "us": true,
-  "years": null
- },
- "wd-pru-/job/Frankfurt-Germany/Investment-Analyst---PGIM--m-f-d-_R-125687-2": {
-  "company": "PGIM",
-  "loc": "Frankfurt, Germany",
-  "us": false,
   "years": null
  },
  "wd-pru-/job/Letterkenny-Ireland/Trainer---Quality-Analyst---Billing---PGIM-Ireland_R-125634": {
@@ -1770,12 +1848,6 @@
   "loc": "CHARLOTTE, NC",
   "us": true,
   "years": 2
- },
- "wd-wf-/job/CHARLOTTE-NC/Customer-Service-Associate-Licensed_R-591901": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC",
-  "us": true,
-  "years": null
  },
  "wd-wf-/job/EL-MONTE-CA/Business-Relationship-Support-Associate---GPL-Dedicated-Team_R-592381": {
   "company": "Wells Fargo",
