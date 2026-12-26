@@ -37,10 +37,10 @@ Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCare
 Meta | not found | - | -
 Microsoft | not found | - | -
 Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 380
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 30
 Nintendo of America | greenhouse | nintendo | 59
 Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | -
-PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
+PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | 20
 Palantir | lever | palantir | 315
 Paramount | not found | - | -
 Pinterest | greenhouse | pinterest | 135
@@ -60,5 +60,5 @@ United Airlines | not found | - | -
 UnitedHealth Group | not found | - | -
 Virtu | greenhouse | virtu | 41
 Visa | not found | - | -
-Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | -
+Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 153
 Wolverine | not found | - | -

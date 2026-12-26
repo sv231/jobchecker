@@ -1813,6 +1813,12 @@
   "us": true,
   "years": 2
  },
+ "wd-wf-/job/CHARLOTTE-NC/Credit-Resolution-Specialist---Commercial-Banking-Portfolio-Risk_R-586483": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": 2
+ },
  "wd-wf-/job/EL-MONTE-CA/Business-Relationship-Support-Associate---GPL-Dedicated-Team_R-592381": {
   "company": "Wells Fargo",
   "loc": "EL MONTE, CA",
@@ -1846,12 +1852,6 @@
  "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
   "company": "Wells Fargo",
   "loc": "LINWOOD, NJ",
-  "us": true,
-  "years": 1
- },
- "wd-wf-/job/NEW-BERN-NC/Registered-Client-Associate_R-592570": {
-  "company": "Wells Fargo",
-  "loc": "NEW BERN, NC",
   "us": true,
   "years": 1
  },
