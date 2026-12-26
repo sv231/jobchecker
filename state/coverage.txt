@@ -2,7 +2,7 @@ Company | System | Board | Jobs read last time
 2K | greenhouse | 2k | 68
 AMD | not found | - | -
 AQR | greenhouse | aqr | 42
-Accenture | workday | accenture.wd103.myworkdayjobs.com|accenture|AccentureCareers | 40
+Accenture | workday | accenture.wd103.myworkdayjobs.com|accenture|AccentureCareers | -
 Activision | not found | - | -
 Amazon | amazon | us | 339
 Apple | not found | - | -
@@ -37,13 +37,13 @@ Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCare
 Meta | not found | - | -
 Microsoft | not found | - | -
 Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 210
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 380
 Nintendo of America | greenhouse | nintendo | 59
 Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | -
 PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
 Palantir | lever | palantir | 315
 Paramount | not found | - | -
-Pinterest | greenhouse | pinterest | 136
+Pinterest | greenhouse | pinterest | 135
 Point72 | greenhouse | point72 | 202
 Rippling | not found | - | -
 Schonfeld | greenhouse | schonfeld | 60
@@ -52,7 +52,7 @@ Starbucks | not found | - | -
 State Street | workday | statestreet.wd1.myworkdayjobs.com|statestreet|Global | -
 Stripe | greenhouse | stripe | 721
 Susquehanna | not found | - | -
-T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | 20
+T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | -
 Target | workday | target.wd5.myworkdayjobs.com|target|targetcareers | -
 Two Sigma | not found | - | -
 Uber | not found | - | -
@@ -60,5 +60,5 @@ United Airlines | not found | - | -
 UnitedHealth Group | not found | - | -
 Virtu | greenhouse | virtu | 41
 Visa | not found | - | -
-Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 150
+Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | -
 Wolverine | not found | - | -
