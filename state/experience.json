@@ -293,6 +293,12 @@
   "us": true,
   "years": null
  },
+ "agg-b8618412-ff44-4704-879f-31df3bdeb61e": {
+  "company": "__aggregators__",
+  "loc": "Chicago, IL",
+  "us": true,
+  "years": null
+ },
  "agg-bb6a3336-da15-4b50-b989-9e84766d0e86": {
   "company": "__aggregators__",
   "loc": "Menlo Park, CA",
@@ -1681,12 +1687,6 @@
   "us": false,
   "years": 5
  },
- "wd-citi-/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-IT-Project-Intmd-Analyst---C11---CIUDAD-DE-MEXICO_261016312-1": {
-  "company": "Citi",
-  "loc": "Ciudad De Mexico Distrito Federal Mexico",
-  "us": false,
-  "years": 2
- },
  "wd-citi-/job/London--United-Kingdom/High-Yield-Credit-Sector-Specialist_261016713-1": {
   "company": "Citi",
   "loc": "London  United Kingdom",
@@ -1735,25 +1735,49 @@
   "us": false,
   "years": null
  },
- "wd-fmr-/job/Columbus-OH/Trading-Specialist--Greater-Columbus--OH-Area--REMOTE-_2134677": {
-  "company": "Fidelity",
-  "loc": "Columbus, OH",
-  "us": true,
-  "years": null
- },
  "wd-fmr-/job/Merrimack-NH/Analyst--Loan-Operations_2138009-1": {
   "company": "Fidelity",
   "loc": "Merrimack, NH",
   "us": true,
   "years": null
  },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Analyst--Dropship_Req186058": {
-  "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
+ "wd-ngc-/job/United-States-Arizona-Chandler/Program-Planning-and-Scheduling-Analyst---Level-3_R10259984": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Arizona-Chandler",
+  "us": true,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-California-Redondo-Beach/Proposal-Analyst_R10265025": {
+  "company": "Northrop Grumman",
+  "loc": "United States-California-Redondo Beach",
+  "us": true,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-Florida-Melbourne/Program-Material-Cost-Control-Analyst_R10265043": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Florida-Melbourne",
+  "us": true,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-Utah-Magna/Property-and-Asset-Management-Analyst---Level-2_R10265026": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Utah-Magna",
+  "us": true,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-Utah-Roy/Associate-Cybersecurity-Analyst---Roy-Utah_R10265222": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Utah-Roy",
   "us": true,
   "years": null
  },
  "wd-ngc-/job/United-States-Utah-Roy/Sentinel---Certifications-Analyst---Cyber-Systems-Integrator--T3-4---20552_R10265214": {
+  "company": "Northrop Grumman",
+  "loc": "United States-Utah-Roy",
+  "us": true,
+  "years": null
+ },
+ "wd-ngc-/job/United-States-Utah-Roy/Sentinel---Program-Cost-and-Schedule-Control-Analyst--19850---20607-_R10262826": {
   "company": "Northrop Grumman",
   "loc": "United States-Utah-Roy",
   "us": true,
@@ -1770,6 +1794,18 @@
   "loc": "Newark, NJ, USA",
   "us": true,
   "years": 1
+ },
+ "wd-statestreet-/job/Boston-Massachusetts/Enterprise-Transformation--Program-Delivery---Analyst---Officer_R-801075": {
+  "company": "State Street",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Boston-Massachusetts/Enterprise-Transformation--Value-Assurance---Analyst---Officer_R-801073": {
+  "company": "State Street",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
  },
  "wd-wf-/job/ATLANTA-GA/Registered-Client-Associate_R-594120": {
   "company": "Wells Fargo",
@@ -1838,12 +1874,6 @@
   "years": 2
  },
  "wd-wf-/job/Hyderabad-India/Sourcing-Associate_R-587757": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/Hyderabad-India/associate-loan-servicing-representative_R-593682": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
