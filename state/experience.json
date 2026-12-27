@@ -317,12 +317,6 @@
   "us": true,
   "years": null
  },
- "agg-c924c806-5fa8-4f1d-9765-da6d89a05dc7": {
-  "company": "__aggregators__",
-  "loc": "New York, NY; San Francisco, CA",
-  "us": true,
-  "years": null
- },
  "agg-d1bd4c62-1898-4f9d-be41-c433dacb61f5": {
   "company": "__aggregators__",
   "loc": "Ardmore, PA",
@@ -1293,6 +1287,12 @@
   "us": true,
   "years": 12
  },
+ "gh-stripe-8158943": {
+  "company": "Stripe",
+  "loc": "Bengaluru",
+  "us": false,
+  "years": null
+ },
  "gh-stripe-8164674": {
   "us": true,
   "years": 5
@@ -1740,18 +1740,6 @@
   "loc": "Newark, NJ, USA",
   "us": true,
   "years": 1
- },
- "wd-statestreet-/job/Boston-Massachusetts/Enterprise-Transformation--Program-Delivery---Analyst---Officer_R-801075": {
-  "company": "State Street",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Boston-Massachusetts/Enterprise-Transformation--Value-Assurance---Analyst---Officer_R-801073": {
-  "company": "State Street",
-  "loc": "2 Locations",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/ATLANTA-GA/Registered-Client-Associate_R-594120": {
   "company": "Wells Fargo",
