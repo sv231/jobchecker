@@ -36,8 +36,8 @@ Man Group | greenhouse | mangroup | 55
 Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers | -
 Meta | not found | - | -
 Microsoft | not found | - | -
-Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 190
+Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | 0
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 330
 Nintendo of America | greenhouse | nintendo | 59
 Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | -
 PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
