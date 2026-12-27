@@ -6,13 +6,13 @@ Accenture | workday | accenture.wd103.myworkdayjobs.com|accenture|AccentureCaree
 Activision | not found | - | -
 Amazon | amazon | us | 339
 Apple | not found | - | -
-Blackstone | workday | blackstone.wd1.myworkdayjobs.com|blackstone|Blackstone_Careers | -
+Blackstone | workday | blackstone.wd1.myworkdayjobs.com|blackstone|Blackstone_Careers | 20
 Booz Allen | workday | bah.wd1.myworkdayjobs.com|bah|BAH_Jobs | -
 Brex | greenhouse | brex | 283
 Bridgewater | not found | - | -
 Carnival | not found | - | -
 Citadel | not found | - | -
-Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | -
+Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | 40
 Coinbase | greenhouse | coinbase | 214
 D. E. Shaw | not found | - | -
 Deloitte | not found | - | -
@@ -37,10 +37,10 @@ Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCare
 Meta | not found | - | -
 Microsoft | not found | - | -
 Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | 0
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 330
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 451
 Nintendo of America | greenhouse | nintendo | 59
 Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | -
-PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
+PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | 54
 Palantir | lever | palantir | 315
 Paramount | not found | - | -
 Pinterest | greenhouse | pinterest | 135
@@ -52,7 +52,7 @@ Starbucks | not found | - | -
 State Street | workday | statestreet.wd1.myworkdayjobs.com|statestreet|Global | -
 Stripe | greenhouse | stripe | 721
 Susquehanna | not found | - | -
-T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | -
+T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | 50
 Target | workday | target.wd5.myworkdayjobs.com|target|targetcareers | -
 Two Sigma | not found | - | -
 Uber | not found | - | -
@@ -60,5 +60,5 @@ United Airlines | not found | - | -
 UnitedHealth Group | not found | - | -
 Virtu | greenhouse | virtu | 41
 Visa | not found | - | -
-Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 151
+Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 152
 Wolverine | not found | - | -

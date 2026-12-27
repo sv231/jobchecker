@@ -1681,60 +1681,6 @@
   "us": true,
   "years": null
  },
- "wd-citi-/job/Chiyoda-ku-Tokyo-Japan/Associate--Equity-Trader--Markets_26999968-1": {
-  "company": "Citi",
-  "loc": "Chiyoda-ku Tokyo Japan",
-  "us": false,
-  "years": 5
- },
- "wd-citi-/job/London--United-Kingdom/High-Yield-Credit-Sector-Specialist_261016713-1": {
-  "company": "Citi",
-  "loc": "London  United Kingdom",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/London--United-Kingdom/Private-Markets-Sales-Analyst_261017697-1": {
-  "company": "Citi",
-  "loc": "London  United Kingdom",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/London--United-Kingdom/Systematic-Credit-Trader_26998633": {
-  "company": "Citi",
-  "loc": "London  United Kingdom",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/London--United-Kingdom/XVA-Trader--Cross-Asset_261017058-1": {
-  "company": "Citi",
-  "loc": "London  United Kingdom",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/New-York-New-York-United-States/FX-Options-Correlation-Trader_261000259-1": {
-  "company": "Citi",
-  "loc": "New York New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/New-York-New-York-United-States/IFT-NAM-Trading-Desk-Head--Equities_261007177": {
-  "company": "Citi",
-  "loc": "New York New York United States",
-  "us": true,
-  "years": null
- },
- "wd-citi-/job/Paris--France/XVA-Trader--Cross-Asset_261017063-1": {
-  "company": "Citi",
-  "loc": "Paris  France",
-  "us": false,
-  "years": null
- },
- "wd-citi-/job/Shanghai-Shanghai-China/Market-Analyst---Equity-Trading_261010406": {
-  "company": "Citi",
-  "loc": "Shanghai Shanghai China",
-  "us": false,
-  "years": null
- },
  "wd-fmr-/job/Merrimack-NH/Analyst--Loan-Operations_2138009-1": {
   "company": "Fidelity",
   "loc": "Merrimack, NH",
@@ -1852,6 +1798,12 @@
  "wd-wf-/job/CHARLOTTE-NC/Credit-Resolution-Specialist---Commercial-Banking-Portfolio-Risk_R-586483": {
   "company": "Wells Fargo",
   "loc": "CHARLOTTE, NC",
+  "us": true,
+  "years": 2
+ },
+ "wd-wf-/job/CHARLOTTE-NC/Credit-Resolution-Specialist---Commercial-Credit-Workout_R-577508-1": {
+  "company": "Wells Fargo",
+  "loc": "CHARLOTTE, NC; TEMPE, AZ; MINNEAPOLIS, MN",
   "us": true,
   "years": 2
  },
