@@ -1735,24 +1735,6 @@
   "us": true,
   "years": 2
  },
- "wd-wf-/job/CHARLOTTE-NC/Credit-Resolution-Specialist---Commercial-Banking-Portfolio-Risk_R-586483": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC",
-  "us": true,
-  "years": 2
- },
- "wd-wf-/job/CHARLOTTE-NC/Credit-Resolution-Specialist---Commercial-Credit-Workout_R-577508-1": {
-  "company": "Wells Fargo",
-  "loc": "CHARLOTTE, NC; TEMPE, AZ; MINNEAPOLIS, MN",
-  "us": true,
-  "years": 2
- },
- "wd-wf-/job/EL-MONTE-CA/Business-Relationship-Support-Associate---GPL-Dedicated-Team_R-592381": {
-  "company": "Wells Fargo",
-  "loc": "EL MONTE, CA",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/HELENA-MT/Associate-Personal-Banker--SAFE-_R-594244": {
   "company": "Wells Fargo",
   "loc": "HELENA, MT",
@@ -1765,7 +1747,7 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/Hyderabad-India/Sourcing-Associate_R-587757": {
+ "wd-wf-/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-594176": {
   "company": "Wells Fargo",
   "loc": "Hyderabad, India",
   "us": false,
@@ -1789,12 +1771,6 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/PEACHTREE-CITY-GA/Associate-Personal-Banker--SAFE-_R-593214": {
-  "company": "Wells Fargo",
-  "loc": "PEACHTREE CITY, GA",
-  "us": true,
-  "years": null
- },
  "wd-wf-/job/PITTSBURGH-PA/Client-Associate_R-592092-1": {
   "company": "Wells Fargo",
   "loc": "PITTSBURGH, PA",
@@ -1810,6 +1786,12 @@
  "wd-wf-/job/SAINT-LOUIS-MO/Retail-Fixed-Income-Trader_R-593832": {
   "company": "Wells Fargo",
   "loc": "SAINT LOUIS, MO",
+  "us": true,
+  "years": 2
+ },
+ "wd-wf-/job/SAN-FRANCISCO-CA/Renewable-Energy---Environmental-Finance-Analyst_R-592447": {
+  "company": "Wells Fargo",
+  "loc": "SAN FRANCISCO, CA",
   "us": true,
   "years": 2
  },
