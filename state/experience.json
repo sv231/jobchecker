@@ -275,6 +275,12 @@
   "us": true,
   "years": null
  },
+ "agg-acdd02f1-7697-4e75-a15a-d7b5f30a4f1a": {
+  "company": "__aggregators__",
+  "loc": "NYC",
+  "us": true,
+  "years": null
+ },
  "agg-adfa4c3b-1213-4bf2-a61f-026177398245": {
   "company": "__aggregators__",
   "loc": "London, UK; NYC",
@@ -338,6 +344,12 @@
  "agg-e3f3f004-23e7-439a-ab30-792358e16b7f": {
   "company": "__aggregators__",
   "loc": "SF; NYC",
+  "us": true,
+  "years": null
+ },
+ "agg-e557afc8-009d-464e-a765-a92b4a72e18a": {
+  "company": "__aggregators__",
+  "loc": "NYC",
   "us": true,
   "years": null
  },
@@ -455,12 +467,6 @@
   "us": true,
   "years": 5
  },
- "amz-10622447": {
-  "company": "Amazon",
-  "loc": "US, AZ, Tempe",
-  "us": true,
-  "years": 1
- },
  "amz-10627216": {
   "company": "Amazon",
   "loc": "US, WA, Seattle",
@@ -496,6 +502,12 @@
   "loc": "US, WA, Seattle",
   "us": true,
   "years": 4
+ },
+ "amz-10637669": {
+  "company": "Amazon",
+  "loc": "US, WA, Seattle",
+  "us": true,
+  "years": 5
  },
  "ef-netflix.com-790320198561": {
   "company": "Netflix",
@@ -1141,30 +1153,6 @@
   "us": true,
   "years": null
  },
- "gh-schonfeld-8511389": {
-  "company": "Schonfeld",
-  "loc": "London, England, United Kingdom",
-  "us": false,
-  "years": null
- },
- "gh-schonfeld-8511403": {
-  "company": "Schonfeld",
-  "loc": "New York, New York, United States",
-  "us": true,
-  "years": null
- },
- "gh-schonfeld-8511405": {
-  "company": "Schonfeld",
-  "loc": "London, England, United Kingdom",
-  "us": false,
-  "years": 2
- },
- "gh-schonfeld-8511406": {
-  "company": "Schonfeld",
-  "loc": "New York, New York, United States",
-  "us": true,
-  "years": 2
- },
  "gh-stripe-5416444": {
   "us": false,
   "years": 3
@@ -1439,6 +1427,12 @@
   "us": true,
   "years": 5
  },
+ "gh-stripe-8473601": {
+  "company": "Stripe",
+  "loc": "Singapore",
+  "us": false,
+  "years": 4
+ },
  "gh-stripe-8477964": {
   "company": "Stripe",
   "loc": "SF, SEA, NYC, CHI ",
@@ -1456,6 +1450,12 @@
   "loc": "Dublin ",
   "us": false,
   "years": 5
+ },
+ "gh-stripe-8495249": {
+  "company": "Stripe",
+  "loc": "Singapore",
+  "us": false,
+  "years": 8
  },
  "gh-stripe-8496305": {
   "company": "Stripe",
@@ -1506,12 +1506,6 @@
  "gh-virtu-8782130002": {
   "us": false,
   "years": 3
- },
- "gh-virtu-8920557002": {
-  "company": "Virtu",
-  "loc": "Austin, TX",
-  "us": true,
-  "years": null
  },
  "gh-wehrtyou-7407294": {
   "us": true,
@@ -1687,9 +1681,15 @@
   "us": true,
   "years": null
  },
- "wd-fmr-/job/Merrimack-NH/Analyst--Loan-Operations_2138009-1": {
+ "wd-fmr-/job/Jersey-City-NJ/Analyst--Corporate-Actions_2137124": {
   "company": "Fidelity",
-  "loc": "Merrimack, NH",
+  "loc": "Jersey City, NJ",
+  "us": true,
+  "years": null
+ },
+ "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Financial-Analyst--Property-Management_Req196325-1": {
+  "company": "Home Depot",
+  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
   "us": true,
   "years": null
  },
@@ -1699,17 +1699,17 @@
   "us": true,
   "years": 1
  },
+ "wd-wf-/job/Bengaluru-India/Commercial-Loan-Closing-Associate_R-567048-1": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
  "wd-wf-/job/Bengaluru-India/Institutional-Investment-Operations-Representative_R-581861": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
   "years": 1
- },
- "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate-Trade-Settlement_R-582937": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/Bengaluru-India/Sourcing-Associate--CSI--GLBA-_R-588248": {
   "company": "Wells Fargo",
@@ -1734,6 +1734,12 @@
   "loc": "CHARLOTTE, NC",
   "us": true,
   "years": 2
+ },
+ "wd-wf-/job/EL-MONTE-CA/Associate-Operations-Processor_R-589852": {
+  "company": "Wells Fargo",
+  "loc": "EL MONTE, CA",
+  "us": true,
+  "years": null
  },
  "wd-wf-/job/HELENA-MT/Associate-Personal-Banker--SAFE-_R-594244": {
   "company": "Wells Fargo",
@@ -1777,12 +1783,6 @@
   "us": true,
   "years": 1
  },
- "wd-wf-/job/ROCKFORD-IL/Client-Associate_R-592165-1": {
-  "company": "Wells Fargo",
-  "loc": "ROCKFORD, IL",
-  "us": true,
-  "years": 1
- },
  "wd-wf-/job/SAINT-LOUIS-MO/Retail-Fixed-Income-Trader_R-593832": {
   "company": "Wells Fargo",
   "loc": "SAINT LOUIS, MO",
@@ -1816,12 +1816,6 @@
  "wd-wf-/job/TAGUIG-CITY-00/Customer-Service-Associate-Licensed_R-585165": {
   "company": "Wells Fargo",
   "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative_R-581182": {
-  "company": "Wells Fargo",
-  "loc": "Taguig City, Philippines",
   "us": false,
   "years": null
  },
