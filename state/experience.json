@@ -1669,21 +1669,9 @@
   "us": true,
   "years": null
  },
- "wd-accenture-/job/Mississauga-1-City-Centre-DCN/AI---Data-Databricks--Azure--Data-Modeler_R00381806": {
-  "company": "Accenture",
-  "loc": "",
-  "us": true,
-  "years": null
- },
  "wd-fmr-/job/Jersey-City-NJ/Analyst--Corporate-Actions_2137124": {
   "company": "Fidelity",
   "loc": "Jersey City, NJ",
-  "us": true,
-  "years": null
- },
- "wd-homedepot-/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Financial-Analyst--Property-Management_Req196325-1": {
-  "company": "Home Depot",
-  "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
   "us": true,
   "years": null
  },
@@ -1699,11 +1687,29 @@
   "us": false,
   "years": null
  },
+ "wd-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Labor-Planning-and-Optimization-Analyst_R0000483939": {
+  "company": "Target",
+  "loc": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+  "us": false,
+  "years": null
+ },
  "wd-wf-/job/ATLANTA-GA/Registered-Client-Associate_R-594120": {
   "company": "Wells Fargo",
   "loc": "ATLANTA, GA",
   "us": true,
   "years": 1
+ },
+ "wd-wf-/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative_R-592049": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative_R-592052": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
  },
  "wd-wf-/job/Bengaluru-India/Commercial-Loan-Closing-Associate_R-567048-1": {
   "company": "Wells Fargo",
@@ -1716,6 +1722,12 @@
   "loc": "Bengaluru, India",
   "us": false,
   "years": 1
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-593368": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
  },
  "wd-wf-/job/Bengaluru-India/Sourcing-Associate--CSI--GLBA-_R-588248": {
   "company": "Wells Fargo",
@@ -1758,12 +1770,6 @@
   "loc": "Hong Kong, Hong Kong",
   "us": false,
   "years": 2
- },
- "wd-wf-/job/Hyderabad-India/Associate-Fraud---Claims-Operations-Representative_R-594176": {
-  "company": "Wells Fargo",
-  "loc": "Hyderabad, India",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
   "company": "Wells Fargo",
