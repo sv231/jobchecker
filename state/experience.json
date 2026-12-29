@@ -47,12 +47,6 @@
   "us": true,
   "years": null
  },
- "agg-1b52a9ce-ac6b-4155-84d0-a68c56231cea": {
-  "company": "__aggregators__",
-  "loc": "Gardena, CA",
-  "us": true,
-  "years": null
- },
  "agg-1e522b83-c1fe-4341-840b-cfe5d4b04790": {
   "company": "__aggregators__",
   "loc": "Honolulu, HI; Annapolis Junction, MD; Colorado Springs, CO; McLean, VA; Rome, NY; Panama City, FL; Charleston, SC; Atlanta, GA; Huntsville, AL; San Diego, CA; El Segundo, CA",
@@ -1691,6 +1685,18 @@
   "company": "Home Depot",
   "loc": "STORE SUPPORT CENTER, ATLANTA - 9090",
   "us": true,
+  "years": null
+ },
+ "wd-statestreet-/job/Boston-Massachusetts/Portfolio-Solution-Trade-Processing-Officer_R-802569-1": {
+  "company": "State Street",
+  "loc": "Boston, Massachusetts",
+  "us": true,
+  "years": null
+ },
+ "wd-statestreet-/job/Burlington-Massachusetts/Front-Office-Software-Trading-Support-Engineer-Specialist---AVP---Charles-River-Development_R-799032": {
+  "company": "State Street",
+  "loc": "2 Locations",
+  "us": false,
   "years": null
  },
  "wd-wf-/job/ATLANTA-GA/Registered-Client-Associate_R-594120": {
