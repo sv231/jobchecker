@@ -1147,6 +1147,18 @@
   "us": true,
   "years": null
  },
+ "gh-schonfeld-8522186": {
+  "company": "Schonfeld",
+  "loc": "Hong Kong, Hong Kong",
+  "us": false,
+  "years": null
+ },
+ "gh-schonfeld-8522188": {
+  "company": "Schonfeld",
+  "loc": "Singapore, Central, Singapore",
+  "us": false,
+  "years": null
+ },
  "gh-stripe-5416444": {
   "us": false,
   "years": 3
@@ -1681,6 +1693,12 @@
   "us": true,
   "years": null
  },
+ "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01675578-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
  "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01675579-1": {
   "company": "Accenture",
   "loc": "",
@@ -1699,16 +1717,34 @@
   "us": true,
   "years": null
  },
+ "wd-bah-/job/Australia/RF-Analyst-and-Operator_R0236509": {
+  "company": "Booz Allen",
+  "loc": "Australia",
+  "us": false,
+  "years": null
+ },
+ "wd-bah-/job/Australia/RF-Analyst-and-Operator_R0240426": {
+  "company": "Booz Allen",
+  "loc": "Australia",
+  "us": false,
+  "years": null
+ },
+ "wd-bah-/job/Australia/RF-Analyst-and-Operator_R0240430": {
+  "company": "Booz Allen",
+  "loc": "Australia",
+  "us": false,
+  "years": null
+ },
+ "wd-bah-/job/Australia/RF-Analyst-and-Operator_R0240433": {
+  "company": "Booz Allen",
+  "loc": "Australia",
+  "us": false,
+  "years": null
+ },
  "wd-fmr-/job/Jersey-City-NJ/Analyst--Corporate-Actions_2137124": {
   "company": "Fidelity",
   "loc": "Jersey City, NJ",
   "us": true,
-  "years": null
- },
- "wd-mastercard-/job/Hanoi-Vietnam/Analyst--Business-Development_R-288079": {
-  "company": "Mastercard",
-  "loc": "Hanoi, Vietnam",
-  "us": false,
   "years": null
  },
  "wd-statestreet-/job/Boston-Massachusetts/Enterprise-Transformation--Value-Assurance---Analyst---Officer_R-801074": {
@@ -1736,6 +1772,12 @@
   "years": null
  },
  "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-593368": {
+  "company": "Wells Fargo",
+  "loc": "Bengaluru, India",
+  "us": false,
+  "years": null
+ },
+ "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-593427": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
@@ -1831,41 +1873,11 @@
   "us": true,
   "years": null
  },
- "wd-wf-/job/TAGUIG-CITY-00/Associate-Fiduciary-Specialist---International_R-576278": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": 2
- },
- "wd-wf-/job/TAGUIG-CITY-00/Customer-Service-Associate-Licensed_R-569253": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": 2
- },
- "wd-wf-/job/TAGUIG-CITY-00/Customer-Service-Associate-Licensed_R-585165": {
-  "company": "Wells Fargo",
-  "loc": "TAGUIG CITY, 00",
-  "us": false,
-  "years": null
- },
  "wd-wf-/job/Taguig-City-Philippines/Associate-Fraud---Claims-Operations-Representative_R-591594": {
   "company": "Wells Fargo",
   "loc": "Taguig City, Philippines",
   "us": false,
   "years": null
- },
- "wd-wf-/job/Taguig-City-Philippines/Technology-Operations-Analyst_R-565525": {
-  "company": "Wells Fargo",
-  "loc": "Taguig City, Philippines",
-  "us": false,
-  "years": 2
- },
- "wd-wf-/job/Taguig-City-Philippines/Underwriting-Associate---Personal-Loan_R-584161": {
-  "company": "Wells Fargo",
-  "loc": "Taguig City, Philippines",
-  "us": false,
-  "years": 2
  },
  "wd-wf-/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1": {
   "company": "Wells Fargo",
