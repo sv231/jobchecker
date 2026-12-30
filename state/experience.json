@@ -419,12 +419,6 @@
   "us": true,
   "years": 1
  },
- "amz-10593916": {
-  "company": "Amazon",
-  "loc": "US, CA, San Francisco",
-  "us": true,
-  "years": 1
- },
  "amz-10606720": {
   "company": "Amazon",
   "loc": "US, NY, New York",
@@ -1672,6 +1666,36 @@
   "years": null
  },
  "lv-palantir-fd952b52-7b9c-4056-a3dd-0bc41fcfe603": {
+  "us": true,
+  "years": null
+ },
+ "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674275-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
+ "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Senior-Analyst_AIOC-S01674263-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
+ "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01675579-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
+ "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01675581-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
+ "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01675582-1": {
+  "company": "Accenture",
+  "loc": "",
   "us": true,
   "years": null
  },
