@@ -491,6 +491,12 @@
   "us": true,
   "years": 4
  },
+ "amz-10635263": {
+  "company": "Amazon",
+  "loc": "US, GA, Stone Mountain",
+  "us": true,
+  "years": 1
+ },
  "amz-10637669": {
   "company": "Amazon",
   "loc": "US, WA, Seattle",
@@ -1741,6 +1747,18 @@
   "us": false,
   "years": null
  },
+ "wd-citi-/job/Bangalore-Karnataka-India/Data-Information-Management-Analyst_25907626": {
+  "company": "Citi",
+  "loc": "4 Locations",
+  "us": false,
+  "years": null
+ },
+ "wd-citi-/job/Olsztyn--Poland/Reference-Data-Services-Analyst_261015367": {
+  "company": "Citi",
+  "loc": "Olsztyn  Poland",
+  "us": false,
+  "years": null
+ },
  "wd-fmr-/job/Jersey-City-NJ/Analyst--Corporate-Actions_2137124": {
   "company": "Fidelity",
   "loc": "Jersey City, NJ",
@@ -1756,6 +1774,12 @@
  "wd-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Labor-Planning-and-Optimization-Analyst_R0000483939": {
   "company": "Target",
   "loc": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+  "us": false,
+  "years": null
+ },
+ "wd-troweprice-/job/Owings-Mills-MD/Analyst--Business-Line-Risk_84484-1": {
+  "company": "T. Rowe Price",
+  "loc": "2 Locations",
   "us": false,
   "years": null
  },
@@ -1778,12 +1802,6 @@
   "years": null
  },
  "wd-wf-/job/Bengaluru-India/Securities-Operations-Associate_R-593427": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
- },
- "wd-wf-/job/Bengaluru-India/Sourcing-Associate--CSI--GLBA-_R-588248": {
   "company": "Wells Fargo",
   "loc": "Bengaluru, India",
   "us": false,
@@ -1882,6 +1900,12 @@
  "wd-wf-/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1": {
   "company": "Wells Fargo",
   "loc": "WASHINGTON DC; CHICAGO, IL",
+  "us": true,
+  "years": null
+ },
+ "wd-wf-/job/WEST-DES-MOINES-IA/Loan-Workout-Associate_R-589915": {
+  "company": "Wells Fargo",
+  "loc": "WEST DES MOINES, IA",
   "us": true,
   "years": null
  },
