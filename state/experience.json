@@ -1705,6 +1705,18 @@
   "us": true,
   "years": null
  },
+ "wd-mastercard-/job/Hanoi-Vietnam/Analyst--Business-Development_R-288079": {
+  "company": "Mastercard",
+  "loc": "Hanoi, Vietnam",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Boston-Massachusetts/Enterprise-Transformation--Value-Assurance---Analyst---Officer_R-801074": {
+  "company": "State Street",
+  "loc": "2 Locations",
+  "us": false,
+  "years": null
+ },
  "wd-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Labor-Planning-and-Optimization-Analyst_R0000483939": {
   "company": "Target",
   "loc": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
@@ -1716,12 +1728,6 @@
   "loc": "ATLANTA, GA",
   "us": true,
   "years": 1
- },
- "wd-wf-/job/Bengaluru-India/Associate-Fraud---Claims-Operations-Representative_R-592049": {
-  "company": "Wells Fargo",
-  "loc": "Bengaluru, India",
-  "us": false,
-  "years": null
  },
  "wd-wf-/job/Bengaluru-India/Commercial-Loan-Closing-Associate_R-567048-1": {
   "company": "Wells Fargo",
@@ -1804,12 +1810,6 @@
  "wd-wf-/job/PHILADELPHIA-PA/Associate-Operations-Processor_R-589887": {
   "company": "Wells Fargo",
   "loc": "PHILADELPHIA, PA",
-  "us": true,
-  "years": 1
- },
- "wd-wf-/job/PITTSBURGH-PA/Client-Associate_R-592092-1": {
-  "company": "Wells Fargo",
-  "loc": "PITTSBURGH, PA",
   "us": true,
   "years": 1
  },
