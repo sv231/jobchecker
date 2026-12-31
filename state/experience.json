@@ -203,12 +203,6 @@
   "us": true,
   "years": null
  },
- "agg-765bb91e-34d7-4746-8e11-8598e700e845": {
-  "company": "__aggregators__",
-  "loc": "NYC",
-  "us": true,
-  "years": null
- },
  "agg-7d6e9110-7cf6-4f30-816b-44dfca432e34": {
   "company": "__aggregators__",
   "loc": "Toronto, ON, Canada",
@@ -357,6 +351,12 @@
   "company": "__aggregators__",
   "loc": "Seattle, WA",
   "us": true,
+  "years": null
+ },
+ "agg-e9f1c981-f4c5-43e2-b2d1-eaa893353af3": {
+  "company": "__aggregators__",
+  "loc": "Vancouver, BC, Canada",
+  "us": false,
   "years": null
  },
  "agg-ea185fae-1828-4e79-9bfa-34dc512cce8c": {
@@ -1687,6 +1687,12 @@
   "us": true,
   "years": null
  },
+ "wd-accenture-/job/Bengaluru/Customer-Service-Representative--Messaging_AIOC-S01652638-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
  "wd-accenture-/job/Navi-Mumbai-MDC5C/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01674275-1": {
   "company": "Accenture",
   "loc": "",
@@ -1698,6 +1704,12 @@
   "loc": "",
   "us": true,
   "years": null
+ },
+ "wd-accenture-/job/Navi-Mumbai/Production-Support-Associate_AIOC-S01649943-1": {
+  "company": "Accenture",
+  "loc": "Navi Mumbai",
+  "us": false,
+  "years": 1
  },
  "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01675578-1": {
   "company": "Accenture",
@@ -1771,14 +1783,26 @@
   "us": false,
   "years": null
  },
- "wd-target-/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Labor-Planning-and-Optimization-Analyst_R0000483939": {
-  "company": "Target",
-  "loc": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+ "wd-statestreet-/job/Burlington-Massachusetts/AI-Platform-SME--AVP_R-792291-1": {
+  "company": "State Street",
+  "loc": "Burlington Massachusetts",
   "us": false,
   "years": null
  },
- "wd-troweprice-/job/Owings-Mills-MD/Analyst--Business-Line-Risk_84484-1": {
-  "company": "T. Rowe Price",
+ "wd-statestreet-/job/Burlington-Massachusetts/Business-Analyst-EDM-and-Data-Warhouse-2_R-783215": {
+  "company": "State Street",
+  "loc": "Burlington Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Burlington-Massachusetts/Primary-System-Analyst--Charles-River-Development--Assistnat-Vice-President_R-785301": {
+  "company": "State Street",
+  "loc": "Burlington Massachusetts",
+  "us": false,
+  "years": null
+ },
+ "wd-statestreet-/job/Gdansk-Poland/Alpha-TLM-Product-Analyst--hybrid--Officer_R-802038-1": {
+  "company": "State Street",
   "loc": "2 Locations",
   "us": false,
   "years": null
