@@ -425,12 +425,6 @@
   "us": true,
   "years": 2
  },
- "amz-10614183": {
-  "company": "Amazon",
-  "loc": "US, WA, Bellevue",
-  "us": true,
-  "years": 2
- },
  "amz-10620345": {
   "company": "Amazon",
   "loc": "US, NY, New York",
@@ -1711,33 +1705,21 @@
   "us": true,
   "years": null
  },
- "wd-statestreet-/job/Boston-Massachusetts/Enterprise-Transformation--Value-Assurance---Analyst---Officer_R-801074": {
-  "company": "State Street",
-  "loc": "2 Locations",
+ "wd-ngc-/job/United-States-California-Palmdale/XMLNAME-2027-Logistics-Management-Analyst--Level-1-2-_R10265367": {
+  "company": "Northrop Grumman",
+  "loc": "5 Locations",
   "us": false,
   "years": null
  },
- "wd-statestreet-/job/Burlington-Massachusetts/AI-Platform-SME--AVP_R-792291-1": {
+ "wd-statestreet-/job/Boston-Massachusetts/Financial-Reporting-Analyst--Officer---State-Street-Investment-Management_R-802619": {
   "company": "State Street",
-  "loc": "Burlington Massachusetts",
-  "us": false,
+  "loc": "Boston, Massachusetts",
+  "us": true,
   "years": null
  },
- "wd-statestreet-/job/Burlington-Massachusetts/Business-Analyst-EDM-and-Data-Warhouse-2_R-783215": {
+ "wd-statestreet-/job/Krakow-Poland/HR-Service-Delivery-Specialist--Associate-2_R-802310-1": {
   "company": "State Street",
-  "loc": "Burlington Massachusetts",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Burlington-Massachusetts/Primary-System-Analyst--Charles-River-Development--Assistnat-Vice-President_R-785301": {
-  "company": "State Street",
-  "loc": "Burlington Massachusetts",
-  "us": false,
-  "years": null
- },
- "wd-statestreet-/job/Gdansk-Poland/Alpha-TLM-Product-Analyst--hybrid--Officer_R-802038-1": {
-  "company": "State Street",
-  "loc": "2 Locations",
+  "loc": "Krakow, Poland",
   "us": false,
   "years": null
  },

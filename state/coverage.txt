@@ -4,7 +4,7 @@ AMD | not found | - | -
 AQR | greenhouse | aqr | 42
 Accenture | workday | accenture.wd103.myworkdayjobs.com|accenture|AccentureCareers | -
 Activision | not found | - | -
-Amazon | amazon | us | 347
+Amazon | amazon | us | 345
 Apple | not found | - | -
 Blackstone | workday | blackstone.wd1.myworkdayjobs.com|blackstone|Blackstone_Careers | -
 Booz Allen | workday | bah.wd1.myworkdayjobs.com|bah|BAH_Jobs | -
@@ -12,7 +12,7 @@ Brex | greenhouse | brex | 283
 Bridgewater | not found | - | -
 Carnival | not found | - | -
 Citadel | not found | - | -
-Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | 20
+Citi | workday | citi.wd5.myworkdayjobs.com|citi|2 | -
 Coinbase | greenhouse | coinbase | 211
 D. E. Shaw | not found | - | -
 Deloitte | not found | - | -
@@ -36,10 +36,10 @@ Man Group | greenhouse | mangroup | 55
 Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers | -
 Meta | not found | - | -
 Microsoft | not found | - | -
-Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | 0
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 240
+Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 50
 Nintendo of America | greenhouse | nintendo | 59
-Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | -
+Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | 39
 PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
 Palantir | lever | palantir | 315
 Paramount | not found | - | -
@@ -49,7 +49,7 @@ Rippling | not found | - | -
 Schonfeld | greenhouse | schonfeld | 61
 Southwest | not found | - | -
 Starbucks | not found | - | -
-State Street | workday | statestreet.wd1.myworkdayjobs.com|statestreet|Global | -
+State Street | workday | statestreet.wd1.myworkdayjobs.com|statestreet|Global | 20
 Stripe | greenhouse | stripe | 717
 Susquehanna | not found | - | -
 T. Rowe Price | workday | troweprice.wd5.myworkdayjobs.com|troweprice|TRowePrice | -
