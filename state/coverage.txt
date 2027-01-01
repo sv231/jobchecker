@@ -2,7 +2,7 @@ Company | System | Board | Jobs read last time
 2K | greenhouse | 2k | 68
 AMD | not found | - | -
 AQR | greenhouse | aqr | 42
-Accenture | workday | accenture.wd103.myworkdayjobs.com|accenture|AccentureCareers | -
+Accenture | workday | accenture.wd103.myworkdayjobs.com|accenture|AccentureCareers | 140
 Activision | not found | - | -
 Amazon | amazon | us | 346
 Apple | not found | - | -
@@ -36,11 +36,11 @@ Man Group | greenhouse | mangroup | 55
 Mastercard | workday | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers | -
 Meta | not found | - | -
 Microsoft | not found | - | -
-Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | 0
-Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 60
+Millennium | workday | mlp.wd5.myworkdayjobs.com|mlp|mlpcareers | -
+Netflix | eightfold | explore.jobs.netflix.net|netflix.com | 449
 Nintendo of America | greenhouse | nintendo | 59
-Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | 20
-PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | 20
+Northrop Grumman | workday | ngc.wd1.myworkdayjobs.com|ngc|Northrop_Grumman_External_Site | 43
+PGIM | workday | pru.wd5.myworkdayjobs.com|pru|Careers | -
 Palantir | lever | palantir | 315
 Paramount | not found | - | -
 Pinterest | greenhouse | pinterest | 135
@@ -60,5 +60,5 @@ United Airlines | not found | - | -
 UnitedHealth Group | not found | - | -
 Virtu | greenhouse | virtu | 40
 Visa | not found | - | -
-Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 146
+Wells Fargo | workday | wd1.myworkdaysite.com|wf|WellsFargoJobs | 142
 Wolverine | not found | - | -

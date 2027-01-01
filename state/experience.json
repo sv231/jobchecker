@@ -233,12 +233,6 @@
   "us": true,
   "years": null
  },
- "agg-8df7539c-d0c7-4783-8d10-a19510da93da": {
-  "company": "__aggregators__",
-  "loc": "Redmond, WA",
-  "us": true,
-  "years": null
- },
  "agg-9176ab13-a88c-4083-a4e2-72bf78318423": {
   "company": "__aggregators__",
   "loc": "Bala Cynwyd, PA",
@@ -1651,6 +1645,30 @@
   "us": true,
   "years": null
  },
+ "wd-accenture-/job/Bengaluru/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01676843-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
+ "wd-accenture-/job/Bengaluru/Workforce-Services-Associate_AIOC-S01652936-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
+ "wd-accenture-/job/Mumbai/Insurance-Operations-Associate_AIOC-S01653514-1": {
+  "company": "Accenture",
+  "loc": "Mumbai",
+  "us": false,
+  "years": 1
+ },
+ "wd-accenture-/job/Navi-Mumbai/Supply-Chain-Plan-Analyt-Analyst_AIOC-S01675580-1": {
+  "company": "Accenture",
+  "loc": "",
+  "us": true,
+  "years": null
+ },
  "wd-bah-/job/Australia/RF-Analyst-and-Operator_R0236509": {
   "company": "Booz Allen",
   "loc": "Australia",
@@ -1765,11 +1783,11 @@
   "us": false,
   "years": 2
  },
- "wd-wf-/job/LINWOOD-NJ/Registered-Client-Associate_R-586253": {
+ "wd-wf-/job/LOS-ANGELES-CA/XMLNAME-2028-Markets-Summer-Analyst-Program-CA---Early-Careers_R-592839": {
   "company": "Wells Fargo",
-  "loc": "LINWOOD, NJ",
+  "loc": "LOS ANGELES, CA",
   "us": true,
-  "years": 1
+  "years": null
  },
  "wd-wf-/job/NEW-YORK-NY/Associate--Investment-Banking---Fund-Solutions_R-581205": {
   "company": "Wells Fargo",
@@ -1777,23 +1795,23 @@
   "us": true,
   "years": 2
  },
+ "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Commercial-Real-Estate-Summer-Analyst-Program---Early-Careers_R-592847": {
+  "company": "Wells Fargo",
+  "loc": "NEW YORK, NY; CHARLOTTE, NC; DALLAS, TX; CHICAGO, IL",
+  "us": true,
+  "years": null
+ },
  "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577": {
   "company": "Wells Fargo",
   "loc": "NEW YORK, NY; CHARLOTTE, NC",
   "us": true,
   "years": null
  },
- "wd-wf-/job/PHILADELPHIA-PA/Associate-Operations-Processor_R-589879": {
+ "wd-wf-/job/NEW-YORK-NY/XMLNAME-2028-Markets-Summer-Analyst-Program---Early-Careers_R-592833": {
   "company": "Wells Fargo",
-  "loc": "PHILADELPHIA, PA",
+  "loc": "NEW YORK, NY; CHARLOTTE, NC; HOUSTON, TX",
   "us": true,
-  "years": 1
- },
- "wd-wf-/job/PHILADELPHIA-PA/Associate-Operations-Processor_R-589887": {
-  "company": "Wells Fargo",
-  "loc": "PHILADELPHIA, PA",
-  "us": true,
-  "years": 1
+  "years": null
  },
  "wd-wf-/job/SAINT-LOUIS-MO/Retail-Fixed-Income-Trader_R-593832": {
   "company": "Wells Fargo",
@@ -1806,6 +1824,12 @@
   "loc": "SAN FRANCISCO, CA",
   "us": true,
   "years": 2
+ },
+ "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2028-Commercial-Real-Estate-Summer-Analyst-Program-CA---Early-Careers_R-591027": {
+  "company": "Wells Fargo",
+  "loc": "SAN FRANCISCO, CA; IRVINE, CA; LOS ANGELES, CA",
+  "us": true,
+  "years": null
  },
  "wd-wf-/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587": {
   "company": "Wells Fargo",
